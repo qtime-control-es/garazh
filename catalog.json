@@ -1448,6 +1448,195 @@
 "page": "стр. 1011",
 "note": "Не ступица в сборе; сверить энкодер ABS",
 "st": "catalog"
+},
+{
+"n": 110,
+"sys": "podveska_zad",
+"name": "Рессора задняя, однолистовая параболическая",
+"oe": [
+"550201735R"
+],
+"alt": {
+"FAST": "FT13350"
+},
+"src": "AUBIRI, оригинальная Renault",
+"url": "https://www.aubiri.eu/leaf-spring-renault-master-since-2010-rear-1-leaf-p37828/",
+"page": "",
+"note": "730/730/80 мм; сверить нагрузку оси и метки",
+"st": "catalog"
+},
+{
+"n": 111,
+"sys": "podveska_zad",
+"name": "Сайлентблок переднего ушка рессоры",
+"oe": [],
+"alt": {
+"AR": "13576"
+},
+"src": "AUBIRI, ремонтная втулка",
+"url": "https://www.aubiri.eu/leaf-spring-case-renault-master-2010-front-p85805/",
+"page": "",
+"note": "Номер Renault отдельно не найден; 550201735R — это рессора",
+"st": "catalog"
+},
+{
+"n": 112,
+"sys": "podveska_zad",
+"name": "Сайлентблок заднего ушка рессоры",
+"oe": [],
+"alt": {
+"AR": "77380"
+},
+"src": "AUBIRI, ремонтная втулка",
+"url": "https://www.aubiri.eu/leaf-spring-case-renault-master-2010-rear-p85806/",
+"page": "",
+"note": "Номер Renault отдельно не найден",
+"st": "catalog"
+},
+{
+"n": 113,
+"sys": "podveska_zad",
+"name": "Стремянка задней рессоры",
+"oe": [
+"552470546R"
+],
+"alt": {
+"FAST": "FT13362"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1021",
+"page": "стр. 1009",
+"note": "FAST: M14×86×75, оригинал: M14×88×110 — размеры расходятся, мерить старую",
+"st": "catalog",
+"fit": "fwd"
+},
+{
+"n": 114,
+"sys": "podveska_zad",
+"name": "Отбойник задней подвески, 154 мм",
+"oe": [
+"552400038R",
+"552402008R"
+],
+"alt": {
+"FAST": "FT18419"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1022",
+"page": "стр. 1010",
+"note": "Сверить высоту и крепление",
+"st": "catalog",
+"fit": "fwd"
+},
+{
+"n": 115,
+"sys": "podveska_zad",
+"name": "Стойка заднего стабилизатора, лев./прав., 106 мм",
+"oe": [
+"551100019R"
+],
+"alt": {
+"OCAP": "0501496"
+},
+"src": "Каталог OCAP Steering & Suspension 2024",
+"url": "https://www.ocap.it/images/cataloghi/2024/OCAP_STEERING__SUSPENSION.pdf#page=1345",
+"page": "стр. 1329",
+"note": "Есть ли задний стабилизатор на нашей машине — не установлено; не путать с длинной RWD",
+"st": "catalog"
+},
+{
+"n": 116,
+"sys": "podveska_zad",
+"name": "Втулка заднего стабилизатора",
+"oe": [
+"546135490R"
+],
+"alt": {
+"FAST": "FT18034"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1022",
+"page": "стр. 1010",
+"note": "Только если стабилизатор есть; диаметр не указан",
+"st": "catalog"
+},
+{
+"n": 117,
+"sys": "podveska_zad",
+"name": "Подшипник задней ступицы, комплект",
+"oe": [
+"432100003R",
+"432104177R"
+],
+"alt": {
+"FAST": "FT22118"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1023",
+"page": "стр. 1011",
+"note": "Отдельно от RWD; сверить энкодер ABS",
+"st": "catalog",
+"fit": "fwd"
+},
+{
+"n": 118,
+"sys": "podveska_zad",
+"name": "Ступица задняя",
+"oe": [
+"432100013R"
+],
+"alt": {
+"FAST": "FT24058"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1023",
+"page": "стр. 1011",
+"note": "С подшипником или без — не ясно",
+"st": "catalog"
+},
+{
+"n": 119,
+"sys": "podveska_zad",
+"name": "Гайка задней ступицы",
+"oe": [
+"8200687861"
+],
+"alt": {},
+"src": "Der Ersatzteileprofi, оригинальная Renault",
+"url": "https://www.der-ersatzteile-profi.de/artikel/achsmutter-a5026387",
+"page": "",
+"note": "Момент затяжки не установлен",
+"st": "catalog"
+},
+{
+"n": 120,
+"sys": "podveska_zad",
+"name": "Кольцо датчика ABS заднее",
+"oe": [
+"479700004R"
+],
+"alt": {},
+"src": "AUBIRI, оригинальная Renault",
+"url": "https://www.aubiri.com/abs-ring-renault-master-movano-since-2010-rear-fwd-p44936/",
+"page": "",
+"note": "Сверить исполнение ступицы",
+"st": "catalog",
+"fit": "fwd"
+},
+{
+"n": 121,
+"sys": "podveska_zad",
+"name": "Балка задняя",
+"oe": [
+"555110270R"
+],
+"alt": {},
+"src": "B-Parts, б/у деталь с донора 2.3 dCi 150 FWD",
+"url": "https://www.b-parts.com/auto-parts/suspension/rear-axle-renault-master-iii-platformchassis-ev-hv-uv-2010-24355060",
+"page": "",
+"note": "Номер с другой машины; колея, тормоза, нагрузку сверить",
+"st": "catalog",
+"fit": "fwd"
 }
 ]
 }
