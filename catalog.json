@@ -326,7 +326,8 @@
 "alt": {
 "FAST": "FT11317"
 },
-"st": "catalog"
+"st": "catalog",
+"note": "Газовый, один на обе стороны; сверить FWD и нагрузку оси"
 },
 {
 "n": 23,
@@ -376,7 +377,7 @@
 "alt": {
 "FAST": "FT12284"
 },
-"note": "Сверить по нагрузке на ось",
+"note": "Сверить цветовые метки, нагрузку оси, высоту и пруток",
 "st": "catalog"
 },
 {
@@ -392,7 +393,8 @@
 "alt": {
 "FAST": "FT13534"
 },
-"st": "catalog"
+"st": "catalog",
+"note": "Сверить посадку подшипника, суппорт, ABS, нагрузку оси"
 },
 {
 "n": 27,
@@ -407,7 +409,8 @@
 "alt": {
 "FAST": "FT13535"
 },
-"st": "catalog"
+"st": "catalog",
+"note": "Сверить посадку подшипника, суппорт, ABS, нагрузку оси"
 },
 {
 "n": 28,
@@ -467,7 +470,8 @@
 "alt": {
 "FAST": "FT20578"
 },
-"st": "catalog"
+"st": "catalog",
+"note": "Сверить длину между центрами и резьбу"
 },
 {
 "n": 32,
@@ -1288,6 +1292,161 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1023",
 "page": "стр. 1011",
 "note": "Отдельный номер Renault не найден; момент затяжки не установлен",
+"st": "catalog"
+},
+{
+"n": 97,
+"sys": "podveska_pered",
+"name": "Верхняя опора стойки с подшипником",
+"oe": [
+"543207065R",
+"8200688783"
+],
+"alt": {
+"FAST": "FT12280"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1021",
+"page": "стр. 1009",
+"note": "Обе стороны; проверить состав набора",
+"st": "catalog"
+},
+{
+"n": 98,
+"sys": "podveska_pered",
+"name": "Пыльник и отбойник амортизатора, комплект",
+"oe": [],
+"alt": {
+"FAST": "FT12508"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1021",
+"page": "стр. 1009",
+"note": "В каталоге указан для 2.3 dCi 170 FWD — для 150 не доказано",
+"st": "catalog"
+},
+{
+"n": 99,
+"sys": "podveska_pered",
+"name": "Нижний рычаг передний левый",
+"oe": [
+"8200688871"
+],
+"alt": {
+"OCAP": "0391536"
+},
+"src": "Каталог OCAP Steering & Suspension 2024",
+"url": "https://www.ocap.it/images/cataloghi/2024/OCAP_STEERING__SUSPENSION.pdf#page=1344",
+"page": "стр. 1328",
+"note": "Сверить: с шаровой или без, геометрию, втулки",
+"st": "catalog"
+},
+{
+"n": 100,
+"sys": "podveska_pered",
+"name": "Нижний рычаг передний правый",
+"oe": [
+"8200688875"
+],
+"alt": {
+"OCAP": "0381536"
+},
+"src": "Каталог OCAP Steering & Suspension 2024",
+"url": "https://www.ocap.it/images/cataloghi/2024/OCAP_STEERING__SUSPENSION.pdf#page=1344",
+"page": "стр. 1328",
+"note": "Сверить: с шаровой или без; FWD/RWD и нагрузка не раскрыты",
+"st": "catalog"
+},
+{
+"n": 101,
+"sys": "podveska_pered",
+"name": "Шаровая опора нижняя левая",
+"oe": [
+"8200688877"
+],
+"alt": {
+"OCAP": "0401536"
+},
+"src": "Каталог OCAP Steering & Suspension 2024",
+"url": "https://www.ocap.it/images/cataloghi/2024/OCAP_STEERING__SUSPENSION.pdf#page=1344",
+"page": "стр. 1328",
+"note": "После 07/2010; резьба M45×1,5 правая",
+"st": "catalog"
+},
+{
+"n": 102,
+"sys": "podveska_pered",
+"name": "Шаровая опора нижняя правая",
+"oe": [
+"401602379R"
+],
+"alt": {
+"OCAP": "0401524"
+},
+"src": "Каталог OCAP Steering & Suspension 2024",
+"url": "https://www.ocap.it/images/cataloghi/2024/OCAP_STEERING__SUSPENSION.pdf#page=1344",
+"page": "стр. 1328",
+"note": "С 07/2010; резьба M45×1,5 левая. Не путать с левой",
+"st": "catalog"
+},
+{
+"n": 103,
+"sys": "podveska_pered",
+"name": "Сайлентблок нижнего рычага, центральный",
+"oe": [],
+"alt": {
+"OCAP": "1216016"
+},
+"src": "Каталог OCAP Steering & Suspension 2024",
+"url": "https://www.ocap.it/images/cataloghi/2024/OCAP_STEERING__SUSPENSION.pdf#page=1344",
+"page": "стр. 1328",
+"note": "8200688832 в каталоге со звёздочкой — не доказанный номер втулки",
+"st": "catalog"
+},
+{
+"n": 104,
+"sys": "podveska_pered",
+"name": "Сайлентблок нижнего рычага, крайний",
+"oe": [],
+"alt": {
+"OCAP": "1216017"
+},
+"src": "Каталог OCAP Steering & Suspension 2024",
+"url": "https://www.ocap.it/images/cataloghi/2024/OCAP_STEERING__SUSPENSION.pdf#page=1344",
+"page": "стр. 1328",
+"note": "8200688871 — номер рычага, не втулки",
+"st": "catalog"
+},
+{
+"n": 105,
+"sys": "podveska_pered",
+"name": "Втулка переднего стабилизатора, 25 мм",
+"oe": [
+"546131253R"
+],
+"alt": {
+"FAST": "FT18033"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1022",
+"page": "стр. 1010",
+"note": "Измерить диаметр штанги — на нашей машине не подтверждён",
+"st": "catalog"
+},
+{
+"n": 107,
+"sys": "podveska_pered",
+"name": "Подшипник передней ступицы, комплект",
+"oe": [
+"402103708R"
+],
+"alt": {
+"FAST": "FT22117"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1023",
+"page": "стр. 1011",
+"note": "Не ступица в сборе; сверить энкодер ABS",
 "st": "catalog"
 }
 ]
