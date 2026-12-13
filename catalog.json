@@ -1014,6 +1014,158 @@
 "note": "Сверить код КПП",
 "st": "catalog",
 "fit": "fwd"
+},
+{
+"n": 65,
+"sys": "kpp",
+"name": "Комплект сцепления: диск + корзина, без выжимного (260 мм, 21 зуб)",
+"oe": [
+"302052305R",
+"302056114R",
+"302057116R"
+],
+"alt": {
+"Valeo": "832029"
+},
+"src": "Valeo Tech Assist",
+"url": "https://www.valeoservice.com/en-com/techassist/supplier/21/product/832029?country=FR",
+"page": "",
+"note": "сверить код КПП и двигателя",
+"st": "catalog"
+},
+{
+"n": 66,
+"sys": "kpp",
+"name": "Комплект сцепления с гидравлическим выжимным (CSC), 260 мм",
+"oe": [
+"302186786R",
+"302188875R",
+"302057116R"
+],
+"alt": {
+"Valeo": "834550"
+},
+"src": "Valeo Tech Assist",
+"url": "https://www.valeoservice.com/en-com/techassist/supplier/21/product/834550?country=FR",
+"page": "",
+"note": "В кросс-списке могут быть номера отдельных компонентов; сверить код КПП и двигателя",
+"st": "catalog"
+},
+{
+"n": 67,
+"sys": "kpp",
+"name": "Маховик двухмассовый",
+"oe": [
+"123003319R",
+"123006693R",
+"123009802R",
+"123106337R",
+"123109656R"
+],
+"alt": {
+"Valeo": "836962"
+},
+"src": "Valeo Tech Assist",
+"url": "https://www.valeoservice.com/en-com/techassist/supplier/21/product/836962?country=FR",
+"page": "",
+"note": "Одномассовый вариант для нашей версии не найден; сверить код КПП и двигателя",
+"st": "catalog"
+},
+{
+"n": 68,
+"sys": "kpp",
+"name": "Рабочий цилиндр с выжимным (CSC), 31 мм",
+"oe": [
+"306202443R",
+"8200902797",
+"8201035313"
+],
+"alt": {
+"Valeo/FTE": "1100731 → 1100631"
+},
+"src": "Valeo Tech Assist",
+"url": "https://www.valeoservice.com/en-com/techassist/supplier/21/product/1100731?country=CI_cote_ivoire",
+"page": "",
+"note": "Связь с 7485131707 не найдена; сверить код КПП и двигателя",
+"st": "catalog"
+},
+{
+"n": 69,
+"sys": "kpp",
+"name": "Главный цилиндр сцепления",
+"oe": [
+"8200673232"
+],
+"alt": {
+"FAST": "FT68040"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1033",
+"page": "стр. 1021",
+"note": "Сверить крепление к педали и датчик",
+"st": "catalog"
+},
+{
+"n": 70,
+"sys": "kpp",
+"name": "Трубка гидропривода сцепления",
+"oe": [
+"308514690R"
+],
+"alt": {},
+"src": "EuroFrance, оригинальная деталь",
+"url": "https://eurofrance.co.uk/hydraulic-hose-original-master-iii-movano-nv400-308514690r.html",
+"page": "",
+"note": "Сверить трассу и разъёмы",
+"st": "catalog"
+},
+{
+"n": 71,
+"sys": "kpp",
+"name": "Масло КПП: ELF TRANSELF NFX SAE 75W (API GL-4)",
+"oe": [],
+"alt": {
+"ELF": "TRANSELF NFX 75W"
+},
+"src": "TotalEnergies / ELF, официальный каталог",
+"url": "https://lubricants.catalog.totalenergies.com/catalog-gr/en_UK/vmm_tranself-nfx-sae-75w",
+"page": "",
+"note": "Допуск RENAULT PXX. Объём 2,7 л — только для КПП PF6 (Eco Torque); код нашей КПП не подтверждён",
+"st": "catalog"
+},
+{
+"n": 72,
+"sys": "kpp",
+"name": "Тросы переключения передач, комплект",
+"oe": [
+"7700314710",
+"7701470938"
+],
+"alt": {
+"FAST": "FT73031"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1034",
+"page": "стр. 1022",
+"note": "Длины 970/676 + 1102/794 мм; сверить код КПП и двигателя",
+"st": "catalog"
+},
+{
+"n": 73,
+"sys": "kpp",
+"name": "Выключатель заднего хода",
+"oe": [
+"8200209496",
+"8200771472"
+],
+"alt": {
+"FAST": "FT81034"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1035",
+"page": "стр. 1023",
+"note": "Не датчик нейтрали; сверить код КПП и двигателя",
+"st": "catalog"
 }
 ]
 }
