@@ -631,6 +631,137 @@
 "FAST": "FT35162"
 },
 "st": "catalog"
+},
+{
+"n": 42,
+"sys": "navesnoe",
+"name": "Поликлиновой ремень 7PK1673",
+"oe": [],
+"alt": {
+"Dayco": "7PK1673S"
+},
+"src": "Dayco, открытый каталог",
+"url": "https://www.dayco.com/emea-en/product-details/7PK1673S/",
+"page": "",
+"st": "catalog"
+},
+{
+"n": 43,
+"sys": "navesnoe",
+"name": "Натяжитель ремня в сборе",
+"oe": [
+"117500969R",
+"117507568R"
+],
+"alt": {
+"FAST": "FT44621"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1027",
+"page": "стр. 1015",
+"note": "Сверить механизм и крепления",
+"st": "catalog"
+},
+{
+"n": 44,
+"sys": "navesnoe",
+"name": "Обводной ролик ремня",
+"oe": [
+"119230001R"
+],
+"alt": {
+"FAST": "FT44203"
+},
+"src": "FAST, карточка производителя",
+"url": "https://fastoriginal.eu/katalog/pl/czesc-2/ft44203/",
+"page": "",
+"st": "catalog"
+},
+{
+"n": 45,
+"sys": "navesnoe",
+"name": "Шкив генератора с обгонной муфтой",
+"oe": [
+"7701071376",
+"8200489514",
+"8201432084"
+],
+"alt": {
+"FAST": "FT45629"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1027",
+"page": "стр. 1015",
+"note": "Сверить с моделью генератора",
+"st": "catalog"
+},
+{
+"n": 46,
+"sys": "navesnoe",
+"name": "Генератор 230 А, 7 ручьёв",
+"oe": [
+"231007619R"
+],
+"alt": {
+"AS-PL": "A3705S",
+"Valeo": "443338"
+},
+"src": "AS-PL, открытый каталог",
+"url": "https://as-pl.com/en/p/A3705S",
+"page": "",
+"note": "Разъём PL_2800, COM ID 42; сверить маркировку",
+"st": "catalog"
+},
+{
+"n": 47,
+"sys": "navesnoe",
+"name": "Шкив коленвала",
+"oe": [
+"8200805671"
+],
+"alt": {
+"FAST": "FT45587"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1027",
+"page": "стр. 1015",
+"note": "Демпферное исполнение не подтверждено",
+"st": "catalog"
+},
+{
+"n": 48,
+"sys": "navesnoe",
+"name": "Компрессор кондиционера",
+"oe": [
+"8200454172",
+"8200577732"
+],
+"alt": {
+"FAST": "FT56320"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1030",
+"page": "стр. 1018",
+"note": "Общий каталог Master III; сверить маркировку и хладагент",
+"st": "catalog"
+},
+{
+"n": 49,
+"sys": "navesnoe",
+"name": "Стартер 12 В, 2,2 кВт",
+"oe": [
+"233003025R",
+"233003407R",
+"233009813R"
+],
+"alt": {
+"AS-PL": "S3229S"
+},
+"src": "AS-PL, открытый каталог",
+"url": "https://as-pl.com/en/p/S3229S",
+"page": "",
+"note": "Start&Stop не подтверждён; сверить маркировку",
+"st": "catalog"
 }
 ]
 }
