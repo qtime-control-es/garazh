@@ -762,6 +762,258 @@
 "page": "",
 "note": "Start&Stop не подтверждён; сверить маркировку",
 "st": "catalog"
+},
+{
+"n": 50,
+"sys": "dvigatel",
+"name": "Свеча накаливания",
+"oe": [
+"110655813R",
+"8200561251"
+],
+"alt": {
+"FAST": "FT82721"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1036",
+"page": "стр. 1024",
+"note": "сверить код двигателя (M9T716 / M9T880)",
+"st": "catalog"
+},
+{
+"n": 51,
+"sys": "dvigatel",
+"name": "Прокладки клапанной крышки, комплект",
+"oe": [
+"7701479111"
+],
+"alt": {
+"FAST": "FT49001"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1028",
+"page": "стр. 1016",
+"note": "сверить код двигателя (M9T716 / M9T880)",
+"st": "catalog"
+},
+{
+"n": 52,
+"sys": "dvigatel",
+"name": "Сальник коленвала (вероятно передний)",
+"oe": [
+"7701476858"
+],
+"alt": {
+"FAST": "FT49814"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1028",
+"page": "стр. 1016",
+"note": "Сторона не указана; сверить код двигателя (M9T716 / M9T880)",
+"st": "catalog"
+},
+{
+"n": 53,
+"sys": "dvigatel",
+"name": "Сальник коленвала (вероятно задний), 94×161/192×10",
+"oe": [
+"7701476859"
+],
+"alt": {
+"FAST": "FT49815"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1028",
+"page": "стр. 1016",
+"note": "Сторона не указана; сверить код двигателя (M9T716 / M9T880)",
+"st": "catalog"
+},
+{
+"n": 54,
+"sys": "dvigatel",
+"name": "Комплект цепи ГРМ 2.3 dCi Bi-Turbo",
+"oe": [
+"8201012338"
+],
+"alt": {
+"FAST": "FT41907"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1026",
+"page": "стр. 1014",
+"note": "Состав комплекта не подтверждён; сверить код двигателя (M9T716 / M9T880)",
+"st": "catalog"
+},
+{
+"n": 55,
+"sys": "dvigatel",
+"name": "Датчик положения распредвала, 3 контакта",
+"oe": [
+"237310776R",
+"237312832R",
+"237317626R"
+],
+"alt": {
+"FAST": "FT75103"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1034",
+"page": "стр. 1022",
+"note": "сверить код двигателя (M9T716 / M9T880)",
+"st": "catalog"
+},
+{
+"n": 56,
+"sys": "nadduv",
+"name": "Датчик давления во впуске (наддува), 11–306 кПа",
+"oe": [
+"223650001R"
+],
+"alt": {
+"Meat&Doria": "82231"
+},
+"src": "Meat&Doria, каталог производителя",
+"url": "https://www.meat-doria.com/fr/product_meat/82231",
+"page": "",
+"note": "Место установки и сверить код двигателя (M9T716 / M9T880)",
+"st": "catalog"
+},
+{
+"n": 57,
+"sys": "nadduv",
+"name": "Расходомер воздуха (ДМРВ)",
+"oe": [
+"8200914647"
+],
+"alt": {
+"Meat&Doria": "86356E"
+},
+"src": "Meat&Doria, каталог производителя",
+"url": "https://www.meat-doria.com/en/product_meat/86356E",
+"page": "",
+"note": "Маркировка H8200702183; сверить код двигателя (M9T716 / M9T880)",
+"st": "catalog"
+},
+{
+"n": 58,
+"sys": "ohlazhdenie",
+"name": "Датчик температуры охлаждающей жидкости, 2 контакта",
+"oe": [
+"226301872R"
+],
+"alt": {
+"FAST": "FT80129"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1034",
+"page": "стр. 1022",
+"note": "сверить код двигателя (M9T716 / M9T880)",
+"st": "catalog"
+},
+{
+"n": 59,
+"sys": "dvigatel",
+"name": "Датчик давления масла",
+"oe": [
+"8200671272",
+"8200970474"
+],
+"alt": {
+"FAST": "FT80004"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1034",
+"page": "стр. 1022",
+"note": "сверить код двигателя (M9T716 / M9T880)",
+"st": "catalog"
+},
+{
+"n": 60,
+"sys": "toplivo",
+"name": "Форсунка Common Rail Continental/VDO",
+"oe": [
+"166000372R",
+"166007840R",
+"166092452R",
+"166093282R"
+],
+"alt": {
+"Continental/VDO": "A2C3335190080"
+},
+"src": "Turbo Speed (мастерская)",
+"url": "https://turbospeed.co.uk/shop/injectors/continental-vdo-a2c3335190080-diesel-injector",
+"page": "",
+"note": "Источник — мастерская, не заводской каталог; сверить производителя штатной форсунки",
+"st": "catalog"
+},
+{
+"n": 61,
+"sys": "toplivo",
+"name": "ТНВД Bosch Common Rail",
+"oe": [
+"8200839866",
+"8200950483",
+"8201024002"
+],
+"alt": {
+"Bosch": "0445010205"
+},
+"src": "Turbo Speed (мастерская)",
+"url": "https://turbospeed.co.uk/shop/high-pressure-fuel-pumps/bosch-0445010205-high-pressure-fuel-pump",
+"page": "",
+"note": "Источник — мастерская; сверить маркировку насоса",
+"st": "catalog"
+},
+{
+"n": 62,
+"sys": "dvigatel",
+"name": "Правая опора двигателя",
+"oe": [
+"112108180R"
+],
+"alt": {
+"FAST": "FT52494"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1028",
+"page": "стр. 1016",
+"note": "сверить код двигателя (M9T716 / M9T880)",
+"st": "catalog",
+"fit": "fwd"
+},
+{
+"n": 63,
+"sys": "dvigatel",
+"name": "Левая опора силового агрегата (КПП)",
+"oe": [
+"8200676857"
+],
+"alt": {
+"FAST": "FT52493"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1028",
+"page": "стр. 1016",
+"note": "Сверить код КПП",
+"st": "catalog",
+"fit": "fwd"
+},
+{
+"n": 64,
+"sys": "dvigatel",
+"name": "Реактивная опора (задняя тяга)",
+"oe": [
+"8200675206"
+],
+"alt": {
+"FAST": "FT52496"
+},
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1029",
+"page": "стр. 1017",
+"note": "Сверить код КПП",
+"st": "catalog",
+"fit": "fwd"
 }
 ]
 }
