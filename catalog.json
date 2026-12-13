@@ -1,0 +1,636 @@
+{
+"updated": "2026-12-13",
+"note": "Номера из открытых каталогов. Применимость к конкретной машине не подтверждена.",
+"items": [
+{
+"n": 1,
+"sys": "nadduv",
+"name": "Воздушный фильтр двигателя",
+"oe": [
+"7485145004"
+],
+"src": "Renault Trucks PR200 (2024)",
+"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
+"page": "стр. 8",
+"alt": {
+"MANN": "C 30 011"
+},
+"st": "catalog"
+},
+{
+"n": 2,
+"sys": "dvigatel",
+"name": "Масляный фильтр",
+"oe": [
+"7485149008"
+],
+"src": "Renault Trucks PR200 (2024)",
+"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
+"page": "стр. 8",
+"st": "catalog"
+},
+{
+"n": 3,
+"sys": "kondicioner",
+"name": "Салонный фильтр",
+"oe": [
+"7485154094"
+],
+"src": "Renault Trucks PR200 (2024)",
+"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
+"page": "стр. 8",
+"st": "catalog"
+},
+{
+"n": 4,
+"sys": "omyvatel",
+"name": "Щётки стеклоочистителя, комплект 2 шт.",
+"oe": [
+"7485146724"
+],
+"src": "Renault Trucks PR200 (2024)",
+"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
+"page": "стр. 7",
+"st": "catalog"
+},
+{
+"n": 5,
+"sys": "kpp",
+"name": "Рабочий цилиндр сцепления",
+"oe": [
+"7485131707"
+],
+"src": "Renault Trucks PR200 (2024)",
+"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
+"page": "стр. 6",
+"st": "catalog"
+},
+{
+"n": 6,
+"sys": "podveska_pered",
+"name": "Подшипник колеса, комплект",
+"oe": [
+"7485141467"
+],
+"src": "Renault Trucks PR200 (2024)",
+"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
+"page": "стр. 7",
+"note": "Ось не указана",
+"st": "catalog"
+},
+{
+"n": 7,
+"sys": "tormoza",
+"name": "Тормозные колодки, комплект",
+"oe": [
+"7485153875"
+],
+"src": "Renault Trucks PR200 (2024)",
+"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
+"page": "стр. 9",
+"note": "Ось не указана",
+"st": "catalog"
+},
+{
+"n": 8,
+"sys": "tormoza",
+"name": "Тормозные колодки, комплект",
+"oe": [
+"7485153877"
+],
+"src": "Renault Trucks PR200 (2024)",
+"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
+"page": "стр. 9",
+"note": "Ось не указана",
+"st": "catalog"
+},
+{
+"n": 9,
+"sys": "tormoza",
+"name": "Тормозной диск",
+"oe": [
+"7485124209"
+],
+"src": "Renault Trucks PR200 (2024)",
+"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
+"page": "стр. 9",
+"note": "Ось и размер не указаны",
+"st": "catalog"
+},
+{
+"n": 10,
+"sys": "toplivo",
+"name": "Топливный фильтр (система Sogefi, заклёпанная крышка)",
+"oe": [
+"164004350R",
+"7485156798"
+],
+"src": "MANN-FILTER WK 12 009",
+"url": "https://www.mann-filter.com/en/catalog/search-results/product.html/wk12009_mann-filter.html",
+"page": "",
+"alt": {
+"MANN": "WK 12 009"
+},
+"note": "Ø90×183 мм. Вариант исполнения — сверить по корпусу",
+"st": "catalog"
+},
+{
+"n": 11,
+"sys": "toplivo",
+"name": "Топливный фильтр-элемент (система MAHLE)",
+"oe": [
+"164031219R",
+"164039475R",
+"164033036R",
+"164039560R",
+"164038899R",
+"164003560R",
+"1640500Q0J",
+"7485145678",
+"7485135415"
+],
+"src": "MANN-FILTER PU 9009 z KIT",
+"url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/pu9009zkit_mann-filter.html",
+"page": "",
+"alt": {
+"MANN": "PU 9009 z KIT"
+},
+"note": "Ø84×144 мм. Вариант исполнения — сверить по корпусу",
+"st": "catalog"
+},
+{
+"n": 12,
+"sys": "ohlazhdenie",
+"name": "Радиатор двигателя, вариант с 2020",
+"oe": [
+"214106556R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1029",
+"page": "стр. 1017",
+"alt": {
+"FAST": "FT55024"
+},
+"st": "catalog"
+},
+{
+"n": 13,
+"sys": "ohlazhdenie",
+"name": "Радиатор двигателя, другой вариант",
+"oe": [
+"214101169R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1029",
+"page": "стр. 1017",
+"alt": {
+"FAST": "FT55211"
+},
+"st": "catalog"
+},
+{
+"n": 14,
+"sys": "ohlazhdenie",
+"name": "Радиатор двигателя, другой вариант",
+"oe": [
+"214005447R",
+"214107695R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1029",
+"page": "стр. 1017",
+"alt": {
+"FAST": "FT55283"
+},
+"st": "catalog"
+},
+{
+"n": 15,
+"sys": "egr_vyhlop",
+"name": "Охладитель EGR",
+"oe": [
+"214C10001R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1029",
+"page": "стр. 1017",
+"alt": {
+"FAST": "FT55210"
+},
+"st": "catalog"
+},
+{
+"n": 16,
+"sys": "ohlazhdenie",
+"name": "Масляный теплообменник с фильтром",
+"oe": [
+"8201005241"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1029",
+"page": "стр. 1017",
+"alt": {
+"FAST": "FT55413"
+},
+"st": "catalog"
+},
+{
+"n": 17,
+"sys": "ohlazhdenie",
+"name": "Масляный теплообменник",
+"oe": [
+"8201005235"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1029",
+"page": "стр. 1017",
+"alt": {
+"FAST": "FT55425"
+},
+"st": "catalog"
+},
+{
+"n": 18,
+"sys": "nadduv",
+"name": "Интеркулер",
+"oe": [
+"144960015R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1030",
+"page": "стр. 1018",
+"alt": {
+"FAST": "FT55528"
+},
+"st": "catalog"
+},
+{
+"n": 19,
+"sys": "ohlazhdenie",
+"name": "Вентилятор радиатора с кожухом",
+"oe": [
+"214754524R",
+"921205226R",
+"921209221R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1030",
+"page": "стр. 1018",
+"alt": {
+"FAST": "FT56078"
+},
+"st": "catalog"
+},
+{
+"n": 20,
+"sys": "ohlazhdenie",
+"name": "Помпа охлаждения 2.3 dCi",
+"oe": [
+"210102433R",
+"8200944976"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1030",
+"page": "стр. 1018",
+"alt": {
+"FAST": "FT57197"
+},
+"st": "catalog"
+},
+{
+"n": 21,
+"sys": "ohlazhdenie",
+"name": "Термостат, комплект",
+"oe": [
+"8200978549"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1030",
+"page": "стр. 1018",
+"alt": {
+"FAST": "FT58177"
+},
+"st": "catalog"
+},
+{
+"n": 22,
+"sys": "podveska_pered",
+"name": "Передний амортизатор, левый/правый",
+"oe": [
+"543020044R",
+"543029774R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1020",
+"page": "стр. 1008",
+"alt": {
+"FAST": "FT11317"
+},
+"st": "catalog"
+},
+{
+"n": 23,
+"sys": "podveska_zad",
+"name": "Задний амортизатор (передний привод)",
+"oe": [
+"562100015R",
+"562106844R",
+"562109362R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1020",
+"page": "стр. 1008",
+"alt": {
+"FAST": "FT11318"
+},
+"fit": "fwd",
+"st": "catalog"
+},
+{
+"n": 24,
+"sys": "podveska_zad",
+"name": "Задний амортизатор (задний привод 3,5 т)",
+"oe": [
+"562100016R",
+"562101910R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1020",
+"page": "стр. 1008",
+"alt": {
+"FAST": "FT11319"
+},
+"fit": "no",
+"st": "catalog"
+},
+{
+"n": 25,
+"sys": "podveska_pered",
+"name": "Пружина передней подвески",
+"oe": [
+"540103937R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1021",
+"page": "стр. 1009",
+"alt": {
+"FAST": "FT12284"
+},
+"note": "Сверить по нагрузке на ось",
+"st": "catalog"
+},
+{
+"n": 26,
+"sys": "podveska_pered",
+"name": "Поворотный кулак, левый",
+"oe": [
+"400150081R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1021",
+"page": "стр. 1009",
+"alt": {
+"FAST": "FT13534"
+},
+"st": "catalog"
+},
+{
+"n": 27,
+"sys": "podveska_pered",
+"name": "Поворотный кулак, правый",
+"oe": [
+"400103826R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1021",
+"page": "стр. 1009",
+"alt": {
+"FAST": "FT13535"
+},
+"st": "catalog"
+},
+{
+"n": 28,
+"sys": "rulevoe",
+"name": "Рулевой наконечник, левый",
+"oe": [
+"485206730R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1022",
+"page": "стр. 1010",
+"alt": {
+"FAST": "FT16075"
+},
+"st": "catalog"
+},
+{
+"n": 29,
+"sys": "rulevoe",
+"name": "Рулевой наконечник, правый",
+"oe": [
+"485200780R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1022",
+"page": "стр. 1010",
+"alt": {
+"FAST": "FT16076"
+},
+"st": "catalog"
+},
+{
+"n": 30,
+"sys": "rulevoe",
+"name": "Пыльник рулевой рейки, левый/правый",
+"oe": [
+"482037616R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1022",
+"page": "стр. 1010",
+"alt": {
+"FAST": "FT20004"
+},
+"st": "catalog"
+},
+{
+"n": 31,
+"sys": "podveska_pered",
+"name": "Стойка стабилизатора, левая/правая",
+"oe": [
+"546180004R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1023",
+"page": "стр. 1011",
+"alt": {
+"FAST": "FT20578"
+},
+"st": "catalog"
+},
+{
+"n": 32,
+"sys": "tormoza",
+"name": "Передние колодки, с датчиком",
+"oe": [
+"410601061R",
+"410604386R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1024",
+"page": "стр. 1012",
+"alt": {
+"FAST": "FT29536"
+},
+"st": "catalog"
+},
+{
+"n": 33,
+"sys": "tormoza",
+"name": "Задние колодки, односкатные колёса",
+"oe": [
+"440600264R",
+"440601147R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1024",
+"page": "стр. 1012",
+"alt": {
+"FAST": "FT29538"
+},
+"fit": "fwd",
+"st": "catalog"
+},
+{
+"n": 34,
+"sys": "tormoza",
+"name": "Задние колодки, сдвоенные колёса",
+"oe": [
+"440600866R",
+"440600941R",
+"440606011R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1024",
+"page": "стр. 1012",
+"alt": {
+"FAST": "FT29537"
+},
+"fit": "no",
+"st": "catalog"
+},
+{
+"n": 35,
+"sys": "tormoza",
+"name": "Передний диск, вентилируемый",
+"oe": [
+"8660003514"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1024",
+"page": "стр. 1012",
+"alt": {
+"FAST": "FT31126"
+},
+"st": "catalog"
+},
+{
+"n": 36,
+"sys": "tormoza",
+"name": "Задний диск, сплошной (передний привод)",
+"oe": [
+"8660003519"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1024",
+"page": "стр. 1012",
+"alt": {
+"FAST": "FT31127"
+},
+"fit": "fwd",
+"st": "catalog"
+},
+{
+"n": 37,
+"sys": "tormoza",
+"name": "Передний суппорт, правый, без скобы",
+"oe": [
+"410015070R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1025",
+"page": "стр. 1013",
+"alt": {
+"FAST": "FT32140"
+},
+"st": "catalog"
+},
+{
+"n": 38,
+"sys": "tormoza",
+"name": "Передний суппорт, левый, без скобы",
+"oe": [
+"410110092R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1025",
+"page": "стр. 1013",
+"alt": {
+"FAST": "FT32141"
+},
+"st": "catalog"
+},
+{
+"n": 39,
+"sys": "tormoza",
+"name": "Задний суппорт, левый, 48 мм, без скобы",
+"oe": [
+"440111516R",
+"440113887R",
+"440114638R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1025",
+"page": "стр. 1013",
+"alt": {
+"FAST": "FT32192"
+},
+"st": "catalog"
+},
+{
+"n": 40,
+"sys": "tormoza",
+"name": "Задний суппорт, правый, 48 мм, без скобы",
+"oe": [
+"440010814R",
+"440013425R",
+"440013972R"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1025",
+"page": "стр. 1013",
+"alt": {
+"FAST": "FT32193"
+},
+"st": "catalog"
+},
+{
+"n": 41,
+"sys": "tormoza",
+"name": "Задний тормозной шланг, 620 мм, M10×1",
+"oe": [
+"462101752R",
+"462102638R",
+"8200735348"
+],
+"src": "Каталог FAST, Master 10> / Movano / NV400",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1025",
+"page": "стр. 1013",
+"alt": {
+"FAST": "FT35162"
+},
+"st": "catalog"
+}
+]
+}
