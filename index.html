@@ -24,7 +24,25 @@ header p{margin:2px 0 0;color:var(--mut);font-size:14px}
 #info .row button{flex:1 1 auto;font-size:14px}
 #info .x{position:absolute;top:6px;right:6px;min-height:36px;width:36px;padding:0;font-size:20px;background:transparent;border-color:transparent}
 @media (max-width:640px){#info{top:auto;left:12px;right:12px;width:auto;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 150px)}}
-#bar{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(720px,calc(100% - 24px));background:var(--pan);border:1px solid #23406b;border-radius:16px;padding:10px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;backdrop-filter:blur(6px)}
+#info{max-height:calc(100% - 250px);overflow:auto}
+#info .lnk{display:block;min-height:32px;padding:0;margin-top:2px;background:transparent;border:0;color:var(--mut);font-size:13px;text-align:left;text-decoration:underline;text-underline-offset:3px}
+#info .g{margin-top:10px}
+#info ul.cmp{list-style:none;margin:4px 0 0;padding:0;font-size:14px}
+#info ul.cmp li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid #1c3558}
+#info ul.cmp li span:first-child{flex:1 1 auto}
+#info ul.cmp .num{flex:none;color:var(--mut);font-size:12px;white-space:nowrap;align-self:center}
+#info.min p,#info.min .cmp,#info.min .chips,#info.min .g{display:none}
+#info .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+#info .chips button{min-height:36px;font-size:13px;padding:0 10px}
+#list .sh{display:block;width:100%;text-align:left;background:transparent;border:0;color:var(--acc);font-size:14px;font-weight:600;margin-top:8px;padding:0 8px;min-height:38px}
+@media (max-width:640px){#info{max-height:calc(100% - 330px - env(safe-area-inset-bottom))}}
+#list{position:fixed;top:70px;left:18px;width:min(340px,calc(100% - 36px));max-height:calc(100% - 250px);overflow:auto;background:var(--pan);border:1px solid #23406b;border-radius:14px;padding:10px 12px;display:none;backdrop-filter:blur(6px)}
+#list input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;color:var(--ink);background:#0d2140;border:1px solid #2c5288;border-radius:10px;min-height:44px;padding:0 12px}
+#list .g{color:var(--acc);font-size:13px;margin:12px 0 4px}
+#list .it{display:block;width:100%;text-align:left;background:transparent;border-color:transparent;font-size:15px;padding:0 8px}
+#list .it:hover{background:#163058}
+@media (max-width:640px){#list{top:12px;left:12px;right:12px;width:auto;max-height:calc(100% - 200px - env(safe-area-inset-bottom))}}
+#bar{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(880px,calc(100% - 24px));background:var(--pan);border:1px solid #23406b;border-radius:16px;padding:10px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;backdrop-filter:blur(6px)}
 button{font:inherit;font-size:15px;color:var(--ink);background:#163058;border:1px solid #2c5288;border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer}
 button.on{background:var(--acc);color:#04201d;border-color:var(--acc)}
 button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
@@ -35,12 +53,14 @@ input[type=range]{flex:1;accent-color:var(--acc);height:44px}
 <canvas id="c"></canvas>
 <header><h1>Master: разлёт на детали</h1><p>Проба СТО: кузов, салон и вся механика. Крутите пальцем, нажмите на деталь.</p></header>
 <div id="info"></div>
+<div id="list"></div>
 <div id="load">Загрузка модели…</div>
 <div id="bar">
 <button id="go">Разобрать</button>
 <label>Разлёт <input id="k" type="range" min="0" max="1" step="0.01" value="0"></label>
 <button id="kz">Снять кузов</button>
 <button id="xr">Рентген</button>
+<button id="ls">Детали</button>
 <button id="rs">↺</button>
 </div>
 <script>addEventListener("error",e=>{const l=document.getElementById("load");if(l)l.textContent="Ошибка: "+e.message})</script><script src="app.js"></script></body></html>
