@@ -2378,6 +2378,222 @@
 "page": "стр. 126",
 "note": "30×52×7/11 (AM Gears: 30×52×8); кандидат",
 "st": "catalog"
+},
+{
+"n": 190,
+"sys": "elektrika",
+"name": "Аккумулятор EFB 95 А·ч, 850 А (плюс справа)",
+"oe": [
+"244108926R"
+],
+"alt": {
+"VARTA": "595500085 (по характеристикам)"
+},
+"src": "KRIK.BG, оригинальный аккумулятор",
+"url": "https://krik.bg/products/akumulator-renault-master-efb-95ah-850a-nad-87-445e88e47",
+"page": "",
+"note": "L5, ~350×170×190 мм. VARTA — совпадение характеристик, не прямой кросс. Сверить этикетку своей батареи",
+"st": "catalog"
+},
+{
+"n": 191,
+"sys": "elektrika",
+"name": "Датчик тока аккумулятора (минусовая клемма)",
+"oe": [
+"250820605R"
+],
+"alt": {},
+"src": "Maresia Parts, б/у с Master 2022",
+"url": "https://www.maresiaparts.nl/en/renault-master-battery-sensor-19705181",
+"page": "",
+"note": "Сверить разъём и маркировку",
+"st": "catalog"
+},
+{
+"n": 192,
+"sys": "elektrika",
+"name": "Лампы (галоген): H7 ближний, H1 дальний, H16 ПТФ",
+"oe": [],
+"alt": {},
+"src": "Руководство Renault Master 2020 (копия в сети)",
+"url": "https://rtds.ru/upload/iblock/bc6/bc679b6ca888eac99a32c70003eea5b8.pdf#page=287",
+"page": "стр. 5.21–5.25",
+"note": "Поворот PY21W; стоп/габарит P21/5W; задний ход и ПТФ P21W; 3-й стоп W16W; номер W5W; повторитель WY5W или P21W",
+"st": "catalog"
+},
+{
+"n": 193,
+"sys": "elektrika",
+"name": "Предохранители: схема блоков",
+"oe": [],
+"alt": {},
+"src": "Руководство Renault Master 2020 (копия в сети)",
+"url": "https://rtds.ru/upload/iblock/bc6/bc679b6ca888eac99a32c70003eea5b8.pdf#page=293",
+"page": "стр. 5.27–5.31",
+"note": "Номиналы — по крышке блока и снятому предохранителю",
+"st": "catalog"
+},
+{
+"n": 194,
+"sys": "kondicioner",
+"name": "Хладагент R1234yf 570 г; масло 120 мл",
+"oe": [],
+"alt": {
+"Renault": "масло VC100YF",
+"MAHLE": "PAO 68 AA1 / PAG ISO 46 YF"
+},
+"src": "MAHLE, справочник заправочных объёмов 2024",
+"url": "https://aircotechniek-production.s3.eu-central-1.amazonaws.com/documents/Vulhoeveelheden_Mahle_Cars_Vans_Trucks_2024-25.pdf#page=148",
+"page": "стр. 148",
+"note": "Для Master III 2.3 dCi с 2017; сверить наклейку под капотом",
+"st": "catalog"
+},
+{
+"n": 195,
+"sys": "kondicioner",
+"name": "Вставка фильтра-осушителя кондиционера",
+"oe": [
+"921921853R"
+],
+"alt": {
+"NRF": "33370"
+},
+"src": "NRF, карточка 33370",
+"url": "https://webshop.nrf.eu/automotive/renault-5160.html",
+"page": "",
+"note": "Картридж 25×200 мм; применимость к Master (M9T726 FWD) — Ersatzteileprofi",
+"st": "catalog"
+},
+{
+"n": 196,
+"sys": "kondicioner",
+"name": "Радиатор кондиционера (конденсер)",
+"oe": [
+"921005824R"
+],
+"alt": {
+"FAST": "FT55315"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1029",
+"page": "стр. 1017",
+"note": "Сверить размер и штуцеры",
+"st": "catalog"
+},
+{
+"n": 197,
+"sys": "omyvatel",
+"name": "Насос омывателя (8200246091) и бачок (289100030R)",
+"oe": [
+"8200246091",
+"289100030R"
+],
+"alt": {
+"FAST": "FT95901 (насос)"
+},
+"src": "AUBIRI, карточки насоса и бачка",
+"url": "https://www.aubiri.eu/windshield-washer-motor-renault-master-since-1998-trafic-2001-2014-kangoo-since-2008-p61180/",
+"page": "",
+"note": "Насос и бачок — разные детали; бачок: aubiri.eu p44074",
+"st": "catalog"
+},
+{
+"n": 199,
+"sys": "kuzov",
+"name": "Стекло левого зеркала, верхнее, с подогревом",
+"oe": [
+"963662420R"
+],
+"alt": {
+"FAST": "FT88595"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1040",
+"page": "стр. 1028",
+"note": "Нижнее широкоугольное — другая деталь",
+"st": "catalog"
+},
+{
+"n": 200,
+"sys": "kuzov",
+"name": "Стекло правого зеркала, верхнее, с подогревом",
+"oe": [
+"963655132R"
+],
+"alt": {
+"FAST": "FT88596"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1040",
+"page": "стр. 1028",
+"note": "Нижнее широкоугольное — другая деталь",
+"st": "catalog"
+},
+{
+"n": 201,
+"sys": "kuzov",
+"name": "Наружная ручка двери (перед/сдвижная/задняя)",
+"oe": [
+"806073022R"
+],
+"alt": {
+"FAST": "FT94556"
+},
+"src": "AUBIRI, оригинальная Renault",
+"url": "https://www.aubiri.eu/outer-door-handle-renault-master-since-2010-front-sliding-rear-door-p55570/",
+"page": "",
+"note": "Только ручка, без замка; сверить цилиндр",
+"st": "catalog"
+},
+{
+"n": 202,
+"sys": "kuzov",
+"name": "Средний ролик правой сдвижной двери",
+"oe": [
+"777648642R",
+"777640623R",
+"8200661119"
+],
+"alt": {
+"FAST": "FT95582"
+},
+"src": "AUBIRI, карточка FAST",
+"url": "https://www.aubiri.com/sliding-door-roller-guide-renault-master-since-2010-right-middle-p44238/",
+"page": "",
+"note": "Верхний и нижний ролики не найдены",
+"st": "catalog"
+},
+{
+"n": 203,
+"sys": "kuzov",
+"name": "Фонарь задний левый (фургон)",
+"oe": [
+"265550023R"
+],
+"alt": {
+"FAST": "FT86358"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1037",
+"page": "стр. 1025",
+"note": "Исполнение VAN; сверить разъём и плату",
+"st": "catalog"
+},
+{
+"n": 204,
+"sys": "kuzov",
+"name": "Фонарь задний правый (фургон)",
+"oe": [
+"265500023R"
+],
+"alt": {
+"FAST": "FT86359"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1037",
+"page": "стр. 1025",
+"note": "Исполнение VAN; сверить разъём и плату",
+"st": "catalog"
 }
 ]
 }
