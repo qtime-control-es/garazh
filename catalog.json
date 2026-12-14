@@ -1134,7 +1134,7 @@
 "src": "TotalEnergies / ELF, официальный каталог",
 "url": "https://lubricants.catalog.totalenergies.com/catalog-gr/en_UK/vmm_tranself-nfx-sae-75w",
 "page": "",
-"note": "Допуск RENAULT PXX. Объём 2,7 л — только для КПП PF6 (Eco Torque); код нашей КПП не подтверждён",
+"note": "Допуск RENAULT PXX. Объём — см. №76 (2,7 л для PF6); наша КПП — кандидат PF6 (№74)",
 "st": "catalog"
 },
 {
@@ -1637,6 +1637,42 @@
 "note": "Номер с другой машины; колея, тормоза, нагрузку сверить",
 "st": "catalog",
 "fit": "fwd"
+},
+{
+"n": 74,
+"sys": "kpp",
+"name": "КПП: кандидат PF6 (индекс не определён)",
+"oe": [],
+"alt": {},
+"src": "AM Gears / Euroricambi, каталог (главная пара 67:16)",
+"url": "https://www.euroricambigroup.com/en/catalogue/amgears/62034/71/62034-pinion-gear-set-6716-renault-car",
+"page": "",
+"note": "По COC главная пара 4,1875 = 67/16 — совпадает с PF6. Полный ряд передач с индексом PF6 0xx не найден. Индекс прочитать на табличке КПП. Доп.: Schaeffler LuK — PF6 на Master",
+"st": "catalog"
+},
+{
+"n": 75,
+"sys": "dvigatel",
+"name": "Двигатель M9T G7 = M9T 726 (по справочнику Haynes)",
+"oe": [],
+"alt": {},
+"src": "Haynes, справочник Renault Master III 2010–2024",
+"url": "https://uk.haynes.com/pages/odb-fault-codes-car-renault-master-iii-2010-2024-p4",
+"page": "",
+"note": "Haynes: 2.3 dCi 150 = M9T-726 (G7); M9T-716 = F7, M9T-880 = D8. Не заводская таблица Renault — сверить с табличкой двигателя",
+"st": "catalog"
+},
+{
+"n": 76,
+"sys": "kpp",
+"name": "Объём масла КПП PF6: 2,7 л",
+"oe": [],
+"alt": {},
+"src": "Renault Trucks Oils, таблица смазочных материалов 07/2017",
+"url": "https://www.renault-trucks-oils.com/wp-content/uploads/2020/09/renault-trucks-oils-preconisation.pdf#page=3",
+"page": "стр. 3",
+"note": "Строка Master III FWD: PF6 / PA6 / PA0 — 2,7 л. Полная заправка или при замене — не указано; доливать до уровня",
+"st": "catalog"
 }
 ]
 }
