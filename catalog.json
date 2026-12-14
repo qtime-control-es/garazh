@@ -1904,6 +1904,234 @@
 "page": "стр. 3",
 "note": "Объём из таблицы 2017 г.; при прокачке нужно больше",
 "st": "catalog"
+},
+{
+"n": 140,
+"sys": "adblue",
+"name": "Бак AdBlue (с донора M9T 726)",
+"oe": [
+"208S85661R"
+],
+"alt": {},
+"src": "Desguaces Velázquez, б/у деталь",
+"url": "https://www.desguacesvelazquez.com/producto/motor-admision-escape/deposito-adblue/deposito-adblue-renault-master-iii-furgoneta-fv-2-3-dci-180-fwd-fv04-3/",
+"page": "",
+"note": "Донор 2023 FWD 180 л.с.; объём и насос в комплекте не указаны",
+"st": "catalog",
+"fit": "fwd"
+},
+{
+"n": 141,
+"sys": "adblue",
+"name": "Насос / модуль подачи AdBlue",
+"oe": [
+"204620353R"
+],
+"alt": {},
+"src": "AUBIRI, оригинальная Renault",
+"url": "https://www.aubiri.eu/adblue-pump-renault-master-opel-movano-since-2014-p170923/",
+"page": "",
+"note": "Master 2019–2024 FWD/RWD; сверить разъёмы и подогрев",
+"st": "catalog"
+},
+{
+"n": 142,
+"sys": "adblue",
+"name": "Форсунка-дозатор AdBlue",
+"oe": [
+"208993839R"
+],
+"alt": {},
+"src": "AUBIRI, оригинальная Renault",
+"url": "https://www.aubiri.eu/adblue-injector-renault-master-since-2010-2-3d-trafic-since-2014-1-6d-p87648/",
+"page": "",
+"note": "Master 2019–2024 2.3 dCi; сверить ревизию и разъём",
+"st": "catalog"
+},
+{
+"n": 143,
+"sys": "adblue",
+"name": "Датчик NOx, вариант 227905581R",
+"oe": [
+"227905581R"
+],
+"alt": {
+"Vitesco": "A3C0684850077"
+},
+"src": "Vitesco Technologies, Sales Info 24.05.2024",
+"url": "https://www.vitesco-technologies-aftermarket.com/getmedia/c45d27c4-3229-4b75-91b0-7864399a7b42/2024-05-24_VT_IAM_Sales_Info_P03.pdf#page=1",
+"page": "стр. 1",
+"note": "До или после SCR — не установлено. Доп.: AUBIRI, Master 2021–2024 2.3D",
+"st": "catalog"
+},
+{
+"n": 144,
+"sys": "adblue",
+"name": "Датчик NOx, вариант 227907578R",
+"oe": [
+"227907578R"
+],
+"alt": {
+"Vitesco": "AAA2104370077"
+},
+"src": "Vitesco Technologies, Sales Info 08.03.2024",
+"url": "https://www.vitesco-technologies-aftermarket.com/getmedia/3dd7378d-0d10-423f-90b3-53f2d26ab15e/2024-0~3.PDF#page=1",
+"page": "стр. 1",
+"note": "Место не установлено; б/у карточка — Master 2023 FWD 180 л.с.",
+"st": "catalog"
+},
+{
+"n": 145,
+"sys": "egr_vyhlop",
+"name": "Сажевый фильтр DPF (M9T 726)",
+"oe": [
+"200207377R"
+],
+"alt": {},
+"src": "HMK Auto, оригинальный DPF",
+"url": "https://hmkauto.ee/en/diesel-particulate-filter-dpf-fap-oem-renault-master-iii-2-3dci-2014-m9t-726",
+"page": "",
+"note": "Состав DOC/DPF/SCR не раскрыт; сверить маркировку корпуса",
+"st": "catalog"
+},
+{
+"n": 146,
+"sys": "egr_vyhlop",
+"name": "Датчик перепада давления DPF, 3 контакта",
+"oe": [
+"223212243R"
+],
+"alt": {
+"FAST": "FT54309"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1029",
+"page": "стр. 1017",
+"note": "В каталоге для 135 л.с. FWD; для 150 не подтверждено",
+"st": "catalog"
+},
+{
+"n": 147,
+"sys": "egr_vyhlop",
+"name": "Датчик температуры выхлопа, вариант 1",
+"oe": [
+"8200940349"
+],
+"alt": {
+"FAST": "FT80220"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1035",
+"page": "стр. 1023",
+"note": "Место (EGT1/2/3) не указано; сверить длину и разъём",
+"st": "catalog"
+},
+{
+"n": 148,
+"sys": "egr_vyhlop",
+"name": "Датчик температуры выхлопа, вариант 2",
+"oe": [
+"226400956R"
+],
+"alt": {
+"FAST": "FT80228"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1035",
+"page": "стр. 1023",
+"note": "Место не указано; не взаимозаменяем с №147 без сверки",
+"st": "catalog"
+},
+{
+"n": 149,
+"sys": "egr_vyhlop",
+"name": "Клапан EGR",
+"oe": [
+"147100385R",
+"147105543R",
+"8200796674"
+],
+"alt": {
+"FAST": "FT60211"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1031",
+"page": "стр. 1019",
+"note": "Применимость к M9T G7 2022 не уточнена; сверить разъём и фланцы",
+"st": "catalog"
+},
+{
+"n": 150,
+"sys": "egr_vyhlop",
+"name": "Прокладка клапана EGR",
+"oe": [
+"147222354R"
+],
+"alt": {
+"FAST": "FT50604"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1028",
+"page": "стр. 1016",
+"note": "Сверить форму и отверстия",
+"st": "catalog"
+},
+{
+"n": 151,
+"sys": "egr_vyhlop",
+"name": "Задний глушитель (с донора M9T 726)",
+"oe": [
+"201005105R"
+],
+"alt": {},
+"src": "Autoparts24, б/у деталь",
+"url": "https://www.autoparts-24.com/item/H_0001_23347387/",
+"page": "",
+"note": "Донор Master 2022 FWD 100 кВт; длину и подвесы для L3H2 сверить",
+"st": "catalog",
+"fit": "fwd"
+},
+{
+"n": 152,
+"sys": "egr_vyhlop",
+"name": "Резиновый подвес выхлопа",
+"oe": [
+"206510006R",
+"206510020R",
+"206511084R"
+],
+"alt": {
+"FAST": "FT84570"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1036",
+"page": "стр. 1024",
+"note": "Количество и места не указаны",
+"st": "catalog"
+},
+{
+"n": 153,
+"sys": "adblue",
+"name": "Схема датчиков: 2 NOx и 3 температуры (пример Master 3,5 т)",
+"oe": [],
+"alt": {},
+"src": "TNO, отчёт 2024 R12290v2",
+"url": "https://www.government.nl/site/binaries/site-content/collections/documents/2024/11/29/exploratory-research-into-a-nox-test-for-the-periodic-inspection-of-diesel-vehicles/Exploratory%2Bresearch%2Binto%2Ba%2BNOx%2Btest%2Bfor%2Bthe%2Bperiodic%2Binspection%2Bof%2Bdiesel%2Bvehicles.pdf#page=29",
+"page": "стр. 26, 28",
+"note": "NOx1 после DPF перед дозатором, NOx2 после SCR; EGT1 перед DOC, EGT2 перед DPF, EGT3 перед SCR. Другая машина — для нашей не подтверждено",
+"st": "catalog"
+},
+{
+"n": 154,
+"sys": "adblue",
+"name": "Жидкость AdBlue ISO 22241; бак ~20 или 28,2 л",
+"oe": [],
+"alt": {},
+"src": "Руководство Renault Master 2020 (копия в сети)",
+"url": "https://rtds.ru/upload/iblock/bc6/bc679b6ca888eac99a32c70003eea5b8.pdf#page=134",
+"page": "стр. 1.120",
+"note": "Объём зависит от комплектации; наш не определён",
+"st": "catalog"
 }
 ]
 }
