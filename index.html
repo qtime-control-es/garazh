@@ -57,6 +57,21 @@ button.on{background:var(--acc);color:#04201d;border-color:var(--acc)}
 button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 label{display:flex;align-items:center;gap:10px;flex:1 1 200px;color:var(--mut);font-size:14px;white-space:nowrap}
 input[type=range]{flex:1;accent-color:var(--acc);height:44px}
+#info .hd{display:none}
+@media (max-width:640px),(max-height:500px){
+header{padding:10px 14px}h1{font-size:16px}header p{display:none}
+body.sheet header,body.sheet #bar{display:none}
+#info{top:auto;left:0;right:0;bottom:0;width:auto;max-height:58%;border-radius:16px 16px 0 0;border-bottom:0;padding:4px 14px max(12px,env(safe-area-inset-bottom))}
+#info .hd{display:block;width:100%;min-height:30px;padding:0;background:transparent;border:0;position:relative}
+#info .hd::before{content:"";position:absolute;left:50%;top:9px;width:44px;height:5px;margin-left:-22px;border-radius:3px;background:#3a5a8a}
+#info .hd::after{content:"свернуть";position:absolute;right:44px;top:4px;font-size:12px;color:var(--mut)}
+#info.min .hd::after{content:"подробнее ▲"}
+#info .x{top:2px}
+#info.min{overflow:hidden}
+#info.min p,#info.min .cmp,#info.min .chips,#info.min .g,#info.min .cat,#info.min .lnk{display:none}
+#info.min .row{margin-top:6px}
+#info .row button{min-height:40px}
+}
 #load{position:fixed;inset:0;display:grid;place-items:center;color:var(--mut);font-size:15px;pointer-events:none}
 </style></head><body>
 <canvas id="c"></canvas>
