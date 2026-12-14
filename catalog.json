@@ -1673,6 +1673,237 @@
 "page": "стр. 3",
 "note": "Строка Master III FWD: PF6 / PA6 / PA0 — 2,7 л. Полная заправка или при замене — не указано; доливать до уровня",
 "st": "catalog"
+},
+{
+"n": 125,
+"sys": "tormoza",
+"name": "Шланг тормозной передний, лев./прав., 405 мм",
+"oe": [],
+"alt": {
+"FAST": "FT35161",
+"Opel": "4420115",
+"GM": "93167716"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1025",
+"page": "стр. 1013",
+"note": "Номер Renault не найден, только кроссы Opel/GM; сверить резьбы и длину",
+"st": "catalog"
+},
+{
+"n": 126,
+"sys": "tormoza",
+"name": "Скоба переднего суппорта",
+"oe": [
+"410151326R"
+],
+"alt": {},
+"src": "Eurofrance, оригинальная Renault",
+"url": "https://eurofrance24.com/carrier-holder-brake-caliper-front-original-master-iii-movano-nv400-410151326r.html",
+"page": "",
+"note": "Сторона не указана; сверить диск и маркировку суппорта",
+"st": "catalog"
+},
+{
+"n": 127,
+"sys": "tormoza",
+"name": "Скоба заднего суппорта",
+"oe": [
+"440013696R"
+],
+"alt": {},
+"src": "Eurofrance, оригинальная Renault",
+"url": "https://eurofrance24.com/carrier-holder-brake-caliper-rear-original-master-iii-movano-nv400-440013696r.html",
+"page": "",
+"note": "Сторона и исполнение не указаны",
+"st": "catalog"
+},
+{
+"n": 128,
+"sys": "tormoza",
+"name": "Ремкомплект переднего суппорта, 48 мм",
+"oe": [
+"411200852R"
+],
+"alt": {
+"FAST": "FT32445",
+"Budweg": "2048101 (поршень 234871, 48×55)"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1025",
+"page": "стр. 1013",
+"note": "Budweg — для двухпоршневых Brembo, диск 28 мм; поршень в FAST-комплект не входит",
+"st": "catalog"
+},
+{
+"n": 129,
+"sys": "tormoza",
+"name": "Ремкомплект заднего суппорта Brembo, 48 мм",
+"oe": [],
+"alt": {
+"FAST": "FT32446",
+"Budweg": "2048102 (поршень 234872, 48×53)"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1025",
+"page": "стр. 1013",
+"note": "Budweg: задние суппорты 345150/345151, диск 305×12 мм, одинарные колёса",
+"st": "catalog"
+},
+{
+"n": 130,
+"sys": "tormoza",
+"name": "Направляющие суппорта, ремкомплект, перед/зад",
+"oe": [
+"440A00024R"
+],
+"alt": {
+"FAST": "FT32449",
+"Budweg": "169250"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1025",
+"page": "стр. 1013",
+"note": "У Budweg позиция указана как передняя — расхождение; сверить",
+"st": "catalog"
+},
+{
+"n": 131,
+"sys": "tormoza",
+"name": "Главный тормозной цилиндр",
+"oe": [
+"460110032R"
+],
+"alt": {},
+"src": "Eurofrance, оригинальная Renault",
+"url": "https://eurofrance24.com/brake-master-cylinder-original-master-iii-movano-nv400-23-dci-460110032r.html",
+"page": "",
+"note": "Продавец пишет «без ESP»; применимость к машине с ESP не установлена — не заказывать без проверки",
+"st": "catalog"
+},
+{
+"n": 132,
+"sys": "tormoza",
+"name": "Вакуумный усилитель тормозов",
+"oe": [
+"472109102R"
+],
+"alt": {},
+"src": "myParto, оригинальная Renault",
+"url": "https://www.myparto.com/en/i38045/renault-dacia-bremskraftverstaerker-472109102r",
+"page": "",
+"note": "Сверить руль, диаметр, крепления, ABS/ESP",
+"st": "catalog"
+},
+{
+"n": 133,
+"sys": "tormoza",
+"name": "Вакуумный насос двигателя",
+"oe": [
+"146508418R"
+],
+"alt": {},
+"src": "Eurofrance, оригинальная Renault",
+"url": "https://eurofrance24.com/vacuum-pump-new-original-146508418r-renault-master-3.html",
+"page": "",
+"note": "Привязка к M9T G7 / 726 не подтверждена; сверить маркировку насоса",
+"st": "catalog"
+},
+{
+"n": 134,
+"sys": "tormoza",
+"name": "Датчик ABS передний, лев./прав.",
+"oe": [
+"479106406R",
+"8200735314"
+],
+"alt": {
+"FAST": "FT80597"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1035",
+"page": "стр. 1023",
+"note": "2 контакта; сверить разъём и трассу",
+"st": "catalog"
+},
+{
+"n": 135,
+"sys": "tormoza",
+"name": "Датчик ABS задний, лев./прав., вариант 1",
+"oe": [
+"8200735315"
+],
+"alt": {
+"FAST": "FT80551"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1035",
+"page": "стр. 1023",
+"note": "Не взаимозаменяем с №136; сверить разъём",
+"st": "catalog"
+},
+{
+"n": 136,
+"sys": "tormoza",
+"name": "Датчик ABS задний, лев./прав., вариант 2",
+"oe": [
+"8200735319"
+],
+"alt": {
+"FAST": "FT80598"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1035",
+"page": "стр. 1023",
+"note": "Отличие от №135 не раскрыто; не заказывать без сверки",
+"st": "catalog"
+},
+{
+"n": 137,
+"sys": "tormoza",
+"name": "Трос стояночного тормоза передний",
+"oe": [
+"364028595R"
+],
+"alt": {
+"FAST": "FT69053"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1033",
+"page": "стр. 1021",
+"note": "1086/757 мм; к базе 4332 не привязан",
+"st": "catalog"
+},
+{
+"n": 138,
+"sys": "tormoza",
+"name": "Трос стояночного тормоза задний, лев./прав.",
+"oe": [
+"8200727569"
+],
+"alt": {
+"FAST": "FT69225"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1034",
+"page": "стр. 1022",
+"note": "FWD, 1545/1210 мм; к базе 4332 не привязан",
+"st": "catalog",
+"fit": "fwd"
+},
+{
+"n": 139,
+"sys": "tormoza",
+"name": "Тормозная жидкость DOT 4 (FLUIDE FE 4), ~1 л",
+"oe": [],
+"alt": {
+"Renault Trucks": "FLUIDE FE 4"
+},
+"src": "Renault Trucks Oils, таблица 07/2017",
+"url": "https://www.renault-trucks-oils.com/wp-content/uploads/2020/09/renault-trucks-oils-preconisation.pdf#page=3",
+"page": "стр. 3",
+"note": "Объём из таблицы 2017 г.; при прокачке нужно больше",
+"st": "catalog"
 }
 ]
 }
