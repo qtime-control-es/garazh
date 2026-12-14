@@ -1700,7 +1700,7 @@
 "src": "AM Gears / Euroricambi, каталог (главная пара 67:16)",
 "url": "https://www.euroricambigroup.com/en/catalogue/amgears/62034/71/62034-pinion-gear-set-6716-renault-car",
 "page": "",
-"note": "По COC главная пара 4,1875 = 67/16 — совпадает с PF6. Полный ряд передач с индексом PF6 0xx не найден. Индекс прочитать на табличке КПП. Доп.: Schaeffler LuK — PF6 на Master",
+"note": "По COC главная пара 4,1875 = 67/16 — совпадает с PF6. Полный ряд передач с индексом PF6 0xx не найден. Индекс прочитать на табличке КПП. Доп.: Schaeffler LuK — PF6 на Master. На похожем Master III 2022 (M9T716, 135 л.с.) стоит PF6066 — сильный кандидат",
 "st": "catalog"
 },
 {
@@ -2184,6 +2184,199 @@
 "url": "https://rtds.ru/upload/iblock/bc6/bc679b6ca888eac99a32c70003eea5b8.pdf#page=134",
 "page": "стр. 1.120",
 "note": "Объём зависит от комплектации; наш не определён",
+"st": "catalog"
+},
+{
+"n": 175,
+"sys": "kolesa",
+"name": "Колёсный болт M14×1,5, 61 мм",
+"oe": [
+"8200639129"
+],
+"alt": {},
+"src": "AUBIRI, оригинальная Renault",
+"url": "https://www.aubiri.com/wheel-bolt-renault-master-m14x1-5-l-61mm-p61710/",
+"page": "",
+"note": "Момент затяжки 172 Н·м (Continental, для FWD). Сверить посадку по диску",
+"st": "catalog",
+"fit": "fwd"
+},
+{
+"n": 176,
+"sys": "kolesa",
+"name": "Стальной диск 6,5J×16 ET66, 5×130, ЦО 89",
+"oe": [
+"403000037R",
+"8200684598"
+],
+"alt": {
+"FAST": "FT92909"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1048",
+"page": "стр. 1036",
+"note": "Размеры совпадают с COC; нагрузку на диск (≥1050 кг) сверить по маркировке",
+"st": "catalog"
+},
+{
+"n": 177,
+"sys": "kolesa",
+"name": "Колпак / центральная накладка стального диска 16\"",
+"oe": [
+"403150031R"
+],
+"alt": {
+"FAST": "FT92003"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1048",
+"page": "стр. 1036",
+"note": "Чёрная накладка; сверить защёлки",
+"st": "catalog"
+},
+{
+"n": 178,
+"sys": "kolesa",
+"name": "Датчик давления в шинах (TPMS), вариант A",
+"oe": [
+"407001628R"
+],
+"alt": {
+"ALCAR": "S0S204OER"
+},
+"src": "ALCAR, TPMS Sensor Applications 09/2022",
+"url": "https://www.alcar.nl/media/dbmpmayj/alcar-sensor-application-09-2022.pdf#page=11",
+"page": "стр. 11",
+"note": "Есть ли TPMS на нашей машине — не установлено",
+"st": "catalog"
+},
+{
+"n": 179,
+"sys": "kolesa",
+"name": "Датчик давления в шинах (TPMS), вариант B",
+"oe": [
+"407009987R"
+],
+"alt": {
+"ALCAR": "S0S204OER"
+},
+"src": "ALCAR, TPMS Sensor Applications 09/2022",
+"url": "https://www.alcar.nl/media/dbmpmayj/alcar-sensor-application-09-2022.pdf#page=11",
+"page": "стр. 11",
+"note": "Другая ревизия; сверить установленный датчик",
+"st": "catalog"
+},
+{
+"n": 180,
+"sys": "kolesa",
+"name": "Лебёдка запасного колеса под днищем",
+"oe": [
+"572118927R"
+],
+"alt": {},
+"src": "Eurofrance, оригинальная Renault",
+"url": "https://eurofrance24.com/spare-wheel-lift-new-original-master-3-movano-b-nv400-572118927r.html",
+"page": "",
+"note": "По схеме PartSouq — FWD; сверить для L3H2",
+"st": "catalog",
+"fit": "fwd"
+},
+{
+"n": 181,
+"sys": "rulevoe",
+"name": "Рулевая рейка (гидравлическая), левый руль",
+"oe": [
+"490019236R",
+"490018112R",
+"490016975R",
+"8200660176"
+],
+"alt": {
+"LIZARTE": "01.70.7500"
+},
+"src": "LIZARTE, каталог восстановленных реек",
+"url": "https://www.lizarte.com/fr/NISSAN-NV400-Caja-Chasis-X62-X62B-2011-11-2022-12-dCi-125-1-12550/DIRECTION-ASSISTEE/01-70-7500.aspx",
+"page": "",
+"note": "Восстановленная; сверить номер на корпусе",
+"st": "catalog"
+},
+{
+"n": 182,
+"sys": "rulevoe",
+"name": "Насос ЭГУР (электрогидравлический)",
+"oe": [
+"491103543R"
+],
+"alt": {
+"TRW": "JER186"
+},
+"src": "ZF Aftermarket, Reman Catalogue 2026",
+"url": "https://aftermarket.zf.com/media/master/downloads/zf_reman_catalogue_2026_en.pdf#page=198",
+"page": "стр. 394–395",
+"note": "Номер найден на б/у Master III 2022 с M9T716 / PF6066 (135 л.с.) — другой мотор; сверить",
+"st": "catalog"
+},
+{
+"n": 183,
+"sys": "rulevoe",
+"name": "Рулевая тяга внутренняя, лев./прав.",
+"oe": [
+"485212373R"
+],
+"alt": {
+"FAST": "FT16595"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1022",
+"page": "стр. 1010",
+"note": "Сверить длину и резьбы",
+"st": "catalog"
+},
+{
+"n": 184,
+"sys": "rulevoe",
+"name": "Жидкость ГУР: Dexron III, 1,1 л",
+"oe": [],
+"alt": {
+"Renault Trucks": "STARMATIC 3"
+},
+"src": "Renault Trucks Oils, таблица 07/2017",
+"url": "https://www.renault-trucks-oils.com/wp-content/uploads/2020/09/renault-trucks-oils-preconisation.pdf#page=3",
+"page": "стр. 3",
+"note": "1,1 л — объём системы, не доливки",
+"st": "catalog"
+},
+{
+"n": 185,
+"sys": "privody",
+"name": "Сальник левого привода в КПП (PF6)",
+"oe": [
+"383421561R",
+"8200172227"
+],
+"alt": {
+"Corteco": "19019975B"
+},
+"src": "AUBIRI, карточка Corteco",
+"url": "https://www.aubiri.de/383421561r-getriebeoldichtring-renault-master-ab-2010-trafic-ab-2014-links-zur-antriebswelle-p52985/",
+"page": "",
+"note": "39×59×13 (AM Gears: 38×59×13,7) — сверить по маркировке",
+"st": "catalog"
+},
+{
+"n": 186,
+"sys": "privody",
+"name": "Сальник правого выхода дифференциала (PF6)",
+"oe": [
+"7701474122"
+],
+"alt": {
+"SKT": "046157-V"
+},
+"src": "SKT, каталог 2022",
+"url": "https://www.skt.com.tr/storage/files/contents/catalog/21/1685627631_otomobil-hafif-ticari-katalogu-2022-compressed.pdf#page=126",
+"page": "стр. 126",
+"note": "30×52×7/11 (AM Gears: 30×52×8); кандидат",
 "st": "catalog"
 }
 ]
