@@ -7,51 +7,78 @@
 "sys": "nadduv",
 "name": "Воздушный фильтр двигателя",
 "oe": [
-"7485145004"
+"7485145004",
+"8200795348",
+"165465171R",
+"8660003757"
 ],
-"src": "Renault Trucks PR200 (2024)",
-"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
-"page": "стр. 8",
+"src": "MANN-FILTER, C 30 011 (OE Numbers)",
+"url": "https://www.mann-filter.com/en/catalog/search-results/product.html/c30011_mann-filter.html",
+"page": "",
 "alt": {
 "MANN": "C 30 011"
 },
-"st": "catalog"
+"st": "catalog",
+"note": "Номера RT и Renault в одной карточке производителя"
 },
 {
 "n": 2,
 "sys": "dvigatel",
 "name": "Масляный фильтр",
 "oe": [
-"7485149008"
+"7485149008",
+"7701478538",
+"7701070114",
+"152093920R",
+"152098580R",
+"8660003043"
 ],
-"src": "Renault Trucks PR200 (2024)",
-"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
-"page": "стр. 8",
-"st": "catalog"
+"src": "Wilmink Engine Parts, карточка WG1441039",
+"url": "https://www.wilminkengineparts.com/en/oil-filter/wg1441039",
+"page": "",
+"st": "catalog",
+"alt": {
+"MANN": "HU 6011 z",
+"febi": "37319"
+},
+"note": "Масляный фильтр-элемент. Кросс RT → Renault по Wilmink; у MANN номер RT не указан"
 },
 {
 "n": 3,
 "sys": "kondicioner",
 "name": "Салонный фильтр",
 "oe": [
-"7485154094"
+"7485154094",
+"7701209837",
+"272771758R",
+"272770938R",
+"8201676037"
 ],
-"src": "Renault Trucks PR200 (2024)",
-"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
-"page": "стр. 8",
-"st": "catalog"
+"src": "MANN-FILTER, CU 2418-2 (OE Numbers)",
+"url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu2418-2_mann-filter.html",
+"page": "",
+"st": "catalog",
+"alt": {
+"MANN": "CU 2418-2"
+},
+"note": "Обычный (не угольный) фильтр"
 },
 {
 "n": 4,
 "sys": "omyvatel",
 "name": "Щётки стеклоочистителя, комплект 2 шт.",
 "oe": [
-"7485146724"
+"7485146724",
+"288906796R"
 ],
-"src": "Renault Trucks PR200 (2024)",
-"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
-"page": "стр. 7",
-"st": "catalog"
+"src": "BAS World Parts, карточка щётки",
+"url": "https://www.basparts.com/de/neu/dt-spare-parts-scheibenwischer-BP0863596",
+"page": "",
+"st": "catalog",
+"alt": {
+"FAST": "FT93235"
+},
+"note": "RT-номер — комплект из 2 щёток (каталог RT, стр. 7); FAST FT93235 — одна щётка, сверить количество"
 },
 {
 "n": 5,
@@ -60,10 +87,12 @@
 "oe": [
 "7485131707"
 ],
-"src": "Renault Trucks PR200 (2024)",
-"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
+"src": "Renault Trucks, каталог PR200 2024",
+"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf#page=6",
 "page": "стр. 6",
-"st": "catalog"
+"st": "catalog",
+"alt": {},
+"note": "Номер Renault не найден; равенство с CSC 306202443R (№68) НЕ подтверждено"
 },
 {
 "n": 6,
@@ -72,50 +101,73 @@
 "oe": [
 "7485141467"
 ],
-"src": "Renault Trucks PR200 (2024)",
-"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
+"src": "Renault Trucks, каталог PR200 2024",
+"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf#page=7",
 "page": "стр. 7",
-"note": "Ось не указана",
-"st": "catalog"
+"note": "Перед или зад — не установлено; номер Renault и аналог не найдены",
+"st": "catalog",
+"alt": {}
 },
 {
 "n": 7,
 "sys": "tormoza",
 "name": "Тормозные колодки, комплект",
 "oe": [
-"7485153875"
+"7485153875",
+"410601061R",
+"410602889R",
+"410603847R",
+"410604386R",
+"8660004551"
 ],
-"src": "Renault Trucks PR200 (2024)",
-"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
-"page": "стр. 9",
-"note": "Ось не указана",
-"st": "catalog"
+"src": "Brembo, техкарточка P 68 062",
+"url": "https://www.bremboparts.com/europe/en/view-document/catalogue/pad/P_68_062",
+"page": "",
+"note": "Передние, с датчиком износа, 164×65×18 мм. То же, что №32",
+"st": "catalog",
+"alt": {
+"Brembo": "P 68 062",
+"FAST": "FT29536"
+}
 },
 {
 "n": 8,
 "sys": "tormoza",
 "name": "Тормозные колодки, комплект",
 "oe": [
-"7485153877"
+"7485153877",
+"440600866R",
+"440600941R",
+"440608697R"
 ],
-"src": "Renault Trucks PR200 (2024)",
-"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
-"page": "стр. 9",
-"note": "Ось не указана",
-"st": "catalog"
+"src": "BAS World Parts, карточка колодок",
+"url": "https://www.basparts.com/fr/nouveau/dt-spare-parts-kit-de-garnitures-de-disque-de-frein-BP0753824",
+"page": "",
+"note": "Задние, для спаренных колёс — НЕ наш вариант. То же, что №34",
+"st": "catalog",
+"alt": {
+"FAST": "FT29537"
+},
+"fit": "no"
 },
 {
 "n": 9,
 "sys": "tormoza",
 "name": "Тормозной диск",
 "oe": [
-"7485124209"
+"7485124209",
+"432067943R"
 ],
-"src": "Renault Trucks PR200 (2024)",
-"url": "https://renault-trucks.re/wp-content/uploads/2024/09/renault-trucks-pr200-2024-f-sans-prix-3.pdf",
-"page": "стр. 9",
-"note": "Ось и размер не указаны",
-"st": "catalog"
+"src": "CEI, карточка 215.314",
+"url": "https://www.cei.it/parts/products-details/brake-discs/renault/7485124209.html",
+"page": "",
+"note": "Задний сплошной 302×18 мм, для спаренных колёс (RWD) — НЕ наш вариант",
+"st": "catalog",
+"alt": {
+"CEI": "215.314",
+"FAST": "FT31129"
+},
+"fit": "no"
 },
 {
 "n": 10,
@@ -125,13 +177,13 @@
 "164004350R",
 "7485156798"
 ],
-"src": "MANN-FILTER WK 12 009",
+"src": "MANN-FILTER, WK 12009 (OE Numbers)",
 "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/wk12009_mann-filter.html",
 "page": "",
 "alt": {
-"MANN": "WK 12 009"
+"MANN": "WK 12009"
 },
-"note": "Ø90×183 мм. Вариант исполнения — сверить по корпусу",
+"note": "Sogefi с заклёпанной крышкой, 183×90 мм; сверить корпус (или №11)",
 "st": "catalog"
 },
 {
@@ -149,13 +201,13 @@
 "7485145678",
 "7485135415"
 ],
-"src": "MANN-FILTER PU 9009 z KIT",
-"url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/pu9009zkit_mann-filter.html",
+"src": "MANN-FILTER, PU 9009 z KIT (OE Numbers)",
+"url": "https://www.mann-filter.com/en/catalog/search-results/product.html/pu9009zkit_mann-filter.html",
 "page": "",
 "alt": {
 "MANN": "PU 9009 z KIT"
 },
-"note": "Ø84×144 мм. Вариант исполнения — сверить по корпусу",
+"note": "Элемент для корпуса MAHLE с отвинчиваемой крышкой, 84×144 мм; сверить корпус (или №10)",
 "st": "catalog"
 },
 {
@@ -522,7 +574,8 @@
 "FAST": "FT29537"
 },
 "fit": "no",
-"st": "catalog"
+"st": "catalog",
+"note": "Для спаренных колёс — не наш вариант"
 },
 {
 "n": 35,
