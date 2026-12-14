@@ -2594,6 +2594,223 @@
 "page": "стр. 1025",
 "note": "Исполнение VAN; сверить разъём и плату",
 "st": "catalog"
+},
+{
+"n": 205,
+"sys": "dvigatel",
+"name": "Моторное масло 5W-30 RN17, ~9,1 л (предварительно)",
+"oe": [],
+"alt": {},
+"src": "KASOIL, подбор масла (Blue dCi 150 FWD 2019–2023)",
+"url": "https://shop.kasoil.de/en/%C3%B6lfinder/renault/master-iii-2-3-blue-dci-150-fwd-dpf-euro-6d-6d-temp-76076",
+"page": "",
+"note": "Рекомендация продавца масла, не заводская. Объём с фильтром не подтверждён",
+"st": "catalog"
+},
+{
+"n": 206,
+"sys": "ohlazhdenie",
+"name": "Охлаждающая жидкость Renault Type D, 8–11,7 л",
+"oe": [],
+"alt": {
+"Renault Trucks": "ULTRACOOLING PLUS"
+},
+"src": "Renault Trucks Oils, таблица 07/2017",
+"url": "https://www.renault-trucks-oils.com/wp-content/uploads/2020/09/renault-trucks-oils-preconisation.pdf#page=3",
+"page": "стр. 3",
+"note": "8 л — старая таблица; Eurol для 135 л.с. 2023: 11,7 л. Наш объём не подтверждён",
+"st": "catalog"
+},
+{
+"n": 207,
+"sys": "nadduv",
+"name": "Турбокомпрессор высокого давления (HP), Garrett GT1238MZ",
+"oe": [
+"144107570R",
+"144109281R",
+"144104312R",
+"144103590RD"
+],
+"alt": {
+"Garrett": "846016-5002S"
+},
+"src": "Denco Diesel, карточка оригинальной Garrett",
+"url": "https://www.dencodiesel.com/products/144107570r-turbocharger-gt1238mz-nissan-nv400-renault-master-2-3l-bi-turbo-hp",
+"page": "",
+"note": "Кандидат: в источнике Energy dCi 135/165 Euro 5–6b. Сверить номер на табличке турбины",
+"st": "catalog"
+},
+{
+"n": 208,
+"sys": "nadduv",
+"name": "Турбокомпрессор низкого давления (LP), Garrett GT2260S",
+"oe": [
+"144119953RC",
+"144119953RE",
+"144111206R",
+"144118831R",
+"144119135R"
+],
+"alt": {
+"Garrett": "883860-5003S"
+},
+"src": "Denco Diesel, карточка оригинальной Garrett",
+"url": "https://www.dencodiesel.com/products/144119953rc-turbocharger-gt2260s-nissan-np300-ys23ddtt-2-3l-m9t-low-pressure-stage",
+"page": "",
+"note": "Кандидат: Euro 5–6b. Сверить табличку. Идентификация — Garrett Tech073, стр. 5",
+"st": "catalog"
+},
+{
+"n": 209,
+"sys": "nadduv",
+"name": "Масляная трубка турбины",
+"oe": [
+"8200796159"
+],
+"alt": {
+"FAST": "FT61928"
+},
+"src": "Каталог FAST, Master 10> (ред. 10/2025)",
+"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1032",
+"page": "стр. 1020",
+"note": "Ступень и подача/слив не указаны",
+"st": "catalog"
+},
+{
+"n": 210,
+"sys": "nadduv",
+"name": "Шпильки и прокладка стыка турбин HP/LP, комплект",
+"oe": [],
+"alt": {
+"Garrett": "887588-0001"
+},
+"src": "Garrett, бюллетень Tech073 Rev-B",
+"url": "https://www.garrettmotion.com/wp-content/uploads/2022/06/Tech073-for-Renault-TwoStage-Series-Turbos-2.3L-Rev-B.pdf#page=3",
+"page": "стр. 3, 6",
+"note": "Для Euro 6b; не полный набор прокладок",
+"st": "catalog"
+},
+{
+"n": 211,
+"sys": "dvigatel",
+"name": "Датчик коленвала",
+"oe": [
+"8200668500"
+],
+"alt": {},
+"src": "AUBIRI, оригинальная Renault",
+"url": "https://www.aubiri.eu/crankshaft-speed-sensor-renault-master-movano-since-2010-2-3-dci-p74230/",
+"page": "",
+"note": "Master 2019–2024 FWD; сверить разъём",
+"st": "catalog"
+},
+{
+"n": 212,
+"sys": "dvigatel",
+"name": "Герметик поддона",
+"oe": [],
+"alt": {
+"Elring": "030.793"
+},
+"src": "ET Engineteam, сервисный комплект",
+"url": "https://www.engineteam.com/en/article-detail/view/203861/oil-sump-sealing-compound-su0035vr1-et-engineteam-8200805603-8200805682",
+"page": "",
+"note": "Для M9T 2013+ (726 в списке нет); прокладки как отдельной детали нет",
+"st": "catalog"
+},
+{
+"n": 213,
+"sys": "dvigatel",
+"name": "Пробка поддона M16×1,5",
+"oe": [
+"7703075210",
+"7703075348"
+],
+"alt": {},
+"src": "KS Tools, каталог сливных пробок",
+"url": "https://www.kstools.com/media/pdf/ac/e7/g0/LL22-27D_EN_ES_EUR_KS-Tools-Oelablassschrauben.pdf#page=11",
+"page": "стр. 11",
+"note": "Длина 13 мм (Motone: 12 мм) — сверить",
+"st": "catalog"
+},
+{
+"n": 214,
+"sys": "dvigatel",
+"name": "Шайба сливной пробки 16×20×2",
+"oe": [
+"7703062062"
+],
+"alt": {
+"Elring": "813.052"
+},
+"src": "AUBIRI, карточка Elring",
+"url": "https://www.aubiri.eu/oil-drain-plug-washer-renault-master-2014-2-3dci-16x20x2mm-p85475/",
+"page": "",
+"note": "Менять при каждой замене масла",
+"st": "catalog"
+},
+{
+"n": 215,
+"sys": "nadduv",
+"name": "Патрубок горячий: турбина → интеркулер",
+"oe": [
+"144602862R"
+],
+"alt": {
+"FAST": "FT61957"
+},
+"src": "AUBIRI, оригинальная Renault",
+"url": "https://www.aubiri.eu/oem/144602862R/",
+"page": "",
+"note": "FWD; трубопровод целиком или рукав — сверить",
+"st": "catalog",
+"fit": "fwd"
+},
+{
+"n": 216,
+"sys": "nadduv",
+"name": "Патрубок холодный: интеркулер → впуск",
+"oe": [
+"144605593R",
+"8200753502"
+],
+"alt": {
+"FAST": "FT65114"
+},
+"src": "AUBIRI, оригинальная Renault",
+"url": "https://www.aubiri.eu/charger-intake-hose-renault-master-since-2010-2-3-dci-fwd-from-intercooler-to-throttle-p57168/",
+"page": "",
+"note": "FWD; сверить датчики и соединения",
+"st": "catalog",
+"fit": "fwd"
+},
+{
+"n": 217,
+"sys": "dvigatel",
+"name": "Датчик уровня масла (электрический щуп)",
+"oe": [
+"111458391R"
+],
+"alt": {},
+"src": "AUBIRI, оригинальная Renault",
+"url": "https://www.aubiri.eu/oil-level-sensor-renault-master-2010-2024-2-3d-trafic-since-2019-2-0d-electric-dipstick-p192572/",
+"page": "",
+"note": "Сверить длину и разъём",
+"st": "catalog"
+},
+{
+"n": 218,
+"sys": "nadduv",
+"name": "Электропневмоклапан управления турбиной",
+"oe": [
+"149561858R"
+],
+"alt": {},
+"src": "AUBIRI, оригинальная Renault",
+"url": "https://www.aubiri.eu/turbo-control-valve-renault-master-movano-since-2010-2-3d-solenoid-p62358/",
+"page": "",
+"note": "2019–2024 FWD; место в вакуумной схеме не установлено",
+"st": "catalog"
 }
 ]
 }
