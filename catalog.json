@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13",
+"updated": "2026-12-24",
 "note": "Номера из открытых каталогов. Применимость к конкретной машине не подтверждена.",
 "items": [
 {
@@ -19,7 +19,10 @@
 "MANN": "C 30 011"
 },
 "st": "catalog",
-"note": "Номера RT и Renault в одной карточке производителя"
+"note": "Номера RT и Renault в одной карточке производителя",
+"parts": [
+"vozdushnyi_filtr"
+]
 },
 {
 "n": 2,
@@ -41,7 +44,10 @@
 "MANN": "HU 6011 z",
 "febi": "37319"
 },
-"note": "Масляный фильтр-элемент. Кросс RT → Renault по Wilmink; у MANN номер RT не указан"
+"note": "Масляный фильтр-элемент. Кросс RT → Renault по Wilmink; у MANN номер RT не указан",
+"parts": [
+"dvigatel"
+]
 },
 {
 "n": 3,
@@ -61,7 +67,10 @@
 "alt": {
 "MANN": "CU 2418-2"
 },
-"note": "Обычный (не угольный) фильтр"
+"note": "Обычный (не угольный) фильтр",
+"parts": [
+"salon_pechka"
+]
 },
 {
 "n": 4,
@@ -78,7 +87,11 @@
 "alt": {
 "FAST": "FT93235"
 },
-"note": "RT-номер — комплект из 2 щёток (каталог RT, стр. 7); FAST FT93235 — одна щётка, сверить количество"
+"note": "RT-номер — комплект из 2 щёток (каталог RT, стр. 7); FAST FT93235 — одна щётка, сверить количество",
+"parts": [
+"kuzov_dvorniki",
+"trapeciya_dvornikov"
+]
 },
 {
 "n": 5,
@@ -92,7 +105,11 @@
 "page": "стр. 6",
 "st": "catalog",
 "alt": {},
-"note": "Номер Renault не найден; равенство с CSC 306202443R (№68) НЕ подтверждено"
+"note": "Номер Renault не найден; равенство с CSC 306202443R (№68) НЕ подтверждено",
+"parts": [
+"privod_scepleniya",
+"korobka_peredach"
+]
 },
 {
 "n": 6,
@@ -106,7 +123,10 @@
 "page": "стр. 7",
 "note": "Перед или зад — не установлено; номер Renault и аналог не найдены",
 "st": "catalog",
-"alt": {}
+"alt": {},
+"parts": [
+"kulak_pered"
+]
 },
 {
 "n": 7,
@@ -128,7 +148,10 @@
 "alt": {
 "Brembo": "P 68 062",
 "FAST": "FT29536"
-}
+},
+"parts": [
+"tormoz_pered"
+]
 },
 {
 "n": 8,
@@ -148,7 +171,10 @@
 "alt": {
 "FAST": "FT29537"
 },
-"fit": "no"
+"fit": "no",
+"parts": [
+"tormoz_zad"
+]
 },
 {
 "n": 9,
@@ -167,7 +193,10 @@
 "CEI": "215.314",
 "FAST": "FT31129"
 },
-"fit": "no"
+"fit": "no",
+"parts": [
+"tormoz_zad"
+]
 },
 {
 "n": 10,
@@ -184,7 +213,10 @@
 "MANN": "WK 12009"
 },
 "note": "Sogefi с заклёпанной крышкой, 183×90 мм; сверить корпус (или №11)",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"toplivnyi_filtr"
+]
 },
 {
 "n": 11,
@@ -208,7 +240,10 @@
 "MANN": "PU 9009 z KIT"
 },
 "note": "Элемент для корпуса MAHLE с отвинчиваемой крышкой, 84×144 мм; сверить корпус (или №10)",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"toplivnyi_filtr"
+]
 },
 {
 "n": 12,
@@ -223,7 +258,10 @@
 "alt": {
 "FAST": "FT55024"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"radiator"
+]
 },
 {
 "n": 13,
@@ -238,7 +276,10 @@
 "alt": {
 "FAST": "FT55211"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"radiator"
+]
 },
 {
 "n": 14,
@@ -254,7 +295,10 @@
 "alt": {
 "FAST": "FT55283"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"radiator"
+]
 },
 {
 "n": 15,
@@ -269,7 +313,10 @@
 "alt": {
 "FAST": "FT55210"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"egr"
+]
 },
 {
 "n": 16,
@@ -284,7 +331,10 @@
 "alt": {
 "FAST": "FT55413"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+]
 },
 {
 "n": 17,
@@ -299,7 +349,10 @@
 "alt": {
 "FAST": "FT55425"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+]
 },
 {
 "n": 18,
@@ -314,7 +367,10 @@
 "alt": {
 "FAST": "FT55528"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"interkuler"
+]
 },
 {
 "n": 19,
@@ -331,7 +387,10 @@
 "alt": {
 "FAST": "FT56078"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"radiator"
+]
 },
 {
 "n": 20,
@@ -347,7 +406,10 @@
 "alt": {
 "FAST": "FT57197"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+]
 },
 {
 "n": 21,
@@ -362,7 +424,11 @@
 "alt": {
 "FAST": "FT58177"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel",
+"patrubki_ohlazhdeniya"
+]
 },
 {
 "n": 22,
@@ -379,7 +445,10 @@
 "FAST": "FT11317"
 },
 "st": "catalog",
-"note": "Газовый, один на обе стороны; сверить FWD и нагрузку оси"
+"note": "Газовый, один на обе стороны; сверить FWD и нагрузку оси",
+"parts": [
+"amortizator_pered"
+]
 },
 {
 "n": 23,
@@ -397,7 +466,10 @@
 "FAST": "FT11318"
 },
 "fit": "fwd",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"amortizator_zad"
+]
 },
 {
 "n": 24,
@@ -414,7 +486,10 @@
 "FAST": "FT11319"
 },
 "fit": "no",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"amortizator_zad"
+]
 },
 {
 "n": 25,
@@ -430,7 +505,10 @@
 "FAST": "FT12284"
 },
 "note": "Сверить цветовые метки, нагрузку оси, высоту и пруток",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"amortizator_pered"
+]
 },
 {
 "n": 26,
@@ -446,7 +524,10 @@
 "FAST": "FT13534"
 },
 "st": "catalog",
-"note": "Сверить посадку подшипника, суппорт, ABS, нагрузку оси"
+"note": "Сверить посадку подшипника, суппорт, ABS, нагрузку оси",
+"parts": [
+"kulak_pered_lev"
+]
 },
 {
 "n": 27,
@@ -462,7 +543,10 @@
 "FAST": "FT13535"
 },
 "st": "catalog",
-"note": "Сверить посадку подшипника, суппорт, ABS, нагрузку оси"
+"note": "Сверить посадку подшипника, суппорт, ABS, нагрузку оси",
+"parts": [
+"kulak_pered_prav"
+]
 },
 {
 "n": 28,
@@ -477,7 +561,11 @@
 "alt": {
 "FAST": "FT16075"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"rulevaya_reika",
+"kulak_pered_lev"
+]
 },
 {
 "n": 29,
@@ -492,7 +580,11 @@
 "alt": {
 "FAST": "FT16076"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"rulevaya_reika",
+"kulak_pered_prav"
+]
 },
 {
 "n": 30,
@@ -507,7 +599,10 @@
 "alt": {
 "FAST": "FT20004"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"rulevaya_reika"
+]
 },
 {
 "n": 31,
@@ -523,7 +618,10 @@
 "FAST": "FT20578"
 },
 "st": "catalog",
-"note": "Сверить длину между центрами и резьбу"
+"note": "Сверить длину между центрами и резьбу",
+"parts": [
+"stabilizator_pered"
+]
 },
 {
 "n": 32,
@@ -539,7 +637,10 @@
 "alt": {
 "FAST": "FT29536"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_pered"
+]
 },
 {
 "n": 33,
@@ -556,7 +657,10 @@
 "FAST": "FT29538"
 },
 "fit": "fwd",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_zad"
+]
 },
 {
 "n": 34,
@@ -575,7 +679,10 @@
 },
 "fit": "no",
 "st": "catalog",
-"note": "Для спаренных колёс — не наш вариант"
+"note": "Для спаренных колёс — не наш вариант",
+"parts": [
+"tormoz_zad"
+]
 },
 {
 "n": 35,
@@ -590,7 +697,10 @@
 "alt": {
 "FAST": "FT31126"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_pered"
+]
 },
 {
 "n": 36,
@@ -606,7 +716,10 @@
 "FAST": "FT31127"
 },
 "fit": "fwd",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_zad"
+]
 },
 {
 "n": 37,
@@ -621,7 +734,10 @@
 "alt": {
 "FAST": "FT32140"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_pered_prav"
+]
 },
 {
 "n": 38,
@@ -636,7 +752,10 @@
 "alt": {
 "FAST": "FT32141"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_pered_lev"
+]
 },
 {
 "n": 39,
@@ -653,7 +772,10 @@
 "alt": {
 "FAST": "FT32192"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_zad_lev"
+]
 },
 {
 "n": 40,
@@ -670,7 +792,10 @@
 "alt": {
 "FAST": "FT32193"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_zad_prav"
+]
 },
 {
 "n": 41,
@@ -687,7 +812,11 @@
 "alt": {
 "FAST": "FT35162"
 },
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_zad",
+"tormoznye_trubki"
+]
 },
 {
 "n": 42,
@@ -695,12 +824,17 @@
 "name": "Поликлиновой ремень 7PK1673",
 "oe": [],
 "alt": {
-"Dayco": "7PK1673S"
+"Dayco": "7PK1673S",
+"SNR": "CA7PK1673XS"
 },
 "src": "Dayco, открытый каталог",
 "url": "https://www.dayco.com/emea-en/product-details/7PK1673S/",
 "page": "",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"remen_privoda"
+],
+"note": "Номер Renault не найден; аналог SNR CA7PK1673XS."
 },
 {
 "n": 43,
@@ -717,7 +851,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1027",
 "page": "стр. 1015",
 "note": "Сверить механизм и крепления",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"remen_privoda"
+]
 },
 {
 "n": 44,
@@ -732,7 +869,10 @@
 "src": "FAST, карточка производителя",
 "url": "https://fastoriginal.eu/katalog/pl/czesc-2/ft44203/",
 "page": "",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"remen_privoda"
+]
 },
 {
 "n": 45,
@@ -750,7 +890,11 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1027",
 "page": "стр. 1015",
 "note": "Сверить с моделью генератора",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"remen_privoda",
+"generator"
+]
 },
 {
 "n": 46,
@@ -767,7 +911,10 @@
 "url": "https://as-pl.com/en/p/A3705S",
 "page": "",
 "note": "Разъём PL_2800, COM ID 42; сверить маркировку",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"generator"
+]
 },
 {
 "n": 47,
@@ -783,7 +930,11 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1027",
 "page": "стр. 1015",
 "note": "Демпферное исполнение не подтверждено",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"remen_privoda",
+"dvigatel"
+]
 },
 {
 "n": 48,
@@ -800,7 +951,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1030",
 "page": "стр. 1018",
 "note": "Общий каталог Master III; сверить маркировку и хладагент",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"kompressor_kondicionera"
+]
 },
 {
 "n": 49,
@@ -818,7 +972,10 @@
 "url": "https://as-pl.com/en/p/S3229S",
 "page": "",
 "note": "Start&Stop не подтверждён; сверить маркировку",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"starter"
+]
 },
 {
 "n": 50,
@@ -835,7 +992,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1036",
 "page": "стр. 1024",
 "note": "сверить код двигателя (M9T716 / M9T880)",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+]
 },
 {
 "n": 51,
@@ -851,7 +1011,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1028",
 "page": "стр. 1016",
 "note": "сверить код двигателя (M9T716 / M9T880)",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+]
 },
 {
 "n": 52,
@@ -867,7 +1030,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1028",
 "page": "стр. 1016",
 "note": "Сторона не указана; сверить код двигателя (M9T716 / M9T880)",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+]
 },
 {
 "n": 53,
@@ -883,7 +1049,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1028",
 "page": "стр. 1016",
 "note": "Сторона не указана; сверить код двигателя (M9T716 / M9T880)",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+]
 },
 {
 "n": 54,
@@ -899,7 +1068,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1026",
 "page": "стр. 1014",
 "note": "Состав комплекта не подтверждён; сверить код двигателя (M9T716 / M9T880)",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+]
 },
 {
 "n": 55,
@@ -917,7 +1089,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1034",
 "page": "стр. 1022",
 "note": "сверить код двигателя (M9T716 / M9T880)",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+]
 },
 {
 "n": 56,
@@ -933,7 +1108,11 @@
 "url": "https://www.meat-doria.com/fr/product_meat/82231",
 "page": "",
 "note": "Место установки и сверить код двигателя (M9T716 / M9T880)",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"drossel_vpusk",
+"dvigatel"
+]
 },
 {
 "n": 57,
@@ -949,7 +1128,10 @@
 "url": "https://www.meat-doria.com/en/product_meat/86356E",
 "page": "",
 "note": "Маркировка H8200702183; сверить код двигателя (M9T716 / M9T880)",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"vozdushnyi_filtr"
+]
 },
 {
 "n": 58,
@@ -965,7 +1147,11 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1034",
 "page": "стр. 1022",
 "note": "сверить код двигателя (M9T716 / M9T880)",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel",
+"patrubki_ohlazhdeniya"
+]
 },
 {
 "n": 59,
@@ -982,7 +1168,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1034",
 "page": "стр. 1022",
 "note": "сверить код двигателя (M9T716 / M9T880)",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+]
 },
 {
 "n": 60,
@@ -1001,7 +1190,11 @@
 "url": "https://turbospeed.co.uk/shop/injectors/continental-vdo-a2c3335190080-diesel-injector",
 "page": "",
 "note": "Источник — мастерская, не заводской каталог; сверить производителя штатной форсунки",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel",
+"toplivnye_trubki"
+]
 },
 {
 "n": 61,
@@ -1019,7 +1212,11 @@
 "url": "https://turbospeed.co.uk/shop/high-pressure-fuel-pumps/bosch-0445010205-high-pressure-fuel-pump",
 "page": "",
 "note": "Источник — мастерская; сверить маркировку насоса",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel",
+"toplivnye_trubki"
+]
 },
 {
 "n": 62,
@@ -1036,7 +1233,10 @@
 "page": "стр. 1016",
 "note": "сверить код двигателя (M9T716 / M9T880)",
 "st": "catalog",
-"fit": "fwd"
+"fit": "fwd",
+"parts": [
+"opora_dvigatelya"
+]
 },
 {
 "n": 63,
@@ -1053,7 +1253,10 @@
 "page": "стр. 1016",
 "note": "Сверить код КПП",
 "st": "catalog",
-"fit": "fwd"
+"fit": "fwd",
+"parts": [
+"opora_korobki"
+]
 },
 {
 "n": 64,
@@ -1070,7 +1273,10 @@
 "page": "стр. 1017",
 "note": "Сверить код КПП",
 "st": "catalog",
-"fit": "fwd"
+"fit": "fwd",
+"parts": [
+"opora_reaktivnaya"
+]
 },
 {
 "n": 65,
@@ -1088,7 +1294,10 @@
 "url": "https://www.valeoservice.com/en-com/techassist/supplier/21/product/832029?country=FR",
 "page": "",
 "note": "сверить код КПП и двигателя",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"korobka_peredach"
+]
 },
 {
 "n": 66,
@@ -1106,7 +1315,10 @@
 "url": "https://www.valeoservice.com/en-com/techassist/supplier/21/product/834550?country=FR",
 "page": "",
 "note": "В кросс-списке могут быть номера отдельных компонентов; сверить код КПП и двигателя",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"korobka_peredach"
+]
 },
 {
 "n": 67,
@@ -1126,7 +1338,11 @@
 "url": "https://www.valeoservice.com/en-com/techassist/supplier/21/product/836962?country=FR",
 "page": "",
 "note": "Одномассовый вариант для нашей версии не найден; сверить код КПП и двигателя",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"korobka_peredach",
+"dvigatel"
+]
 },
 {
 "n": 68,
@@ -1144,7 +1360,11 @@
 "url": "https://www.valeoservice.com/en-com/techassist/supplier/21/product/1100731?country=CI_cote_ivoire",
 "page": "",
 "note": "Связь с 7485131707 не найдена; сверить код КПП и двигателя",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"korobka_peredach",
+"privod_scepleniya"
+]
 },
 {
 "n": 69,
@@ -1160,7 +1380,11 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1033",
 "page": "стр. 1021",
 "note": "Сверить крепление к педали и датчик",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"privod_scepleniya",
+"pedali"
+]
 },
 {
 "n": 70,
@@ -1174,7 +1398,10 @@
 "url": "https://eurofrance.co.uk/hydraulic-hose-original-master-iii-movano-nv400-308514690r.html",
 "page": "",
 "note": "Сверить трассу и разъёмы",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"privod_scepleniya"
+]
 },
 {
 "n": 71,
@@ -1188,7 +1415,11 @@
 "url": "https://lubricants.catalog.totalenergies.com/catalog-gr/en_UK/vmm_tranself-nfx-sae-75w",
 "page": "",
 "note": "Допуск RENAULT PXX. Объём — см. №76 (2,7 л для PF6); наша КПП — кандидат PF6 (№74)",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"korobka_peredach"
+],
+"info": 1
 },
 {
 "n": 72,
@@ -1205,7 +1436,11 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1034",
 "page": "стр. 1022",
 "note": "Длины 970/676 + 1102/794 мм; сверить код КПП и двигателя",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"trosy_kpp",
+"salon_rychag_kpp"
+]
 },
 {
 "n": 73,
@@ -1222,7 +1457,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1035",
 "page": "стр. 1023",
 "note": "Не датчик нейтрали; сверить код КПП и двигателя",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"korobka_peredach"
+]
 },
 {
 "n": 80,
@@ -1243,7 +1481,10 @@
 "url": "https://eshop.ntn-snr.com/en/product/DK53016-SNR/DK53-016",
 "page": "",
 "note": "Длина 743 мм; шлицы 31 (колесо) / 39 (КПП); резьба M24×1,5; уплотнение 70 мм. Сверить код КПП, длину и шлицы",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"poluos_pered_lev"
+]
 },
 {
 "n": 81,
@@ -1259,7 +1500,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1024",
 "page": "стр. 1012",
 "note": "Это кронштейн, не отдельный подшипник; сверить отверстия и исполнение",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"poluos_promezhutochnyi"
+]
 },
 {
 "n": 82,
@@ -1273,7 +1517,10 @@
 "url": "https://www.aubiri.eu/driveshaft-holder-renault-master-since-2014-2-3-dci-20-mm-p61594/",
 "page": "",
 "note": "Применяемость до 2019; для 2022 не подтверждено. Не замена 8200904226",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"poluos_promezhutochnyi"
+]
 },
 {
 "n": 83,
@@ -1287,7 +1534,10 @@
 "url": "https://fastoriginal.eu/pl/produkt/junta-cv-exterior-ft25093k-53963",
 "page": "стр. 1011",
 "note": "31/27 шлицев (сверить), длина 164 мм, Ø 98 мм, уплотнение 70 мм; кольцо ABS не подтверждено",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"poluos_pered"
+]
 },
 {
 "n": 84,
@@ -1301,7 +1551,11 @@
 "url": "https://cvjoint24.com/products/inner-cv-joint-renault-master-iii-246139",
 "page": "",
 "note": "Длина 451 мм, шлицы 27/39, уплотнение 30 мм; изготовитель и конструкция не подтверждены",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"poluos_pered_prav",
+"poluos_promezhutochnyi"
+]
 },
 {
 "n": 85,
@@ -1315,7 +1569,10 @@
 "url": "https://www.aubiri.eu/cv-boot-renault-master-movano-since-2010-outer-p70743/",
 "page": "",
 "note": "Применяемость до 2019; сверить диаметры и состав комплекта",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"poluos_pered"
+]
 },
 {
 "n": 86,
@@ -1331,7 +1588,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1024",
 "page": "стр. 1012",
 "note": "Сторона и применимость к КПП 2022 не раскрыты; сверить профиль",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"poluos_pered"
+]
 },
 {
 "n": 87,
@@ -1345,7 +1605,11 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1023",
 "page": "стр. 1011",
 "note": "Отдельный номер Renault не найден; момент затяжки не установлен",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"poluos_pered",
+"kulak_pered"
+]
 },
 {
 "n": 97,
@@ -1362,7 +1626,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1021",
 "page": "стр. 1009",
 "note": "Обе стороны; проверить состав набора",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"amortizator_pered"
+]
 },
 {
 "n": 98,
@@ -1376,7 +1643,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1021",
 "page": "стр. 1009",
 "note": "В каталоге указан для 2.3 dCi 170 FWD — для 150 не доказано",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"amortizator_pered"
+]
 },
 {
 "n": 99,
@@ -1392,7 +1662,10 @@
 "url": "https://www.ocap.it/images/cataloghi/2024/OCAP_STEERING__SUSPENSION.pdf#page=1344",
 "page": "стр. 1328",
 "note": "Сверить: с шаровой или без, геометрию, втулки",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"rychag_pered_lev"
+]
 },
 {
 "n": 100,
@@ -1408,7 +1681,10 @@
 "url": "https://www.ocap.it/images/cataloghi/2024/OCAP_STEERING__SUSPENSION.pdf#page=1344",
 "page": "стр. 1328",
 "note": "Сверить: с шаровой или без; FWD/RWD и нагрузка не раскрыты",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"rychag_pered_prav"
+]
 },
 {
 "n": 101,
@@ -1424,7 +1700,10 @@
 "url": "https://www.ocap.it/images/cataloghi/2024/OCAP_STEERING__SUSPENSION.pdf#page=1344",
 "page": "стр. 1328",
 "note": "После 07/2010; резьба M45×1,5 правая",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"rychag_pered_lev"
+]
 },
 {
 "n": 102,
@@ -1440,21 +1719,29 @@
 "url": "https://www.ocap.it/images/cataloghi/2024/OCAP_STEERING__SUSPENSION.pdf#page=1344",
 "page": "стр. 1328",
 "note": "С 07/2010; резьба M45×1,5 левая. Не путать с левой",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"rychag_pered_prav"
+]
 },
 {
 "n": 103,
 "sys": "podveska_pered",
 "name": "Сайлентблок нижнего рычага, центральный",
-"oe": [],
+"oe": [
+"545011362R"
+],
 "alt": {
 "OCAP": "1216016"
 },
-"src": "Каталог OCAP Steering & Suspension 2024",
-"url": "https://www.ocap.it/images/cataloghi/2024/OCAP_STEERING__SUSPENSION.pdf#page=1344",
+"src": "Autodoc, SASIC 4001528",
+"url": "https://www.autodoc.co.uk/sasic/2574040",
 "page": "стр. 1328",
-"note": "8200688832 в каталоге со звёздочкой — не доказанный номер втулки",
-"st": "catalog"
+"note": "8200688832 в каталоге со звёздочкой — не доказанный номер втулки Кандидат: кросс-номер у аналога SASIC 4001528 (перед, нижний), позицию сверить.",
+"st": "catalog",
+"parts": [
+"rychag_pered"
+]
 },
 {
 "n": 104,
@@ -1468,7 +1755,10 @@
 "url": "https://www.ocap.it/images/cataloghi/2024/OCAP_STEERING__SUSPENSION.pdf#page=1344",
 "page": "стр. 1328",
 "note": "8200688871 — номер рычага, не втулки",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"rychag_pered"
+]
 },
 {
 "n": 105,
@@ -1484,7 +1774,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1022",
 "page": "стр. 1010",
 "note": "Измерить диаметр штанги — на нашей машине не подтверждён",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"stabilizator_pered"
+]
 },
 {
 "n": 107,
@@ -1500,7 +1793,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1023",
 "page": "стр. 1011",
 "note": "Не ступица в сборе; сверить энкодер ABS",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"kulak_pered"
+]
 },
 {
 "n": 110,
@@ -1516,7 +1812,10 @@
 "url": "https://www.aubiri.eu/leaf-spring-renault-master-since-2010-rear-1-leaf-p37828/",
 "page": "",
 "note": "730/730/80 мм; сверить нагрузку оси и метки",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"ressora"
+]
 },
 {
 "n": 111,
@@ -1530,7 +1829,10 @@
 "url": "https://www.aubiri.eu/leaf-spring-case-renault-master-2010-front-p85805/",
 "page": "",
 "note": "Номер Renault отдельно не найден; 550201735R — это рессора",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"ressora"
+]
 },
 {
 "n": 112,
@@ -1544,7 +1846,10 @@
 "url": "https://www.aubiri.eu/leaf-spring-case-renault-master-2010-rear-p85806/",
 "page": "",
 "note": "Номер Renault отдельно не найден",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"ressora"
+]
 },
 {
 "n": 113,
@@ -1561,7 +1866,11 @@
 "page": "стр. 1009",
 "note": "FAST: M14×86×75, оригинал: M14×88×110 — размеры расходятся, мерить старую",
 "st": "catalog",
-"fit": "fwd"
+"fit": "fwd",
+"parts": [
+"ressora",
+"zadnii_most"
+]
 },
 {
 "n": 114,
@@ -1579,7 +1888,11 @@
 "page": "стр. 1010",
 "note": "Сверить высоту и крепление",
 "st": "catalog",
-"fit": "fwd"
+"fit": "fwd",
+"parts": [
+"zadnii_most",
+"ressora"
+]
 },
 {
 "n": 115,
@@ -1595,7 +1908,10 @@
 "url": "https://www.ocap.it/images/cataloghi/2024/OCAP_STEERING__SUSPENSION.pdf#page=1345",
 "page": "стр. 1329",
 "note": "Есть ли задний стабилизатор на нашей машине — не установлено; не путать с длинной RWD",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"zadnii_most"
+]
 },
 {
 "n": 116,
@@ -1611,7 +1927,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1022",
 "page": "стр. 1010",
 "note": "Только если стабилизатор есть; диаметр не указан",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"zadnii_most"
+]
 },
 {
 "n": 117,
@@ -1629,7 +1948,11 @@
 "page": "стр. 1011",
 "note": "Отдельно от RWD; сверить энкодер ABS",
 "st": "catalog",
-"fit": "fwd"
+"fit": "fwd",
+"parts": [
+"zadnii_most",
+"tormoz_zad"
+]
 },
 {
 "n": 118,
@@ -1645,7 +1968,11 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1023",
 "page": "стр. 1011",
 "note": "С подшипником или без — не ясно",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"zadnii_most",
+"tormoz_zad"
+]
 },
 {
 "n": 119,
@@ -1659,7 +1986,11 @@
 "url": "https://www.der-ersatzteile-profi.de/artikel/achsmutter-a5026387",
 "page": "",
 "note": "Момент затяжки не установлен",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"zadnii_most",
+"tormoz_zad"
+]
 },
 {
 "n": 120,
@@ -1674,7 +2005,11 @@
 "page": "",
 "note": "Сверить исполнение ступицы",
 "st": "catalog",
-"fit": "fwd"
+"fit": "fwd",
+"parts": [
+"zadnii_most",
+"tormoz_zad"
+]
 },
 {
 "n": 121,
@@ -1689,7 +2024,10 @@
 "page": "",
 "note": "Номер с другой машины; колея, тормоза, нагрузку сверить",
 "st": "catalog",
-"fit": "fwd"
+"fit": "fwd",
+"parts": [
+"zadnii_most"
+]
 },
 {
 "n": 74,
@@ -1701,7 +2039,11 @@
 "url": "https://www.euroricambigroup.com/en/catalogue/amgears/62034/71/62034-pinion-gear-set-6716-renault-car",
 "page": "",
 "note": "По COC главная пара 4,1875 = 67/16 — совпадает с PF6. Полный ряд передач с индексом PF6 0xx не найден. Индекс прочитать на табличке КПП. Доп.: Schaeffler LuK — PF6 на Master. На похожем Master III 2022 (M9T716, 135 л.с.) стоит PF6066 — сильный кандидат",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"korobka_peredach"
+],
+"info": 1
 },
 {
 "n": 75,
@@ -1713,7 +2055,11 @@
 "url": "https://uk.haynes.com/pages/odb-fault-codes-car-renault-master-iii-2010-2024-p4",
 "page": "",
 "note": "Haynes: 2.3 dCi 150 = M9T-726 (G7); M9T-716 = F7, M9T-880 = D8. Не заводская таблица Renault — сверить с табличкой двигателя",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+],
+"info": 1
 },
 {
 "n": 76,
@@ -1725,23 +2071,34 @@
 "url": "https://www.renault-trucks-oils.com/wp-content/uploads/2020/09/renault-trucks-oils-preconisation.pdf#page=3",
 "page": "стр. 3",
 "note": "Строка Master III FWD: PF6 / PA6 / PA0 — 2,7 л. Полная заправка или при замене — не указано; доливать до уровня",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"korobka_peredach"
+],
+"info": 1
 },
 {
 "n": 125,
 "sys": "tormoza",
 "name": "Шланг тормозной передний, лев./прав., 405 мм",
-"oe": [],
+"oe": [
+"462105188R",
+"8200735345"
+],
 "alt": {
 "FAST": "FT35161",
 "Opel": "4420115",
 "GM": "93167716"
 },
-"src": "Каталог FAST, Master 10> (ред. 10/2025)",
-"url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1025",
+"src": "Spareto, Ferodo FHY3473",
+"url": "https://spareto.com/products/ferodo-brake-hose/fhy3473",
 "page": "стр. 1013",
-"note": "Номер Renault не найден, только кроссы Opel/GM; сверить резьбы и длину",
-"st": "catalog"
+"note": "Номер Renault не найден, только кроссы Opel/GM; сверить резьбы и длину Кандидат: кросс-номера у аналога Ferodo FHY3473; длину 405 мм сверить.",
+"st": "catalog",
+"parts": [
+"tormoz_pered",
+"tormoznye_trubki"
+]
 },
 {
 "n": 126,
@@ -1755,7 +2112,10 @@
 "url": "https://eurofrance24.com/carrier-holder-brake-caliper-front-original-master-iii-movano-nv400-410151326r.html",
 "page": "",
 "note": "Сторона не указана; сверить диск и маркировку суппорта",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_pered"
+]
 },
 {
 "n": 127,
@@ -1769,7 +2129,10 @@
 "url": "https://eurofrance24.com/carrier-holder-brake-caliper-rear-original-master-iii-movano-nv400-440013696r.html",
 "page": "",
 "note": "Сторона и исполнение не указаны",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_zad"
+]
 },
 {
 "n": 128,
@@ -1786,7 +2149,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1025",
 "page": "стр. 1013",
 "note": "Budweg — для двухпоршневых Brembo, диск 28 мм; поршень в FAST-комплект не входит",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_pered"
+]
 },
 {
 "n": 129,
@@ -1801,7 +2167,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1025",
 "page": "стр. 1013",
 "note": "Budweg: задние суппорты 345150/345151, диск 305×12 мм, одинарные колёса",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_zad"
+]
 },
 {
 "n": 130,
@@ -1818,7 +2187,11 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1025",
 "page": "стр. 1013",
 "note": "У Budweg позиция указана как передняя — расхождение; сверить",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_pered",
+"tormoz_zad"
+]
 },
 {
 "n": 131,
@@ -1832,7 +2205,10 @@
 "url": "https://eurofrance24.com/brake-master-cylinder-original-master-iii-movano-nv400-23-dci-460110032r.html",
 "page": "",
 "note": "Продавец пишет «без ESP»; применимость к машине с ESP не установлена — не заказывать без проверки",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"vakuumnyi_usilitel"
+]
 },
 {
 "n": 132,
@@ -1846,7 +2222,10 @@
 "url": "https://www.myparto.com/en/i38045/renault-dacia-bremskraftverstaerker-472109102r",
 "page": "",
 "note": "Сверить руль, диаметр, крепления, ABS/ESP",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"vakuumnyi_usilitel"
+]
 },
 {
 "n": 133,
@@ -1860,7 +2239,11 @@
 "url": "https://eurofrance24.com/vacuum-pump-new-original-146508418r-renault-master-3.html",
 "page": "",
 "note": "Привязка к M9T G7 / 726 не подтверждена; сверить маркировку насоса",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel",
+"vakuumnaya_trubka"
+]
 },
 {
 "n": 134,
@@ -1877,7 +2260,12 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1035",
 "page": "стр. 1023",
 "note": "2 контакта; сверить разъём и трассу",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_pered",
+"kulak_pered",
+"blok_abs"
+]
 },
 {
 "n": 135,
@@ -1893,7 +2281,11 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1035",
 "page": "стр. 1023",
 "note": "Не взаимозаменяем с №136; сверить разъём",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_zad",
+"blok_abs"
+]
 },
 {
 "n": 136,
@@ -1909,7 +2301,11 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1035",
 "page": "стр. 1023",
 "note": "Отличие от №135 не раскрыто; не заказывать без сверки",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"tormoz_zad",
+"blok_abs"
+]
 },
 {
 "n": 137,
@@ -1925,7 +2321,11 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1033",
 "page": "стр. 1021",
 "note": "1086/757 мм; к базе 4332 не привязан",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"trosy_ruchnika",
+"salon_ruchnik"
+]
 },
 {
 "n": 138,
@@ -1942,7 +2342,11 @@
 "page": "стр. 1022",
 "note": "FWD, 1545/1210 мм; к базе 4332 не привязан",
 "st": "catalog",
-"fit": "fwd"
+"fit": "fwd",
+"parts": [
+"trosy_ruchnika",
+"tormoz_zad"
+]
 },
 {
 "n": 139,
@@ -1956,7 +2360,12 @@
 "url": "https://www.renault-trucks-oils.com/wp-content/uploads/2020/09/renault-trucks-oils-preconisation.pdf#page=3",
 "page": "стр. 3",
 "note": "Объём из таблицы 2017 г.; при прокачке нужно больше",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"vakuumnyi_usilitel",
+"tormoznye_trubki"
+],
+"info": 1
 },
 {
 "n": 140,
@@ -1971,7 +2380,10 @@
 "page": "",
 "note": "Донор 2023 FWD 180 л.с.; объём и насос в комплекте не указаны",
 "st": "catalog",
-"fit": "fwd"
+"fit": "fwd",
+"parts": [
+"bak_adblue"
+]
 },
 {
 "n": 141,
@@ -1985,7 +2397,10 @@
 "url": "https://www.aubiri.eu/adblue-pump-renault-master-opel-movano-since-2014-p170923/",
 "page": "",
 "note": "Master 2019–2024 FWD/RWD; сверить разъёмы и подогрев",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"bak_adblue"
+]
 },
 {
 "n": 142,
@@ -1999,7 +2414,10 @@
 "url": "https://www.aubiri.eu/adblue-injector-renault-master-since-2010-2-3d-trafic-since-2014-1-6d-p87648/",
 "page": "",
 "note": "Master 2019–2024 2.3 dCi; сверить ревизию и разъём",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"forsunka_adblue"
+]
 },
 {
 "n": 143,
@@ -2015,7 +2433,10 @@
 "url": "https://www.vitesco-technologies-aftermarket.com/getmedia/c45d27c4-3229-4b75-91b0-7864399a7b42/2024-05-24_VT_IAM_Sales_Info_P03.pdf#page=1",
 "page": "стр. 1",
 "note": "До или после SCR — не установлено. Доп.: AUBIRI, Master 2021–2024 2.3D",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"vyhlop_scr"
+]
 },
 {
 "n": 144,
@@ -2031,7 +2452,10 @@
 "url": "https://www.vitesco-technologies-aftermarket.com/getmedia/3dd7378d-0d10-423f-90b3-53f2d26ab15e/2024-0~3.PDF#page=1",
 "page": "стр. 1",
 "note": "Место не установлено; б/у карточка — Master 2023 FWD 180 л.с.",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"vyhlop_scr"
+]
 },
 {
 "n": 145,
@@ -2045,7 +2469,10 @@
 "url": "https://hmkauto.ee/en/diesel-particulate-filter-dpf-fap-oem-renault-master-iii-2-3dci-2014-m9t-726",
 "page": "",
 "note": "Состав DOC/DPF/SCR не раскрыт; сверить маркировку корпуса",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"vyhlop_dpf"
+]
 },
 {
 "n": 146,
@@ -2061,7 +2488,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1029",
 "page": "стр. 1017",
 "note": "В каталоге для 135 л.с. FWD; для 150 не подтверждено",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"vyhlop_dpf"
+]
 },
 {
 "n": 147,
@@ -2077,7 +2507,11 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1035",
 "page": "стр. 1023",
 "note": "Место (EGT1/2/3) не указано; сверить длину и разъём",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"vyhlop_dpf",
+"vyhlop_priemnaya_truba"
+]
 },
 {
 "n": 148,
@@ -2093,7 +2527,11 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1035",
 "page": "стр. 1023",
 "note": "Место не указано; не взаимозаменяем с №147 без сверки",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"vyhlop_dpf",
+"vyhlop_priemnaya_truba"
+]
 },
 {
 "n": 149,
@@ -2111,7 +2549,11 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1031",
 "page": "стр. 1019",
 "note": "Применимость к M9T G7 2022 не уточнена; сверить разъём и фланцы",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"egr_klapan",
+"egr"
+]
 },
 {
 "n": 150,
@@ -2127,7 +2569,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1028",
 "page": "стр. 1016",
 "note": "Сверить форму и отверстия",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"egr_klapan"
+]
 },
 {
 "n": 151,
@@ -2142,7 +2587,10 @@
 "page": "",
 "note": "Донор Master 2022 FWD 100 кВт; длину и подвесы для L3H2 сверить",
 "st": "catalog",
-"fit": "fwd"
+"fit": "fwd",
+"parts": [
+"vyhlop"
+]
 },
 {
 "n": 152,
@@ -2160,7 +2608,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1036",
 "page": "стр. 1024",
 "note": "Количество и места не указаны",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"vyhlop"
+]
 },
 {
 "n": 153,
@@ -2172,7 +2623,11 @@
 "url": "https://www.government.nl/site/binaries/site-content/collections/documents/2024/11/29/exploratory-research-into-a-nox-test-for-the-periodic-inspection-of-diesel-vehicles/Exploratory%2Bresearch%2Binto%2Ba%2BNOx%2Btest%2Bfor%2Bthe%2Bperiodic%2Binspection%2Bof%2Bdiesel%2Bvehicles.pdf#page=29",
 "page": "стр. 26, 28",
 "note": "NOx1 после DPF перед дозатором, NOx2 после SCR; EGT1 перед DOC, EGT2 перед DPF, EGT3 перед SCR. Другая машина — для нашей не подтверждено",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"vyhlop_scr"
+],
+"info": 1
 },
 {
 "n": 154,
@@ -2184,7 +2639,12 @@
 "url": "https://rtds.ru/upload/iblock/bc6/bc679b6ca888eac99a32c70003eea5b8.pdf#page=134",
 "page": "стр. 1.120",
 "note": "Объём зависит от комплектации; наш не определён",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"bak_adblue",
+"gorlovina_adblue"
+],
+"info": 1
 },
 {
 "n": 175,
@@ -2199,7 +2659,10 @@
 "page": "",
 "note": "Момент затяжки 172 Н·м (Continental, для FWD). Сверить посадку по диску",
 "st": "catalog",
-"fit": "fwd"
+"fit": "fwd",
+"parts": [
+"koleso"
+]
 },
 {
 "n": 176,
@@ -2216,7 +2679,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1048",
 "page": "стр. 1036",
 "note": "Размеры совпадают с COC; нагрузку на диск (≥1050 кг) сверить по маркировке",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"koleso"
+]
 },
 {
 "n": 177,
@@ -2232,7 +2698,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1048",
 "page": "стр. 1036",
 "note": "Чёрная накладка; сверить защёлки",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"koleso"
+]
 },
 {
 "n": 178,
@@ -2248,7 +2717,10 @@
 "url": "https://www.alcar.nl/media/dbmpmayj/alcar-sensor-application-09-2022.pdf#page=11",
 "page": "стр. 11",
 "note": "Есть ли TPMS на нашей машине — не установлено",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"koleso"
+]
 },
 {
 "n": 179,
@@ -2264,7 +2736,10 @@
 "url": "https://www.alcar.nl/media/dbmpmayj/alcar-sensor-application-09-2022.pdf#page=11",
 "page": "стр. 11",
 "note": "Другая ревизия; сверить установленный датчик",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"koleso"
+]
 },
 {
 "n": 180,
@@ -2279,7 +2754,10 @@
 "page": "",
 "note": "По схеме PartSouq — FWD; сверить для L3H2",
 "st": "catalog",
-"fit": "fwd"
+"fit": "fwd",
+"parts": [
+"zapasnoe_koleso"
+]
 },
 {
 "n": 181,
@@ -2298,7 +2776,10 @@
 "url": "https://www.lizarte.com/fr/NISSAN-NV400-Caja-Chasis-X62-X62B-2011-11-2022-12-dCi-125-1-12550/DIRECTION-ASSISTEE/01-70-7500.aspx",
 "page": "",
 "note": "Восстановленная; сверить номер на корпусе",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"rulevaya_reika"
+]
 },
 {
 "n": 182,
@@ -2314,7 +2795,10 @@
 "url": "https://aftermarket.zf.com/media/master/downloads/zf_reman_catalogue_2026_en.pdf#page=198",
 "page": "стр. 394–395",
 "note": "Номер найден на б/у Master III 2022 с M9T716 / PF6066 (135 л.с.) — другой мотор; сверить",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"nasos_egur"
+]
 },
 {
 "n": 183,
@@ -2330,7 +2814,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1022",
 "page": "стр. 1010",
 "note": "Сверить длину и резьбы",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"rulevaya_reika"
+]
 },
 {
 "n": 184,
@@ -2344,7 +2831,12 @@
 "url": "https://www.renault-trucks-oils.com/wp-content/uploads/2020/09/renault-trucks-oils-preconisation.pdf#page=3",
 "page": "стр. 3",
 "note": "1,1 л — объём системы, не доливки",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"nasos_egur",
+"trubki_gur"
+],
+"info": 1
 },
 {
 "n": 185,
@@ -2361,7 +2853,11 @@
 "url": "https://www.aubiri.de/383421561r-getriebeoldichtring-renault-master-ab-2010-trafic-ab-2014-links-zur-antriebswelle-p52985/",
 "page": "",
 "note": "39×59×13 (AM Gears: 38×59×13,7) — сверить по маркировке",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"korobka_peredach",
+"poluos_pered_lev"
+]
 },
 {
 "n": 186,
@@ -2377,7 +2873,11 @@
 "url": "https://www.skt.com.tr/storage/files/contents/catalog/21/1685627631_otomobil-hafif-ticari-katalogu-2022-compressed.pdf#page=126",
 "page": "стр. 126",
 "note": "30×52×7/11 (AM Gears: 30×52×8); кандидат",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"korobka_peredach",
+"poluos_promezhutochnyi"
+]
 },
 {
 "n": 190,
@@ -2393,7 +2893,10 @@
 "url": "https://krik.bg/products/akumulator-renault-master-efb-95ah-850a-nad-87-445e88e47",
 "page": "",
 "note": "L5, ~350×170×190 мм. VARTA — совпадение характеристик, не прямой кросс. Сверить этикетку своей батареи",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"akkumulyator"
+]
 },
 {
 "n": 191,
@@ -2407,7 +2910,10 @@
 "url": "https://www.maresiaparts.nl/en/renault-master-battery-sensor-19705181",
 "page": "",
 "note": "Сверить разъём и маркировку",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"akkumulyator"
+]
 },
 {
 "n": 192,
@@ -2419,7 +2925,12 @@
 "url": "https://rtds.ru/upload/iblock/bc6/bc679b6ca888eac99a32c70003eea5b8.pdf#page=287",
 "page": "стр. 5.21–5.25",
 "note": "Поворот PY21W; стоп/габарит P21/5W; задний ход и ПТФ P21W; 3-й стоп W16W; номер W5W; повторитель WY5W или P21W",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"fara",
+"protivotumanka"
+],
+"info": 1
 },
 {
 "n": 193,
@@ -2431,7 +2942,11 @@
 "url": "https://rtds.ru/upload/iblock/bc6/bc679b6ca888eac99a32c70003eea5b8.pdf#page=293",
 "page": "стр. 5.27–5.31",
 "note": "Номиналы — по крышке блока и снятому предохранителю",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"blok_predohranitelei"
+],
+"info": 1
 },
 {
 "n": 194,
@@ -2446,7 +2961,12 @@
 "url": "https://aircotechniek-production.s3.eu-central-1.amazonaws.com/documents/Vulhoeveelheden_Mahle_Cars_Vans_Trucks_2024-25.pdf#page=148",
 "page": "стр. 148",
 "note": "Для Master III 2.3 dCi с 2017; сверить наклейку под капотом",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"trubki_kondicionera",
+"kompressor_kondicionera"
+],
+"info": 1
 },
 {
 "n": 195,
@@ -2462,7 +2982,10 @@
 "url": "https://webshop.nrf.eu/automotive/renault-5160.html",
 "page": "",
 "note": "Картридж 25×200 мм; применимость к Master (M9T726 FWD) — Ersatzteileprofi",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"trubki_kondicionera"
+]
 },
 {
 "n": 196,
@@ -2478,7 +3001,11 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1029",
 "page": "стр. 1017",
 "note": "Сверить размер и штуцеры",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"trubki_kondicionera",
+"radiator"
+]
 },
 {
 "n": 197,
@@ -2495,7 +3022,11 @@
 "url": "https://www.aubiri.eu/windshield-washer-motor-renault-master-since-1998-trafic-2001-2014-kangoo-since-2008-p61180/",
 "page": "",
 "note": "Насос и бачок — разные детали; бачок: aubiri.eu p44074",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"bachok_omyvatelya",
+"trubki_omyvatelya"
+]
 },
 {
 "n": 199,
@@ -2511,7 +3042,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1040",
 "page": "стр. 1028",
 "note": "Нижнее широкоугольное — другая деталь",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dver_kabiny_lev"
+]
 },
 {
 "n": 200,
@@ -2527,7 +3061,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1040",
 "page": "стр. 1028",
 "note": "Нижнее широкоугольное — другая деталь",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dver_kabiny_prav"
+]
 },
 {
 "n": 201,
@@ -2543,7 +3080,10 @@
 "url": "https://www.aubiri.eu/outer-door-handle-renault-master-since-2010-front-sliding-rear-door-p55570/",
 "page": "",
 "note": "Только ручка, без замка; сверить цилиндр",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dver"
+]
 },
 {
 "n": 202,
@@ -2561,7 +3101,10 @@
 "url": "https://www.aubiri.com/sliding-door-roller-guide-renault-master-since-2010-right-middle-p44238/",
 "page": "",
 "note": "Верхний и нижний ролики не найдены",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dver_sdvizhnaya_prav"
+]
 },
 {
 "n": 203,
@@ -2577,7 +3120,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1037",
 "page": "стр. 1025",
 "note": "Исполнение VAN; сверить разъём и плату",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"fonar_zad_lev"
+]
 },
 {
 "n": 204,
@@ -2593,7 +3139,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1037",
 "page": "стр. 1025",
 "note": "Исполнение VAN; сверить разъём и плату",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"fonar_zad_prav"
+]
 },
 {
 "n": 205,
@@ -2605,7 +3154,11 @@
 "url": "https://shop.kasoil.de/en/%C3%B6lfinder/renault/master-iii-2-3-blue-dci-150-fwd-dpf-euro-6d-6d-temp-76076",
 "page": "",
 "note": "Рекомендация продавца масла, не заводская. Объём с фильтром не подтверждён",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+],
+"info": 1
 },
 {
 "n": 206,
@@ -2619,7 +3172,12 @@
 "url": "https://www.renault-trucks-oils.com/wp-content/uploads/2020/09/renault-trucks-oils-preconisation.pdf#page=3",
 "page": "стр. 3",
 "note": "8 л — старая таблица; Eurol для 135 л.с. 2023: 11,7 л. Наш объём не подтверждён",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"radiator",
+"rasshiritelnyi_bachok"
+],
+"info": 1
 },
 {
 "n": 207,
@@ -2638,7 +3196,10 @@
 "url": "https://www.dencodiesel.com/products/144107570r-turbocharger-gt1238mz-nissan-nv400-renault-master-2-3l-bi-turbo-hp",
 "page": "",
 "note": "Кандидат: в источнике Energy dCi 135/165 Euro 5–6b. Сверить номер на табличке турбины",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"turbina"
+]
 },
 {
 "n": 208,
@@ -2658,7 +3219,10 @@
 "url": "https://www.dencodiesel.com/products/144119953rc-turbocharger-gt2260s-nissan-np300-ys23ddtt-2-3l-m9t-low-pressure-stage",
 "page": "",
 "note": "Кандидат: Euro 5–6b. Сверить табличку. Идентификация — Garrett Tech073, стр. 5",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"turbina"
+]
 },
 {
 "n": 209,
@@ -2674,7 +3238,10 @@
 "url": "https://ecommerce.gici.it/fast_meccanica.pdf#page=1032",
 "page": "стр. 1020",
 "note": "Ступень и подача/слив не указаны",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"turbina"
+]
 },
 {
 "n": 210,
@@ -2688,7 +3255,10 @@
 "url": "https://www.garrettmotion.com/wp-content/uploads/2022/06/Tech073-for-Renault-TwoStage-Series-Turbos-2.3L-Rev-B.pdf#page=3",
 "page": "стр. 3, 6",
 "note": "Для Euro 6b; не полный набор прокладок",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"turbina"
+]
 },
 {
 "n": 211,
@@ -2702,7 +3272,10 @@
 "url": "https://www.aubiri.eu/crankshaft-speed-sensor-renault-master-movano-since-2010-2-3-dci-p74230/",
 "page": "",
 "note": "Master 2019–2024 FWD; сверить разъём",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+]
 },
 {
 "n": 212,
@@ -2716,7 +3289,11 @@
 "url": "https://www.engineteam.com/en/article-detail/view/203861/oil-sump-sealing-compound-su0035vr1-et-engineteam-8200805603-8200805682",
 "page": "",
 "note": "Для M9T 2013+ (726 в списке нет); прокладки как отдельной детали нет",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+],
+"info": 1
 },
 {
 "n": 213,
@@ -2731,7 +3308,10 @@
 "url": "https://www.kstools.com/media/pdf/ac/e7/g0/LL22-27D_EN_ES_EUR_KS-Tools-Oelablassschrauben.pdf#page=11",
 "page": "стр. 11",
 "note": "Длина 13 мм (Motone: 12 мм) — сверить",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+]
 },
 {
 "n": 214,
@@ -2747,7 +3327,10 @@
 "url": "https://www.aubiri.eu/oil-drain-plug-washer-renault-master-2014-2-3dci-16x20x2mm-p85475/",
 "page": "",
 "note": "Менять при каждой замене масла",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+]
 },
 {
 "n": 215,
@@ -2764,7 +3347,11 @@
 "page": "",
 "note": "FWD; трубопровод целиком или рукав — сверить",
 "st": "catalog",
-"fit": "fwd"
+"fit": "fwd",
+"parts": [
+"patrubki_intercoolera",
+"turbina"
+]
 },
 {
 "n": 216,
@@ -2782,7 +3369,11 @@
 "page": "",
 "note": "FWD; сверить датчики и соединения",
 "st": "catalog",
-"fit": "fwd"
+"fit": "fwd",
+"parts": [
+"patrubki_intercoolera",
+"interkuler"
+]
 },
 {
 "n": 217,
@@ -2796,7 +3387,10 @@
 "url": "https://www.aubiri.eu/oil-level-sensor-renault-master-2010-2024-2-3d-trafic-since-2019-2-0d-electric-dipstick-p192572/",
 "page": "",
 "note": "Сверить длину и разъём",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"dvigatel"
+]
 },
 {
 "n": 218,
@@ -2810,7 +3404,240 @@
 "url": "https://www.aubiri.eu/turbo-control-valve-renault-master-movano-since-2010-2-3d-solenoid-p62358/",
 "page": "",
 "note": "2019–2024 FWD; место в вакуумной схеме не установлено",
-"st": "catalog"
+"st": "catalog",
+"parts": [
+"turbina"
+]
+},
+{
+"n": 220,
+"sys": "kuzov",
+"name": "Передний бампер (2019+), текстурный",
+"oe": [
+"620104124X"
+],
+"src": "Lamiro24, Renault Master (2019-) front bumper",
+"url": "https://lamiro24.com/en/replacement-parts-for-master-2010-2024/7865-renault-master-2019-front-bumper-620104124x.html",
+"page": "",
+"alt": {},
+"st": "catalog",
+"note": "Варианты бампера зависят от парктроников и ПТФ. Другой встречающийся номер: 620220006R (без датчиков, с 02/2020).",
+"parts": [
+"bamper_pered"
+]
+},
+{
+"n": 221,
+"sys": "kuzov",
+"name": "Нижняя решётка переднего бампера (2019+)",
+"oe": [
+"622546766R"
+],
+"src": "eBay, Master 2019-2024 front bumper",
+"url": "https://www.ebay.co.uk/itm/315607899829",
+"page": "",
+"alt": {},
+"st": "catalog",
+"note": "Номер из объявлений продавцов, сверить.",
+"parts": [
+"bamper_pered_niz",
+"bamper_pered"
+]
+},
+{
+"n": 222,
+"sys": "kuzov",
+"name": "Решётка радиатора (2019+)",
+"oe": [
+"623106263R",
+"623109004R"
+],
+"src": "MyAutoParts AU, OEM grille 10/2019–12/2020",
+"url": "https://www.myautoparts.com.au/products/renault-master-genuine-grille-10-2019-to-12-2020-623106263r",
+"page": "",
+"alt": {},
+"st": "catalog",
+"note": "623106263R — для выпуска 10/2019–12/2020; 623109004R встречается как решётка рестайлинга 2019.",
+"parts": [
+"reshetka"
+]
+},
+{
+"n": 223,
+"sys": "kuzov",
+"name": "Фара левая (2019+)",
+"oe": [
+"260607867R",
+"260602286R"
+],
+"src": "Aubiri, headlight Master 2019-2024 left",
+"url": "https://www.aubiri.eu/headlight-renault-master-2019-2024-left-p114418/",
+"page": "",
+"alt": {},
+"st": "catalog",
+"note": "Продавцы расходятся: галоген или LED DRL. Сверить по VIN и типу фары.",
+"parts": [
+"fara_lev"
+]
+},
+{
+"n": 224,
+"sys": "kuzov",
+"name": "Фара правая (2019+)",
+"oe": [
+"260107625R"
+],
+"src": "eBay, Master facelift headlamp O/S",
+"url": "https://www.ebay.co.uk/p/5047088076",
+"page": "",
+"alt": {},
+"st": "catalog",
+"note": "Номер из объявлений, сторона и тип (галоген/LED) не подтверждены.",
+"parts": [
+"fara_prav"
+]
+},
+{
+"n": 225,
+"sys": "kuzov",
+"name": "Противотуманная фара, лев./прав. (H16)",
+"oe": [
+"261500097R"
+],
+"src": "Aubiri, fog light Master since 2010",
+"url": "https://www.aubiri.eu/fog-light-renault-trafic-since-2014-master-since-2010-front-left-right-p64032/",
+"page": "",
+"alt": {},
+"st": "catalog",
+"note": "Одна на обе стороны. Отдельно рамка: 261526567R (по объявлению).",
+"parts": [
+"protivotumanka"
+]
+},
+{
+"n": 226,
+"sys": "kuzov",
+"name": "Задний бампер, центральная часть (ступенька)",
+"oe": [
+"850220011R",
+"850220013R"
+],
+"src": "Didier, rear bumper Renault Master",
+"url": "https://www.didier.be/en/parts/sheet-metal-and-bodywork-13/rear-bumper-40/rear-bumper-renault-master-850220011R/18793482",
+"page": "",
+"alt": {},
+"st": "catalog",
+"note": "Для части фургонов встречаются 850220012R и 850221932R.",
+"parts": [
+"bamper_zad"
+]
+},
+{
+"n": 227,
+"sys": "kuzov",
+"name": "Капот (2019+)",
+"oe": [
+"651005058R"
+],
+"src": "Aubiri, OEM 651005058R",
+"url": "https://www.aubiri.eu/oem/651005058R/",
+"page": "",
+"alt": {},
+"st": "catalog",
+"note": "До рестайлинга (2014–2019) был 651009963R — не наш.",
+"parts": [
+"kapot"
+]
+},
+{
+"n": 228,
+"sys": "kuzov",
+"name": "Лобовое стекло",
+"oe": [
+"727128682R",
+"727121040R",
+"727127549R"
+],
+"src": "Partsouq / Bildelsbasen, Master III 2020",
+"url": "https://www.bildelsbasen.se/en-se/pb/Search/Car-parts/s1/Renault/RENAULT-MASTER-III/2020_2024/Windows/Wind-screen/All/ID-59095085/727127549R",
+"page": "",
+"alt": {},
+"st": "catalog",
+"note": "Зависит от датчика дождя, камеры и подогрева. Обязательно по VIN.",
+"parts": [
+"kuzov_steklo_lobovoe"
+]
+},
+{
+"n": 229,
+"sys": "kuzov",
+"name": "Подкрылок передний левый (2019+)",
+"oe": [
+"638411709R"
+],
+"src": "Autodoc, wheel arch cover Master III",
+"url": "https://www.autodoc.co.uk/car-parts/wheel-arch-cover-10265/renault/master/master-iii-box-fv",
+"page": "",
+"alt": {},
+"st": "catalog",
+"note": "До 10/2014 был 638410003R. Правый номер не найден.",
+"parts": [
+"podkrylok_pered_lev"
+]
+},
+{
+"n": 230,
+"sys": "kuzov",
+"name": "Молдинг боковой задний левый (за аркой)",
+"oe": [
+"768F20004R"
+],
+"src": "eBay, side door trim rear left Master Mk3",
+"url": "https://www.ebay.com/itm/313740234511",
+"page": "",
+"alt": {},
+"st": "catalog",
+"note": "Зависит от длины кузова (L1/L2/L3). Для L1/L2: 768F20005R / 768F20006R.",
+"parts": [
+"nakladka_za_arkoy_lev"
+]
+},
+{
+"n": 231,
+"sys": "kuzov",
+"name": "Молдинг боковой (сдвижная дверь / центральный)",
+"oe": [
+"828200148R",
+"828210160R"
+],
+"src": "Amazon.es, TAYCAREX side moulding Master III",
+"url": "https://www.amazon.es/TAYCAREX-Compatible-2010-2019-laterales-molduras/dp/B08L86CTXB",
+"page": "",
+"alt": {},
+"st": "catalog",
+"note": "Кросс-номера аналога; сторону и длину кузова сверить.",
+"parts": [
+"nakladka_sdvizhnaya",
+"nakladka_kabina"
+]
+},
+{
+"n": 232,
+"sys": "kuzov",
+"name": "Накладка задней двери, левая / правая",
+"oe": [
+"908510003R",
+"908520001R"
+],
+"src": "Материалы владельца",
+"url": "",
+"page": "",
+"alt": {},
+"st": "catalog",
+"note": "908510003R — левая, 908520001R — правая (по материалам владельца).",
+"parts": [
+"nakladka_zad_dveri"
+]
 }
 ]
 }
