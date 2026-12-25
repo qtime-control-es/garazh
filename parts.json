@@ -1,0 +1,1894 @@
+{
+ "schema": "qtime-parts/1",
+ "updated": "2026-12-25",
+ "rules": "Код детали постоянный: не менять при переделке модели. Новые детали — только новые коды. К коду привязываются история ремонтов, пробег, цены.",
+ "models": {
+  "master": "Renault Master III 2019–2022, 2.3 dCi M9T, FWD, L3H2",
+  "trafic": "Renault Trafic (модель не сделана)",
+  "citroen": "Citroën (модель не сделана)"
+ },
+ "nodes": [
+  {
+   "code": "dvigatel",
+   "ru": "Двигатель M9T",
+   "es": "Motor M9T"
+  },
+  {
+   "code": "navesnoe",
+   "ru": "Навесное и ремень",
+   "es": "Accesorios del motor y correa"
+  },
+  {
+   "code": "nadduv",
+   "ru": "Наддув и впуск",
+   "es": "Sobrealimentación y admisión"
+  },
+  {
+   "code": "egr_vyhlop",
+   "ru": "EGR и выхлоп",
+   "es": "EGR y escape"
+  },
+  {
+   "code": "adblue",
+   "ru": "AdBlue",
+   "es": "AdBlue"
+  },
+  {
+   "code": "toplivo",
+   "ru": "Топливная система",
+   "es": "Sistema de combustible"
+  },
+  {
+   "code": "ohlazhdenie",
+   "ru": "Охлаждение",
+   "es": "Refrigeración"
+  },
+  {
+   "code": "kpp",
+   "ru": "Сцепление и КПП",
+   "es": "Embrague y caja de cambios"
+  },
+  {
+   "code": "privody",
+   "ru": "Приводы колёс",
+   "es": "Transmisiones"
+  },
+  {
+   "code": "podveska_pered",
+   "ru": "Передняя подвеска",
+   "es": "Suspensión delantera"
+  },
+  {
+   "code": "podveska_zad",
+   "ru": "Задняя подвеска",
+   "es": "Suspensión trasera"
+  },
+  {
+   "code": "kolesa",
+   "ru": "Колёса",
+   "es": "Ruedas"
+  },
+  {
+   "code": "tormoza",
+   "ru": "Тормоза",
+   "es": "Frenos"
+  },
+  {
+   "code": "rulevoe",
+   "ru": "Рулевое управление",
+   "es": "Dirección"
+  },
+  {
+   "code": "elektrika",
+   "ru": "Электрика",
+   "es": "Sistema eléctrico"
+  },
+  {
+   "code": "kondicioner",
+   "ru": "Кондиционер",
+   "es": "Aire acondicionado"
+  },
+  {
+   "code": "omyvatel",
+   "ru": "Стеклоочистители и омыватель",
+   "es": "Limpiaparabrisas y lavaparabrisas"
+  },
+  {
+   "code": "kuzov",
+   "ru": "Кузов и оснащение",
+   "es": "Carrocería y equipamiento"
+  }
+ ],
+ "parts": [
+  {
+   "code": "koleso_zad_lev",
+   "ru": "Колесо, задний левый",
+   "es": "Rueda trasera izquierda",
+   "node": "kolesa",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    175,
+    176,
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "code": "koleso_pered_lev",
+   "ru": "Колесо, передний левый",
+   "es": "Rueda delantera izquierda",
+   "node": "kolesa",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    175,
+    176,
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "code": "koleso_pered_prav",
+   "ru": "Колесо, передний правый",
+   "es": "Rueda delantera derecha",
+   "node": "kolesa",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    175,
+    176,
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "code": "koleso_zad_prav",
+   "ru": "Колесо, задний правый",
+   "es": "Rueda trasera derecha",
+   "node": "kolesa",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    175,
+    176,
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "code": "dvigatel",
+   "ru": "Двигатель M9T 2.3 dCi",
+   "es": "Motor M9T 2.3 dCi",
+   "node": "dvigatel",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    2,
+    16,
+    17,
+    20,
+    21,
+    47,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    58,
+    59,
+    60,
+    61,
+    67,
+    75,
+    133,
+    205,
+    211,
+    212,
+    213,
+    214,
+    217
+   ]
+  },
+  {
+   "code": "akkumulyator",
+   "ru": "Аккумулятор EFB 95 А·ч",
+   "es": "Batería EFB 95 Ah",
+   "node": "elektrika",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    190,
+    191
+   ]
+  },
+  {
+   "code": "korobka_peredach",
+   "ru": "Коробка передач",
+   "es": "Caja de cambios",
+   "node": "kpp",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    5,
+    65,
+    66,
+    67,
+    68,
+    71,
+    73,
+    74,
+    76,
+    185,
+    186
+   ]
+  },
+  {
+   "code": "poluos_pered_lev",
+   "ru": "Передняя полуось, левая",
+   "es": "Semieje delantero izquierdo",
+   "node": "privody",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    80,
+    83,
+    85,
+    86,
+    87,
+    185
+   ]
+  },
+  {
+   "code": "poluos_pered_prav",
+   "ru": "Передняя полуось, правая",
+   "es": "Semieje delantero derecho",
+   "node": "privody",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    83,
+    84,
+    85,
+    86,
+    87
+   ]
+  },
+  {
+   "code": "tormoz_pered_prav",
+   "ru": "Тормоз (диск и суппорт), передний правый",
+   "es": "Freno delantero derecho (disco y pinza)",
+   "node": "tormoza",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    7,
+    32,
+    35,
+    37,
+    125,
+    126,
+    128,
+    130,
+    134
+   ]
+  },
+  {
+   "code": "tormoz_pered_lev",
+   "ru": "Тормоз (диск и суппорт), передний левый",
+   "es": "Freno delantero izquierdo (disco y pinza)",
+   "node": "tormoza",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    7,
+    32,
+    35,
+    38,
+    125,
+    126,
+    128,
+    130,
+    134
+   ]
+  },
+  {
+   "code": "amortizator_pered_prav",
+   "ru": "Амортизатор, передний правый",
+   "es": "Amortiguador delantero derecho",
+   "node": "podveska_pered",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    22,
+    25,
+    97,
+    98
+   ]
+  },
+  {
+   "code": "amortizator_pered_lev",
+   "ru": "Амортизатор, передний левый",
+   "es": "Amortiguador delantero izquierdo",
+   "node": "podveska_pered",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    22,
+    25,
+    97,
+    98
+   ]
+  },
+  {
+   "code": "zadnii_most",
+   "ru": "Задний мост (балка)",
+   "es": "Eje trasero",
+   "node": "podveska_zad",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121
+   ]
+  },
+  {
+   "code": "tormoz_zad_prav",
+   "ru": "Тормоз (диск и суппорт), задний правый",
+   "es": "Freno trasero derecho (disco y pinza)",
+   "node": "tormoza",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    8,
+    9,
+    33,
+    34,
+    36,
+    40,
+    41,
+    117,
+    118,
+    119,
+    120,
+    127,
+    129,
+    130,
+    135,
+    136,
+    138
+   ]
+  },
+  {
+   "code": "tormoz_zad_lev",
+   "ru": "Тормоз (диск и суппорт), задний левый",
+   "es": "Freno trasero izquierdo (disco y pinza)",
+   "node": "tormoza",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    8,
+    9,
+    33,
+    34,
+    36,
+    39,
+    41,
+    117,
+    118,
+    119,
+    120,
+    127,
+    129,
+    130,
+    135,
+    136,
+    138
+   ]
+  },
+  {
+   "code": "ressora_prav",
+   "ru": "Задняя рессора, правая",
+   "es": "Ballesta trasera derecha",
+   "node": "podveska_zad",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    110,
+    111,
+    112,
+    113,
+    114
+   ]
+  },
+  {
+   "code": "ressora_lev",
+   "ru": "Задняя рессора, левая",
+   "es": "Ballesta trasera izquierda",
+   "node": "podveska_zad",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    110,
+    111,
+    112,
+    113,
+    114
+   ]
+  },
+  {
+   "code": "amortizator_zad_prav",
+   "ru": "Амортизатор, задний правый",
+   "es": "Amortiguador trasero derecho",
+   "node": "podveska_zad",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    23,
+    24
+   ]
+  },
+  {
+   "code": "amortizator_zad_lev",
+   "ru": "Амортизатор, задний левый",
+   "es": "Amortiguador trasero izquierdo",
+   "node": "podveska_zad",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    23,
+    24
+   ]
+  },
+  {
+   "code": "zashchita_dvigatelya",
+   "ru": "Защита двигателя",
+   "es": "Protector del motor",
+   "node": "dvigatel",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "usilitel_bampera",
+   "ru": "Усилитель переднего бампера",
+   "es": "Refuerzo del paragolpes delantero",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "panel_radiatora",
+   "ru": "Передняя панель (рамка радиатора)",
+   "es": "Panel frontal (soporte del radiador)",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "vakuumnyi_usilitel",
+   "ru": "Вакуумный усилитель тормозов с ГТЦ",
+   "es": "Servofreno con bomba de freno",
+   "node": "tormoza",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    131,
+    132,
+    139
+   ]
+  },
+  {
+   "code": "blok_abs",
+   "ru": "Блок ABS",
+   "es": "Unidad ABS",
+   "node": "tormoza",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    134,
+    135,
+    136
+   ]
+  },
+  {
+   "code": "vozdushnyi_filtr",
+   "ru": "Воздушный фильтр и воздуховод к турбине",
+   "es": "Filtro de aire y conducto al turbo",
+   "node": "nadduv",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    1,
+    57
+   ]
+  },
+  {
+   "code": "rasshiritelnyi_bachok",
+   "ru": "Расширительный бачок",
+   "es": "Depósito de expansión",
+   "node": "ohlazhdenie",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    206
+   ]
+  },
+  {
+   "code": "bachok_omyvatelya",
+   "ru": "Бачок омывателя",
+   "es": "Depósito del lavaparabrisas",
+   "node": "omyvatel",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    197
+   ]
+  },
+  {
+   "code": "blok_predohranitelei",
+   "ru": "Блок предохранителей",
+   "es": "Caja de fusibles",
+   "node": "elektrika",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    193
+   ]
+  },
+  {
+   "code": "trapeciya_dvornikov",
+   "ru": "Трапеция стеклоочистителя",
+   "es": "Mecanismo del limpiaparabrisas",
+   "node": "omyvatel",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    4
+   ]
+  },
+  {
+   "code": "opora_dvigatelya",
+   "ru": "Опора двигателя (правая)",
+   "es": "Soporte del motor (derecho)",
+   "node": "dvigatel",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    62
+   ]
+  },
+  {
+   "code": "opora_korobki",
+   "ru": "Опора КПП (левая)",
+   "es": "Soporte de la caja de cambios (izquierdo)",
+   "node": "dvigatel",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    63
+   ]
+  },
+  {
+   "code": "opora_reaktivnaya",
+   "ru": "Реактивная тяга двигателя",
+   "es": "Tirante de reacción del motor",
+   "node": "dvigatel",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    64
+   ]
+  },
+  {
+   "code": "toplivnyi_bak",
+   "ru": "Топливный бак",
+   "es": "Depósito de combustible",
+   "node": "toplivo",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "bak_adblue",
+   "ru": "Бак AdBlue",
+   "es": "Depósito de AdBlue",
+   "node": "adblue",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    140,
+    141,
+    154
+   ]
+  },
+  {
+   "code": "zapasnoe_koleso",
+   "ru": "Запасное колесо с лебёдкой",
+   "es": "Rueda de repuesto con cabrestante",
+   "node": "kolesa",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    180
+   ]
+  },
+  {
+   "code": "vyhlop",
+   "ru": "Выхлопная система",
+   "es": "Sistema de escape",
+   "node": "egr_vyhlop",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    151,
+    152
+   ]
+  },
+  {
+   "code": "trubki_kondicionera",
+   "ru": "Трубки кондиционера",
+   "es": "Tubos del aire acondicionado",
+   "node": "kondicioner",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    194,
+    195,
+    196
+   ]
+  },
+  {
+   "code": "trubka_adblue",
+   "ru": "Трубка AdBlue",
+   "es": "Tubo de AdBlue",
+   "node": "adblue",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "tormoznye_trubki",
+   "ru": "Тормозные трубки",
+   "es": "Tubos de freno",
+   "node": "tormoza",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    41,
+    125,
+    139
+   ]
+  },
+  {
+   "code": "toplivnye_trubki",
+   "ru": "Топливные трубки",
+   "es": "Tubos de combustible",
+   "node": "toplivo",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    60,
+    61
+   ]
+  },
+  {
+   "code": "trosy_ruchnika",
+   "ru": "Тросы стояночного тормоза",
+   "es": "Cables del freno de mano",
+   "node": "tormoza",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    137,
+    138
+   ]
+  },
+  {
+   "code": "trubki_gur",
+   "ru": "Трубки ГУР",
+   "es": "Tubos de la dirección asistida",
+   "node": "rulevoe",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    184
+   ]
+  },
+  {
+   "code": "vakuumnaya_trubka",
+   "ru": "Вакуумные трубки: усилитель тормозов и управление турбинами",
+   "es": "Tubos de vacío (servofreno y turbos)",
+   "node": "tormoza",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    133
+   ]
+  },
+  {
+   "code": "trubki_omyvatelya",
+   "ru": "Трубки омывателя",
+   "es": "Tubos del lavaparabrisas",
+   "node": "omyvatel",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    197
+   ]
+  },
+  {
+   "code": "provodka",
+   "ru": "Жгут проводки",
+   "es": "Mazo de cables",
+   "node": "elektrika",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "rama_pol",
+   "ru": "Пол (днище)",
+   "es": "Piso (bajos)",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "kronshtein_dvigatelya",
+   "ru": "Кронштейн опоры двигателя",
+   "es": "Soporte del apoyo del motor",
+   "node": "dvigatel",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "rulevaya_reika",
+   "ru": "Рулевая рейка",
+   "es": "Cremallera de dirección",
+   "node": "rulevoe",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    28,
+    29,
+    30,
+    181,
+    183
+   ]
+  },
+  {
+   "code": "rama",
+   "ru": "Рама (основание кузова)",
+   "es": "Bastidor (base de la carrocería)",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "rama_pered",
+   "ru": "Рама, передняя часть",
+   "es": "Bastidor, parte delantera",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "rychag_pered_lev",
+   "ru": "Нижний рычаг передней подвески, левый",
+   "es": "Brazo inferior delantero izquierdo",
+   "node": "podveska_pered",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    99,
+    101,
+    103,
+    104
+   ]
+  },
+  {
+   "code": "rychag_pered_prav",
+   "ru": "Нижний рычаг передней подвески, правый",
+   "es": "Brazo inferior delantero derecho",
+   "node": "podveska_pered",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    100,
+    102,
+    103,
+    104
+   ]
+  },
+  {
+   "code": "rulevaya_kolonka",
+   "ru": "Рулевая колонка",
+   "es": "Columna de dirección",
+   "node": "rulevoe",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "podramnik",
+   "ru": "Передний подрамник с рычагами",
+   "es": "Subchasis delantero con brazos",
+   "node": "podveska_pered",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "stabilizator_pered",
+   "ru": "Стабилизатор передний",
+   "es": "Barra estabilizadora delantera",
+   "node": "podveska_pered",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    31,
+    105
+   ]
+  },
+  {
+   "code": "podramnik_kronshteiny",
+   "ru": "Кронштейны рычагов подрамника",
+   "es": "Soportes de brazos del subchasis",
+   "node": "podveska_pered",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "pedali",
+   "ru": "Педальный узел",
+   "es": "Pedalera",
+   "node": "tormoza",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    69
+   ]
+  },
+  {
+   "code": "rulevoi_kardan",
+   "ru": "Рулевой карданный вал",
+   "es": "Eje cardán de la dirección",
+   "node": "rulevoe",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "kulak_pered_lev",
+   "ru": "Поворотный кулак, левый",
+   "es": "Mangueta izquierda",
+   "node": "podveska_pered",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    6,
+    26,
+    28,
+    87,
+    107,
+    134
+   ]
+  },
+  {
+   "code": "kulak_pered_prav",
+   "ru": "Поворотный кулак, правый",
+   "es": "Mangueta derecha",
+   "node": "podveska_pered",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    6,
+    27,
+    29,
+    87,
+    107,
+    134
+   ]
+  },
+  {
+   "code": "toplivnyi_filtr",
+   "ru": "Топливный фильтр",
+   "es": "Filtro de combustible",
+   "node": "toplivo",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    10,
+    11
+   ]
+  },
+  {
+   "code": "forsunka_adblue",
+   "ru": "Форсунка AdBlue",
+   "es": "Inyector de AdBlue",
+   "node": "adblue",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    142
+   ]
+  },
+  {
+   "code": "vyhlop_dpf",
+   "ru": "Катализатор + сажевый фильтр (DPF)",
+   "es": "Catalizador + filtro de partículas (DPF)",
+   "node": "egr_vyhlop",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    145,
+    146,
+    147,
+    148,
+    151,
+    152
+   ]
+  },
+  {
+   "code": "vyhlop_scr",
+   "ru": "Катализатор SCR + глушитель",
+   "es": "Catalizador SCR + silenciador",
+   "node": "egr_vyhlop",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    143,
+    144,
+    151,
+    152,
+    153
+   ]
+  },
+  {
+   "code": "akkumulyator_klemmy",
+   "ru": "Клеммы, датчик тока, блок предохранителей",
+   "es": "Bornes, sensor de corriente, fusibles de batería",
+   "node": "elektrika",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    190,
+    191
+   ]
+  },
+  {
+   "code": "gorlovina_topliva",
+   "ru": "Горловина топливного бака",
+   "es": "Boca de llenado de combustible",
+   "node": "toplivo",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "gorlovina_adblue",
+   "ru": "Горловина AdBlue",
+   "es": "Boca de llenado de AdBlue",
+   "node": "adblue",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    154
+   ]
+  },
+  {
+   "code": "drossel_vpusk",
+   "ru": "Дроссельный узел и впускное колено",
+   "es": "Cuerpo de mariposa y codo de admisión",
+   "node": "nadduv",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    56
+   ]
+  },
+  {
+   "code": "privod_scepleniya",
+   "ru": "Привод сцепления (гидравлика)",
+   "es": "Mando del embrague (hidráulico)",
+   "node": "kpp",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    5,
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "code": "nasos_egur",
+   "ru": "Электронасос ГУР (EHPS) с бачком",
+   "es": "Bomba electrohidráulica de dirección (EHPS)",
+   "node": "rulevoe",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    182,
+    184
+   ]
+  },
+  {
+   "code": "poluos_promezhutochnyi",
+   "ru": "Промежуточный вал привода",
+   "es": "Eje intermedio de transmisión",
+   "node": "privody",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    81,
+    82,
+    84,
+    186
+   ]
+  },
+  {
+   "code": "remen_privoda",
+   "ru": "Ремень привода 7PK1673, натяжитель, ролики, шкив помпы",
+   "es": "Correa de accesorios 7PK1673, tensor, rodillos",
+   "node": "navesnoe",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    42,
+    43,
+    44,
+    45,
+    47
+   ]
+  },
+  {
+   "code": "starter",
+   "ru": "Стартер (Start&Stop)",
+   "es": "Motor de arranque (Start&Stop)",
+   "node": "navesnoe",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    49
+   ]
+  },
+  {
+   "code": "vyhlop_priemnaya_truba",
+   "ru": "Приёмная труба",
+   "es": "Tubo de escape delantero",
+   "node": "egr_vyhlop",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    147,
+    148,
+    151,
+    152
+   ]
+  },
+  {
+   "code": "turbina",
+   "ru": "Турбокомпрессор Twin Turbo (2 ступени) с маслопроводами",
+   "es": "Turbocompresor de dos etapas con tubos de aceite",
+   "node": "nadduv",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    207,
+    208,
+    209,
+    210,
+    215,
+    218
+   ]
+  },
+  {
+   "code": "egr_klapan",
+   "ru": "Клапан EGR с электроприводом",
+   "es": "Válvula EGR",
+   "node": "egr_vyhlop",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    15,
+    149,
+    150
+   ]
+  },
+  {
+   "code": "egr",
+   "ru": "Система EGR: охладитель и трубки",
+   "es": "Sistema EGR: enfriador y tubos",
+   "node": "egr_vyhlop",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    15,
+    149
+   ]
+  },
+  {
+   "code": "interkuler",
+   "ru": "Интеркулер",
+   "es": "Intercooler",
+   "node": "nadduv",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    18,
+    216
+   ]
+  },
+  {
+   "code": "radiator",
+   "ru": "Радиатор с вентилятором",
+   "es": "Radiador con ventilador",
+   "node": "ohlazhdenie",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    12,
+    13,
+    14,
+    19,
+    196,
+    206
+   ]
+  },
+  {
+   "code": "patrubki_intercoolera",
+   "ru": "Патрубки интеркулера",
+   "es": "Manguitos del intercooler",
+   "node": "nadduv",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    215,
+    216
+   ]
+  },
+  {
+   "code": "generator",
+   "ru": "Генератор 230 А",
+   "es": "Alternador 230 A",
+   "node": "navesnoe",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    45,
+    46
+   ]
+  },
+  {
+   "code": "kompressor_kondicionera",
+   "ru": "Компрессор кондиционера",
+   "es": "Compresor del aire acondicionado",
+   "node": "navesnoe",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    48,
+    194
+   ]
+  },
+  {
+   "code": "trosy_kpp",
+   "ru": "Тросы переключения КПП",
+   "es": "Cables de cambio",
+   "node": "kpp",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    72
+   ]
+  },
+  {
+   "code": "patrubki_ohlazhdeniya",
+   "ru": "Патрубки охлаждения",
+   "es": "Manguitos de refrigeración",
+   "node": "ohlazhdenie",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    21,
+    58
+   ]
+  },
+  {
+   "code": "peregorodka",
+   "ru": "Перегородка кабины",
+   "es": "Mampara de la cabina",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "salon_rychag_kpp",
+   "ru": "Рычаг КПП",
+   "es": "Palanca de cambios",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    72
+   ]
+  },
+  {
+   "code": "salon_sidenie_voditelya",
+   "ru": "Сиденье водителя",
+   "es": "Asiento del conductor",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "salon_divan_passazhira",
+   "ru": "Пассажирский диван (2 места)",
+   "es": "Banqueta del pasajero (2 plazas)",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "salon_yashchik_pod_divanom",
+   "ru": "Ящик под пассажирским диваном",
+   "es": "Cajón bajo la banqueta",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "salon_ruchnik",
+   "ru": "Рычаг стояночного тормоза",
+   "es": "Palanca del freno de mano",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    137
+   ]
+  },
+  {
+   "code": "salon_pechka",
+   "ru": "Отопитель (печка)",
+   "es": "Calefacción",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    3
+   ]
+  },
+  {
+   "code": "salon_potolok",
+   "ru": "Потолок кабины с полкой",
+   "es": "Techo de la cabina con estante",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "salon_pol",
+   "ru": "Резиновый коврик кабины",
+   "es": "Alfombra de goma de la cabina",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "salon_torpedo",
+   "ru": "Торпедо (панель приборов)",
+   "es": "Salpicadero",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "rul",
+   "ru": "Рулевое колесо",
+   "es": "Volante",
+   "node": "rulevoe",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "bamper_pered",
+   "ru": "Передний бампер",
+   "es": "Paragolpes delantero",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    220,
+    221
+   ]
+  },
+  {
+   "code": "bamper_pered_niz",
+   "ru": "Передний бампер, нижняя часть",
+   "es": "Paragolpes delantero, parte inferior",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    220,
+    221
+   ]
+  },
+  {
+   "code": "bamper_zad",
+   "ru": "Задний бампер",
+   "es": "Paragolpes trasero",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    226
+   ]
+  },
+  {
+   "code": "dver_kabiny_lev",
+   "ru": "Дверь водителя (левая)",
+   "es": "Puerta del conductor (izquierda)",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    199,
+    201
+   ]
+  },
+  {
+   "code": "dver_kabiny_prav",
+   "ru": "Дверь пассажира (правая)",
+   "es": "Puerta del pasajero (derecha)",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    200,
+    201
+   ]
+  },
+  {
+   "code": "dver_sdvizhnaya_prav",
+   "ru": "Сдвижная дверь (правая)",
+   "es": "Puerta lateral corredera (derecha)",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    201,
+    202
+   ]
+  },
+  {
+   "code": "dver_zad_lev",
+   "ru": "Задняя дверь, левая створка",
+   "es": "Puerta trasera, hoja izquierda",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    201
+   ]
+  },
+  {
+   "code": "dver_zad_prav",
+   "ru": "Задняя дверь, правая створка",
+   "es": "Puerta trasera, hoja derecha",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    201
+   ]
+  },
+  {
+   "code": "fara_lev",
+   "ru": "Фара левая",
+   "es": "Faro izquierdo",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    192,
+    223
+   ]
+  },
+  {
+   "code": "fara_prav",
+   "ru": "Фара правая",
+   "es": "Faro derecho",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    192,
+    224
+   ]
+  },
+  {
+   "code": "fonar_zad_lev",
+   "ru": "Задний фонарь левый",
+   "es": "Piloto trasero izquierdo",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    203
+   ]
+  },
+  {
+   "code": "fonar_zad_prav",
+   "ru": "Задний фонарь правый",
+   "es": "Piloto trasero derecho",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    204
+   ]
+  },
+  {
+   "code": "kapot",
+   "ru": "Капот",
+   "es": "Capó",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    227
+   ]
+  },
+  {
+   "code": "kuzov",
+   "ru": "Кузов",
+   "es": "Carrocería",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "kuzov_dvorniki",
+   "ru": "Дворники",
+   "es": "Escobillas limpiaparabrisas",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    4
+   ]
+  },
+  {
+   "code": "kuzov_molding",
+   "ru": "Боковой молдинг",
+   "es": "Moldura lateral",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "kuzov_obshivka",
+   "ru": "Обшивка грузового отсека",
+   "es": "Revestimiento de la zona de carga",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "kuzov_steklo_lobovoe",
+   "ru": "Лобовое стекло",
+   "es": "Parabrisas",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    228
+   ]
+  },
+  {
+   "code": "kuzov_zaglushka_lev",
+   "ru": "Кузов: служебная вставка, левая",
+   "es": "Carrocería: pieza técnica, izquierda",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "tech": true,
+   "catalog": []
+  },
+  {
+   "code": "kuzov_zaglushka_prav",
+   "ru": "Кузов: служебная вставка, правая",
+   "es": "Carrocería: pieza técnica, derecha",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "tech": true,
+   "catalog": []
+  },
+  {
+   "code": "nakladka_gabarit_lev",
+   "ru": "Накладка борта с габаритом, левая",
+   "es": "Moldura lateral con luz de gálibo, izquierda",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "nakladka_gabarit_prav",
+   "ru": "Накладка борта с габаритом, правая",
+   "es": "Moldura lateral con luz de gálibo, derecha",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "nakladka_kabina_lev",
+   "ru": "Накладка двери кабины, левая",
+   "es": "Moldura de la puerta de cabina, izquierda",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    231
+   ]
+  },
+  {
+   "code": "nakladka_kabina_prav",
+   "ru": "Накладка двери кабины, правая",
+   "es": "Moldura de la puerta de cabina, derecha",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    231
+   ]
+  },
+  {
+   "code": "nakladka_sdvizhnaya_lev",
+   "ru": "Накладка сдвижной двери, левая",
+   "es": "Moldura de la puerta corredera, izquierda",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    231
+   ]
+  },
+  {
+   "code": "nakladka_sdvizhnaya_prav",
+   "ru": "Накладка сдвижной двери, правая",
+   "es": "Moldura de la puerta corredera, derecha",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    231
+   ]
+  },
+  {
+   "code": "nakladka_stoyka_lev",
+   "ru": "Накладка стойки, левая",
+   "es": "Moldura del pilar, izquierda",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "nakladka_stoyka_prav",
+   "ru": "Накладка стойки, правая",
+   "es": "Moldura del pilar, derecha",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "nakladka_u_arki_lev",
+   "ru": "Накладка у задней арки, левая",
+   "es": "Moldura junto al paso de rueda trasero, izquierda",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "nakladka_u_arki_prav",
+   "ru": "Накладка у задней арки, правая",
+   "es": "Moldura junto al paso de rueda trasero, derecha",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "nakladka_za_arkoy_lev",
+   "ru": "Накладка за задней аркой, левая",
+   "es": "Moldura detrás del paso de rueda trasero, izquierda",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    230
+   ]
+  },
+  {
+   "code": "nakladka_za_arkoy_prav",
+   "ru": "Накладка за задней аркой, правая",
+   "es": "Moldura detrás del paso de rueda trasero, derecha",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "nakladka_zad_dveri_lev",
+   "ru": "Накладка задней двери, левая",
+   "es": "Moldura de la puerta trasera, izquierda",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    232
+   ]
+  },
+  {
+   "code": "nakladka_zad_dveri_prav",
+   "ru": "Накладка задней двери, правая",
+   "es": "Moldura de la puerta trasera, derecha",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    232
+   ]
+  },
+  {
+   "code": "podkrylok_pered_lev",
+   "ru": "Подкрылок, передний левый",
+   "es": "Paso de rueda delantero izquierdo",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    229
+   ]
+  },
+  {
+   "code": "podkrylok_pered_prav",
+   "ru": "Подкрылок, передний правый",
+   "es": "Paso de rueda delantero derecho",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "podkrylok_zad_lev",
+   "ru": "Подкрылок, задний левый",
+   "es": "Paso de rueda trasero izquierdo",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "podkrylok_zad_prav",
+   "ru": "Подкрылок, задний правый",
+   "es": "Paso de rueda trasero derecho",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": []
+  },
+  {
+   "code": "protivotumanka_lev",
+   "ru": "Противотуманная фара левая",
+   "es": "Faro antiniebla izquierdo",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    192,
+    225
+   ]
+  },
+  {
+   "code": "protivotumanka_prav",
+   "ru": "Противотуманная фара правая",
+   "es": "Faro antiniebla derecho",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    192,
+    225
+   ]
+  },
+  {
+   "code": "reshetka",
+   "ru": "Решётка радиатора",
+   "es": "Rejilla del radiador",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    222
+   ]
+  }
+ ]
+}

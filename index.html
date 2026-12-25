@@ -88,6 +88,25 @@ body.sheet header,body.sheet #bar{display:none}
 #ordp .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 #ordp .row button{flex:1 1 auto;font-size:14px}
 @media (max-width:640px),(max-height:500px){#ordfab{top:8px;right:10px}#ordp{top:56px;right:10px;left:10px;width:auto;max-height:calc(100% - 220px)}body.sheet #ordfab{display:none!important}}
+#stop{position:fixed;top:60px;left:14px;width:min(420px,calc(100% - 28px));max-height:calc(100% - 200px);overflow:auto;background:var(--pan);border:1px solid #23406b;border-radius:14px;padding:12px 14px;display:none;backdrop-filter:blur(6px);z-index:7}
+#stop b{display:block;color:var(--acc);font-size:17px;padding-right:40px}
+#stop .g{color:var(--mut);font-size:13px;margin-top:10px}
+#stop .x{position:absolute;top:6px;right:6px;min-height:36px;width:36px;padding:0;font-size:20px;background:transparent;border-color:transparent}
+#stop .ci{padding:8px 0;border-bottom:1px solid #1c3558}
+#stop .cn{font-size:14px}
+#stop .cm{color:var(--mut);font-size:12px;margin-top:3px}
+#stop .oe{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;align-items:center}
+#stop .num{min-height:34px;padding:0 10px;font-size:14px;margin-top:6px}
+#stop .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#stop .row button{flex:1 1 auto;font-size:14px}
+#stop .fl{display:flex;flex-direction:column;align-items:stretch;gap:3px;white-space:normal;margin-top:8px;color:var(--mut);font-size:13px}
+#stop .fl.ck{flex-direction:row;align-items:center;gap:8px}
+#stop input,#stop textarea,#stop select{font:inherit;font-size:16px;color:var(--ink);background:#0d2140;border:1px solid #2c5288;border-radius:8px;min-height:40px;padding:4px 8px;box-sizing:border-box}
+#stop .oe input{font-size:15px;min-height:36px}
+#stop textarea{min-height:70px}
+#stop .ck input{min-height:auto;width:20px;height:20px}
+#hdchip{position:fixed;top:40px;left:14px;min-height:34px;font-size:13px;padding:0 10px;z-index:4;background:#163058}
+@media (max-width:640px),(max-height:500px){#stop{top:10px;left:10px;right:10px;width:auto;max-height:calc(100% - 200px - env(safe-area-inset-bottom))}body.sheet #hdchip{display:none}}
 #load{position:fixed;inset:0;display:grid;place-items:center;color:var(--mut);font-size:15px;pointer-events:none}
 </style></head><body>
 <canvas id="c"></canvas>
@@ -103,4 +122,4 @@ body.sheet header,body.sheet #bar{display:none}
 <button id="ls">Детали</button>
 <button id="rs">↺</button>
 </div>
-<script>addEventListener("error",e=>{const l=document.getElementById("load");if(l)l.textContent="Ошибка: "+e.message})</script><script src="order.js?v=33"></script><script src="app.js?v=34"></script></body></html>
+<script>addEventListener("error",e=>{const l=document.getElementById("load");if(l)l.textContent="Ошибка: "+e.message})</script><script src="loader.js?v=35"></script><script src="order.js?v=35"></script><script src="qtsto.js?v=35"></script><script src="app.js?v=35"></script></body></html>
