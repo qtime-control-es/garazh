@@ -19,7 +19,7 @@ function pivot(g,hingeFr,fr){ /* вставить шарнир внутрь гр
  var P=new g.constructor();P.name=g.name+"_hinge";var h=fr.localToWorld(new V3(hingeFr[0],hingeFr[1],hingeFr[2]));g.worldToLocal(h);
  var kids=g.children.slice();g.add(P);P.position.copy(h);kids.forEach(function(c){P.add(c);c.position.sub(h)});P.updateMatrixWorld(true);return P}
 function setup(){
- var Q=window.__qt;if(!Q)return false;var G=groups();if(!G.kapot)return false;var fr=Q.fr;
+ var Q=window.__qt;if(!Q)return false;var G=groups();var ks=Object.keys(G);if(!ks.length||!G.kuzov)return false;var fr=Q.fr;
  var any=Object.values(G)[0];V3=any.position.constructor;M4=any.matrixWorld.constructor;
  if(Q.et()>0.001)return false;
  Object.keys(DEF).forEach(function(k){var d=DEF[k];if(!G[k])return;var gs=[G[k]].concat((d.with||[]).map(function(n){return G[n]}).filter(Boolean));
@@ -29,7 +29,7 @@ function setup(){
   else if(d.type==="hood")hin=[b.mn[0],b.mx[1],0];
   else hin=[b.mx[0],b.mn[1],0];
   D[k]={d:d,len:b.mx[0]-b.mn[0],pv:gs.map(function(g){return pivot(g,hin,fr)}),t:0,goal:0}});
- return true}
+ upd();return true}
 function apply(o){var d=o.d,s=o.t<.5?4*o.t*o.t*o.t:1-Math.pow(-2*o.t+2,3)/2;
  o.pv.forEach(function(P){P.rotation.set(0,0,0);P.userData.off=P.userData.off||P.position.clone();P.position.copy(P.userData.off);
   if(d.type==="cab")P.rotation.y=(d.side<0?-1:1)*d.ang*Math.PI/180*s;
@@ -53,7 +53,7 @@ window.QD={
   b.onclick=function(){QD.toggle(k);b.textContent=lbl()};row.append(b);box.append(row)},
  _D:D
 };
-var btn;function upd(){if(btn){var o=anyOpen();btn.textContent=o?"Закрыть двери":"Открыть двери";btn.classList.toggle("on",o)}}
-addEventListener("DOMContentLoaded",function(){var bar=document.getElementById("bar");if(!bar)return;btn=document.createElement("button");btn.id="dr";btn.textContent="Открыть двери";
+var btn;function upd(){if(btn){btn.style.display=Object.keys(D).length?"":"none";var o=anyOpen();btn.textContent=o?"Закрыть двери":"Открыть двери";btn.classList.toggle("on",o)}}
+addEventListener("DOMContentLoaded",function(){var bar=document.getElementById("bar");if(!bar)return;btn=document.createElement("button");btn.id="dr";btn.textContent="Открыть двери";btn.style.display="none";
  btn.onclick=function(){QD.all(!anyOpen())};bar.insertBefore(btn,document.getElementById("rem")||document.getElementById("rs"))});
 })();
