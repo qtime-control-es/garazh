@@ -1889,6 +1889,54 @@
    "catalog": [
     222
    ]
+  },
+  {
+   "code": "krylo_pered_lev",
+   "ru": "Крыло переднее левое",
+   "es": "Aleta delantera izquierda",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    233
+   ]
+  },
+  {
+   "code": "krylo_pered_prav",
+   "ru": "Крыло переднее правое",
+   "es": "Aleta delantera derecha",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    234
+   ]
+  },
+  {
+   "code": "nakladka_bok_lev",
+   "ru": "Молдинг борта левый",
+   "es": "Moldura lateral izquierda",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    238
+   ]
+  },
+  {
+   "code": "nakladka_bok_prav",
+   "ru": "Молдинг борта правый",
+   "es": "Moldura lateral derecha",
+   "node": "kuzov",
+   "models": [
+    "master"
+   ],
+   "catalog": [
+    238
+   ]
   }
  ]
 }

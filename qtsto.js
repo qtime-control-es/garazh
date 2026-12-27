@@ -4,7 +4,7 @@
 (function(){
 var KEY="qt_sto_v1",DB={repairs:[],expenses:[],reminders:[]},PARTS=null;
 try{var o=JSON.parse(localStorage.getItem(KEY)||"null");if(o)DB={repairs:o.repairs||[],expenses:o.expenses||[],reminders:o.reminders||[]}}catch(e){}
-fetch("parts.json?v=43",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){PARTS=j}).catch(function(){});
+fetch("parts.json?v=44",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){PARTS=j}).catch(function(){});
 function save(){try{localStorage.setItem(KEY,JSON.stringify(DB))}catch(e){alert("Не удалось сохранить: мало места в браузере")}}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function uid(p){return p+"_"+Date.now().toString(36)+Math.random().toString(36).slice(2,6)}
