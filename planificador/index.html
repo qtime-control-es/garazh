@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Planificador de carga · QTime</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="¿Cabe todo en la furgoneta? Planificador de carga 3D de QTime">
+<style>
+:root{--bg:#0b1930;--ink:#0f2233;--teal:#1fb5a5;--teal2:#40e0d0;--red:#d7263d;--amber:#e09b12;--muted:#5b6b78;--line:#dde4ea;--ok:#138a5b}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;font:17px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#cfdcea}
+button{font:inherit;color:inherit;cursor:pointer}
+#app{position:fixed;inset:0;display:grid;grid-template-columns:1fr 400px}
+#view{position:relative;overflow:hidden}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+#panel{display:flex;flex-direction:column;background:#fff;border-left:1px solid var(--line);min-height:0}
+#scroll{flex:1;overflow-y:auto;padding:12px 14px}
+@media (max-width:820px){#app{grid-template-columns:1fr;grid-template-rows:44vh 1fr}#panel{border-left:0;border-top:1px solid var(--line)}}
+#steps{position:absolute;left:8px;right:8px;top:calc(8px + env(safe-area-inset-top));display:flex;gap:6px;pointer-events:none}
+#steps div{flex:1;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere;background:rgba(11,25,48,.55);color:#dfe8f0;border-radius:12px;padding:7px 8px;font-size:14px;font-weight:600;line-height:1.2;display:flex;gap:6px;align-items:center}
+#steps b{flex:none;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:14px}
+#steps div.on{background:var(--teal2);color:var(--bg)}#steps div.on b{background:var(--bg);color:#fff}
+#steps div.done{background:rgba(11,25,48,.8);color:#fff}#steps div.done b{background:var(--ok)}
+#hint1{position:absolute;left:8px;right:8px;bottom:14px;margin:0 auto;width:fit-content;background:var(--bg);color:#fff;border:0;border-radius:24px;padding:12px 18px;font-size:16px;font-weight:600;max-width:92%;box-shadow:0 6px 20px rgba(0,0,0,.25);min-height:48px}
+#hint1[hidden]{display:none}
+#heard{position:absolute;left:50%;top:70px;transform:translateX(-50%);background:rgba(11,25,48,.88);color:#fff;border-radius:14px;padding:8px 14px;font-size:15px;max-width:92%;display:none;text-align:center}
+#toast{position:absolute;left:8px;right:8px;bottom:12px;display:none;align-items:center;gap:8px;background:#fff;border-radius:16px;padding:8px 8px 8px 14px;box-shadow:0 6px 20px rgba(0,0,0,.22);font-size:16px}
+#toast span{flex:1}
+#stepbar{position:absolute;left:8px;right:8px;bottom:12px;display:none;flex-direction:column;gap:8px;background:#fff;border-radius:16px;padding:12px;box-shadow:0 6px 20px rgba(0,0,0,.22)}
+#stepbar .row{display:flex;gap:8px}#stepbar .row button{flex:1}
+#steptxt{font-size:16px;font-weight:600}
+#load{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--bg);color:#fff;gap:12px;z-index:5;text-align:center;padding:20px;transition:opacity .4s}
+#bar{width:min(300px,70%);height:6px;border-radius:3px;background:#24395a;overflow:hidden}#bar i{display:block;height:100%;width:0;background:var(--teal2)}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 14px;border:0;border-radius:14px;background:#eaf1f4;font-weight:700;font-size:16px;text-align:center;line-height:1.15}
+.b i{font-style:normal;font-size:20px;line-height:1}
+.b.dark{background:var(--bg);color:#fff}.b.teal{background:var(--teal);color:#fff}.b.red{background:#fde8eb;color:#8f1023}
+.b[aria-pressed=true]{background:var(--teal2);color:var(--bg)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+#status{position:sticky;top:-12px;z-index:2;box-shadow:0 0 0 8px #fff;display:flex;gap:10px;align-items:center;border-radius:14px;padding:12px;background:#f2f6f8;font-size:18px;font-weight:700}
+#status.ok{background:#e3f6ee;color:#0d6b47}#status.bad{background:#fde8eb;color:#8f1023}#status.warn{background:#fff3dc;color:#7a5200}
+#status i{font-style:normal;font-size:26px}
+#tipline{font-size:15px;color:var(--muted);margin:6px 2px 0;min-height:21px}
+.meter{margin:10px 0 0}
+.meter .row{display:flex;justify-content:space-between;font-size:15px;gap:8px}
+.meter .row b{font-variant-numeric:tabular-nums}
+.track{height:14px;border-radius:7px;background:#e8eef2;overflow:hidden;margin-top:4px}
+.track i{display:block;height:100%;width:0;background:var(--teal);transition:width .3s}
+.meter.bad .track i{background:var(--red)}.meter.bad .row b{color:var(--red)}
+h2{font-size:18px;margin:16px 0 8px}
+#cat{display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:8px}
+#cat button{display:flex;flex-direction:column;align-items:center;gap:2px;border:1px solid var(--line);background:#f7fafb;border-radius:14px;padding:10px 6px;min-height:84px;font-weight:700;font-size:15px}
+#cat button i{font-style:normal;font-size:30px;line-height:1.1}
+#cat button small{color:var(--muted);font-weight:500;font-size:12px}
+#cat button:active{background:#dff3f0}
+#bottom{display:grid;grid-template-columns:auto 1fr auto;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#fff}
+#book{display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-size:16px;border-radius:14px;padding:8px 10px;min-height:56px;text-align:center;line-height:1.2}
+#book small{font-weight:600;font-size:12px;opacity:.9}
+#book[aria-disabled=true]{background:#c9d2d8;color:#4a5864;pointer-events:none}
+#bottom .b{flex-direction:column;gap:2px;min-width:76px;font-size:14px;min-height:56px}
+.sheet{position:fixed;inset:0;background:rgba(11,25,48,.45);display:none;align-items:flex-end;justify-content:center;z-index:10}
+.sheet.open{display:flex}
+.sheet>div{background:#fff;width:min(560px,100%);max-height:86vh;overflow-y:auto;border-radius:20px 20px 0 0;padding:14px 14px calc(14px + env(safe-area-inset-bottom))}
+.sheet header{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.sheet header h3{flex:1;margin:0;font-size:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.grid .b{justify-content:flex-start;text-align:left}
+.dims{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.dims label,.form label{font-size:14px;color:var(--muted)}
+.dims input,.form input{width:100%;font-size:17px;padding:9px 8px;border:1px solid var(--line);border-radius:10px;min-height:46px;color:var(--ink)}
+#itemmsg{font-size:15px;margin:10px 0 0;min-height:20px;font-weight:600}
+#itemmsg.bad{color:var(--red)}#itemmsg.warn{color:#8a5a00}
+.form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.form .n,.form .b{grid-column:1/-1}
+.langs{display:flex;gap:8px}.langs .b{flex:1}
+select{font:700 17px system-ui;min-height:48px;border:1px solid var(--line);border-radius:12px;padding:8px;width:100%;background:#fff;color:var(--ink)}
+#mine{display:flex;flex-wrap:wrap;gap:8px}
+.note{font-size:13px;color:var(--muted)}
+#axles{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:15px;margin:8px 0}
+#axles div{background:#f2f6f8;border-radius:10px;padding:8px}
+.sec{margin:14px 0 6px;font-size:14px;color:var(--muted);font-weight:700}
+@media (max-width:820px){#steps{gap:4px}#steps div{font-size:12px;padding:5px 6px;gap:4px;border-radius:10px}#steps b{width:18px;height:18px;font-size:11px}#hint1{font-size:15px;padding:10px 14px}}
+</style>
+</head>
+<body>
+<div id="app">
+ <div id="view">
+  <canvas id="c" aria-label="3D"></canvas>
+  <div id="steps"><div id="st1"><b>1</b><span data-t="step1">Elige las cosas</span></div><div id="st2"><b>2</b><span data-t="step2">Mira si cabe</span></div><div id="st3"><b>3</b><span data-t="step3">Reserva</span></div></div>
+  <div id="heard" role="status"></div>
+  <button id="hint1" hidden data-t="hint1">Toca una cosa: se carga sola en la furgoneta</button>
+  <div id="toast" role="status"><span id="toasttxt"></span><button class="b dark" id="toastbtn"><i>✎</i><span data-t="change">Cambiar</span></button></div>
+  <div id="stepbar"><div id="steptxt" role="status"></div><div class="row"><button class="b" id="sPrev"><i>←</i><span data-t="prev">Atrás</span></button><button class="b teal" id="sNext"><span data-t="next">Siguiente</span><i>→</i></button><button class="b" id="sEnd"><i>✕</i><span data-t="close">Cerrar</span></button></div></div>
+  <div id="load"><div id="loadtxt" data-t="loading">Cargando 3D…</div><div id="bar"><i></i></div><div id="pct" style="opacity:.7;font-size:14px"></div></div>
+ </div>
+ <div id="panel">
+  <div id="scroll">
+   <div id="status" role="status"><i id="sticon">📦</i><span id="sttxt"></span></div>
+   <div id="tipline" role="status"></div>
+   <div class="meter" id="mVol"><div class="row"><span data-t="volume">Espacio ocupado</span><b>0 %</b></div><div class="track"><i></i></div></div>
+   <div class="meter" id="mKg"><div class="row"><span data-t="weight">Peso</span><b>0 kg</b></div><div class="track"><i></i></div></div>
+   <h2 data-t="catalog">Elige las cosas</h2>
+   <div id="cat"></div>
+  </div>
+  <div id="bottom">
+   <button class="b" id="bUndo"><i>↶</i><span data-t="undo">Deshacer</span></button>
+   <a id="book" href="https://q-time.es/#inquiry" target="_blank" rel="noopener" aria-disabled="true"><span id="booktxt">Reservar</span><small id="booksub"></small></a>
+   <button class="b" id="bMore"><i>⋯</i><span data-t="more">Más</span></button>
+  </div>
+ </div>
+</div>
+
+<div class="sheet" id="shItem" role="dialog" aria-modal="true" aria-labelledby="itemTitle"><div>
+ <header><h3 id="itemTitle"></h3><button class="b" data-close><i>✕</i><span data-t="close">Cerrar</span></button></header>
+ <div class="grid">
+  <button class="b" data-a="rotY"><i>↻</i><span data-t="rotY">Girar</span></button>
+  <button class="b" data-a="lay"><i>⤓</i><span data-t="lay">Tumbar</span></button>
+  <button class="b" data-a="stand"><i>⤒</i><span data-t="stand">De pie</span></button>
+  <button class="b" data-a="rotX"><i>⟲</i><span data-t="rotX">De lado</span></button>
+  <button class="b" data-a="rotZ"><i>⤵</i><span data-t="rotZ">Inclinar</span></button>
+  <button class="b" data-a="auto"><i>✦</i><span data-t="auto">Mejor sitio</span></button>
+  <button class="b" data-a="cab"><i>⇤</i><span data-t="toCab">Hacia la cabina</span></button>
+  <button class="b" data-a="door"><i>⇥</i><span data-t="toDoor">Hacia las puertas</span></button>
+  <button class="b" data-a="left"><i>←</i><span data-t="left">Izquierda</span></button>
+  <button class="b" data-a="right"><i>→</i><span data-t="right">Derecha</span></button>
+  <button class="b" data-a="up"><i>⇡</i><span data-t="onTop">Encima</span></button>
+  <button class="b" data-a="entry"><i>🚪</i><span data-t="entry">Cómo meterlo</span></button>
+  <button class="b red" data-a="del"><i>✕</i><span data-t="del">Quitar</span></button>
+ </div>
+ <div id="itemmsg" role="status"></div>
+ <div class="sec" data-t="sizes">Medidas</div>
+ <div class="dims">
+  <label><span data-t="len">Largo</span>, cm<input id="dL" type="number" inputmode="numeric" min="1" max="999"></label>
+  <label><span data-t="wid">Ancho</span>, cm<input id="dW" type="number" inputmode="numeric" min="1" max="999"></label>
+  <label><span data-t="hei">Alto</span>, cm<input id="dH" type="number" inputmode="numeric" min="1" max="999"></label>
+  <label><span data-t="kg">Peso</span>, kg<input id="dK" type="number" inputmode="numeric" min="0" max="5000"></label>
+ </div>
+</div></div>
+
+<div class="sheet" id="shOwn" role="dialog" aria-modal="true" aria-labelledby="ownTitle"><div>
+ <header><h3 id="ownTitle" data-t="ownTitle">Otra cosa</h3><button class="b" data-close><i>✕</i><span data-t="close">Cerrar</span></button></header>
+ <div class="form">
+  <label class="n"><span data-t="ownName">Nombre</span><input id="oN" maxlength="40"></label>
+  <label><span data-t="len">Largo</span>, cm<input id="oL" type="number" inputmode="numeric"></label>
+  <label><span data-t="wid">Ancho</span>, cm<input id="oW" type="number" inputmode="numeric"></label>
+  <label><span data-t="hei">Alto</span>, cm<input id="oH" type="number" inputmode="numeric"></label>
+  <label><span data-t="kg">Peso</span>, kg<input id="oK" type="number" inputmode="numeric"></label>
+  <button class="b teal" id="oAdd"><i>＋</i><span data-t="add">Cargar</span></button>
+ </div>
+</div></div>
+
+<div class="sheet" id="shMore" role="dialog" aria-modal="true" aria-labelledby="moreTitle"><div>
+ <header><h3 id="moreTitle" data-t="more">Más</h3><button class="b" data-close><i>✕</i><span data-t="close">Cerrar</span></button></header>
+ <div class="grid">
+  <button class="b" id="bGlass" aria-pressed="false"><i>🔍</i><span data-t="glass">Techo de cristal</span></button>
+  <button class="b" id="bSteps"><i>📋</i><span data-t="howLoad">Cómo cargar</span></button>
+  <button class="b" id="bDoors"><i>🚪</i><span id="doorsTxt">Abrir puertas</span></button>
+  <button class="b" id="mic"><i>🎤</i><span id="micTxt">Hablar</span></button>
+  <button class="b" id="bSound" aria-pressed="false"><i id="sndIcon">🔇</i><span id="sndTxt">Sonido</span></button>
+  <button class="b" id="bShare"><i>🔗</i><span data-t="share">Guardar / Compartir</span></button>
+ </div>
+ <div id="tripsBox" hidden><div class="sec" data-t="trips">Viajes</div><div class="langs" id="tripBtns"></div></div>
+ <div id="shareBox" hidden><input id="shareUrl" readonly aria-label="link" style="width:100%;font-size:15px;padding:10px;border:1px solid var(--line);border-radius:10px;margin-top:10px"><div id="shareMsg" class="note" style="margin-top:4px"></div></div>
+ <div class="sec" data-t="mine">En la furgoneta</div>
+ <div id="mine"></div>
+ <div class="sec" data-t="details">Peso delante y detrás</div>
+ <div id="axles"><div><span data-t="front">Delante</span>: <b id="vF"></b></div><div><span data-t="rear">Detrás</span>: <b id="vR"></b></div></div>
+ <div class="sec" data-t="vehicle">Furgoneta</div>
+ <select id="veh" aria-label="vehicle"></select>
+ <div class="sec" data-t="language">Idioma</div>
+ <div class="langs" id="langs"><button class="b" data-l="es"><i>🇪🇸</i>ES</button><button class="b" data-l="en"><i>🇬🇧</i>EN</button><button class="b" data-l="ru"><i>🇷🇺</i>RU</button></div>
+ <div class="sec"></div>
+ <button class="b red" id="bClear" style="width:100%"><i>🗑</i><span data-t="clear">Vaciar todo</span></button>
+ <p class="note" id="srcnote"></p>
+</div></div>
+
+<div class="sheet" id="shConfirm" role="alertdialog" aria-modal="true" aria-labelledby="cfTitle"><div>
+ <header><h3 id="cfTitle" data-t="clearQ">¿Vaciar todo?</h3></header>
+ <div class="langs"><button class="b red" id="cfYes"><i>🗑</i><span data-t="clearYes">Sí, vaciar</span></button><button class="b" data-close><i>✕</i><span data-t="no">No</span></button></div>
+</div></div>
+
+<script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
+<script type="module" src="./app.js?v=2"></script>
+<script nomodule>document.getElementById('loadtxt').textContent='Navegador no compatible / Browser not supported';</script>
+</body>
+</html>
