@@ -80,6 +80,10 @@ select{font:700 17px system-ui;min-height:48px;border:1px solid var(--line);bord
 #axles div{background:#f2f6f8;border-radius:10px;padding:8px}
 .sec{margin:14px 0 6px;font-size:14px;color:var(--muted);font-weight:700}
 @media (max-width:820px){#steps{gap:4px}#steps div{font-size:12px;padding:5px 6px;gap:4px;border-radius:10px}#steps b{width:18px;height:18px;font-size:11px}#hint1{font-size:15px;padding:10px 14px}}
+#cat button i,#mine button i{display:flex;align-items:center;justify-content:center}
+img.ic{width:44px;height:44px;object-fit:contain;display:block}
+#mine img.ic{width:30px;height:30px}
+@media (max-width:820px){#status{position:static;box-shadow:none}}
 </style>
 </head>
 <body>
@@ -203,7 +207,7 @@ select{font:700 17px system-ui;min-height:48px;border:1px solid var(--line);bord
 </div></div>
 
 <script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
-<script type="module" src="./app.js?v=3"></script>
+<script type="module" src="./app.js?v=4"></script>
 <script nomodule>document.getElementById('loadtxt').textContent='Navegador no compatible / Browser not supported';</script>
 </body>
 </html>

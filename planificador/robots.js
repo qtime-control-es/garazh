@@ -19,6 +19,7 @@ export const robots={
   // (obj на средней точке между их руками), у порога передают вещь внутрь, затем отходят.
   jobs.push({obj,path,dur,t:0,done,rot})},
  busy(obj){return jobs.some(j=>j.obj===obj)},
+ any(){return jobs.length>0},
  cancel(obj){for(let i=jobs.length-1;i>=0;i--)if(jobs[i].obj===obj)jobs.splice(i,1)},
  update(dt){
   for(let i=jobs.length-1;i>=0;i--){const j=jobs[i];j.t=Math.min(j.t+dt/j.dur,1);

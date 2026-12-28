@@ -1,5 +1,5 @@
 // Planificador de carga (QTime). Todo en el navegador: no se envía ni se guarda nada en servidores.
-import {VEHICLES,DEFAULT_VEHICLE} from './vehicles.js?v=4';
+import {VEHICLES,DEFAULT_VEHICLE} from './vehicles.js?v=5';
 const $=id=>document.getElementById(id);
 
 // ===== Furgoneta: todo sale de vehicles.js =====
@@ -69,6 +69,8 @@ fridgeOnly:'Холодильник — только стоя.',cantRot:'Так �
 stepT:'Шаг {i} из {n}: {x}',stepLast:'Готово. Закрепите всё ремнями.',pCab:'к перегородке',pDoor:'у дверей',pMid:'в середину',pL:'слева',pR:'справа',pC:'по центру',pTop:'сверху',oStand:'стоя',oLay:'лёжа',noSteps:'Сначала загрузите вещи.',
 voiceNo:'Голос здесь не работает. Пользуйтесь кнопками.',voiceDenied:'Нет доступа к микрофону. Пользуйтесь кнопками.',voiceWhat:'Не понял. Скажите: «загрузи диван», «поверни», «к кабине», «убери».',
 copied:'Ссылка скопирована. План — внутри ссылки.',strap:'Закрепить ремнём',strapOn:'Закреплено ремнём',drive:'Поехали',shot:'Снимок',shotShare:'Поделиться',shotSave:'Сохранить',shotHint:'На iPhone: нажмите и держите фото, чтобы сохранить.',ar:'Master у вас во дворе',arHint:'Наведите телефон на ровную землю. Нужен дневной свет.',arGo:'Открыть камеру',reset:'Вернуть как было',ready:'Всё готово! Бронируем {v}?',bookShort:'Забронировать',stay:'Остаться',count:'Переход к датам через {n} с…',dMoved:'{n} вещи сдвинулись — закрепите их ремнями.',dMoved1:'{x} сдвинулся — закрепите ремнём.',dOk:'Ничего не сдвинулось.',shareHint:'Скопируйте ссылку. План — внутри ссылки.',restored:'План открыт по ссылке.'}};
+// иконки — маленькие превью наших 3D-моделей (m/ic/*.webp)
+const icon=d=>`<img class="ic" src="m/ic/${d.m||'box'}.webp" alt="" width="44" height="44" decoding="async">`;
 const ITEMS=[
  {id:'sofa',i:'🛋️',m:'sofa',L:210,W:90,H:85,kg:60,n:{es:'Sofá',en:'Sofa',ru:'Диван'},v:['sof','couch','диван']},
  {id:'wardrobe',i:'🚪',m:'wardrobe',L:100,W:60,H:200,kg:70,n:{es:'Armario',en:'Wardrobe',ru:'Шкаф'},v:['armario','wardrobe','closet','шкаф']},
@@ -83,7 +85,9 @@ const ITEMS=[
  {id:'boxL',i:'📦',m:'box',L:60,W:50,H:50,kg:20,n:{es:'Caja L',en:'Box L',ru:'Коробка L'},v:['caja grande','big box','large box','большую коробку','коробку l','caja l','box l']},
  {id:'bike',i:'🚲',m:'bike',L:175,W:60,H:105,kg:14,n:{es:'Bicicleta',en:'Bicycle',ru:'Велосипед'},v:['bici','bike','bicycle','велосипед','велик']},
  {id:'pallet',i:'🪵',m:'pallet',L:120,W:80,H:15,kg:25,n:{es:'Palé europeo',en:'Euro pallet',ru:'Европаллета'},v:['pal','pallet','паллет','поддон']}];
-let lang='es';try{lang=localStorage.getItem('qt_lang')||(navigator.language||'es').slice(0,2)}catch(e){}if(!T[lang])lang='es';
+// язык: ?lang= (язык сайта q-time.es) → выбранный раньше → язык телефона; по умолчанию ES
+let lang='es';try{const q=new URLSearchParams(location.search).get('lang');const nav=(navigator.languages||[navigator.language||'es']).map(x=>String(x).slice(0,2).toLowerCase()).find(x=>T[x]);
+ lang=(q&&T[q.slice(0,2).toLowerCase()]&&q.slice(0,2).toLowerCase())||localStorage.getItem('qt_lang')||nav||'es'}catch(e){}if(!T[lang])lang='es';
 const t=(k,o={})=>(T[lang][k]??T.es[k]??k).replace(/\{(\w)\}/g,(_,x)=>o[x]??'');
 
 // ===== Motor (cm). u: desde la cabina hacia las puertas · v: desde la pared izquierda · w: altura =====
@@ -123,7 +127,7 @@ function stats(tr=curTrip){const vin=items.filter(i=>i.in&&i.trip===tr);const vo
  const vol=vin.reduce((s,i)=>s+i.L*i.W*i.H,0)/volH*100;const kg=vin.reduce((s,i)=>s+(+i.kg||0),0)+items.filter(i=>!i.in).reduce((s,i)=>s+(+i.kg||0),0)*(tr===1?1:0);
  let F=EMPTY_F,R=EMPTY_R;for(const i of vin){const d=dims(i);const x=X0-(i.u+d.du/2)/100;const r=(+i.kg||0)*(XF-x)/WB;R+=r;F+=(+i.kg||0)-r}
  return {vol,kg,F,R,n:vin.length}}
-function tripBad(tr){const s=stats(tr);return s.kg>PAYLOAD||s.F>MAX_F||s.R>MAX_R}
+function tripBad(tr){const s=stats(tr);return s.kg>PAYLOAD||(V.mass&&V.mass.kerb+s.kg>V.mass.gvw)||s.F>MAX_F||s.R>MAX_R}
 function packsIn(id){const keepV=V.id,keep=items;const copy=items.map(i=>({...i,in:false,o:0,trip:1}));useVehicle(id);items=[];let ok=true;
  for(const it of copy.sort((a,b)=>b.L*b.W*b.H-a.L*a.W*a.H)){items.push(it);if(!autoPlace(it,1)||!entry(it)){ok=false;break}}
  items=keep;useVehicle(keepV);return ok}
@@ -173,7 +177,7 @@ let lastTip='';
 function update(){const s=stats();const nin=items.filter(i=>!i.in);const never=items.filter(i=>!entry(i));const N=nTrips();
  const badT=[...Array(N)].map((_,k)=>tripBad(k+1));const anyBad=badT.some(Boolean);
  setMeter('mVol',`${s.vol.toFixed(0)} %`,s.vol,nin.length>0);
- setMeter('mKg',`${Math.round(s.kg)} / ${PAYLOAD} kg`,s.kg/PAYLOAD*100,s.kg>PAYLOAD);
+ setMeter('mKg',`${Math.round(s.kg)} / ${PAYLOAD} kg`,s.kg/PAYLOAD*100,tripBad(curTrip));
  // estado grande
  let st,cls,ic;
  if(!items.length){st=t('stEmpty');cls='';ic='📦'}
@@ -206,7 +210,7 @@ function update(){const s=stats();const nin=items.filter(i=>!i.in);const never=i
  $('booktxt').textContent=okAll?(N>1?t('bookN',{v:short(V),n:N}):t('book',{v:short(V)})):t('bookOff',{v:short(V)});$('booksub').textContent=okAll?'':(items.length?t('bookWhy'):t('bookWhy0'));
  // hoja «Más»
  $('tripsBox').hidden=N<2;$('tripBtns').innerHTML='';for(let k=1;k<=N;k++){const b=document.createElement('button');b.className='b';b.setAttribute('aria-pressed',k===curTrip);b.innerHTML=`<i>🚚</i>${t('trip',{n:k})}`;b.onclick=()=>{curTrip=k;update()};$('tripBtns').append(b)}
- $('mine').innerHTML='';for(const x of items){const b=document.createElement('button');b.className='b'+(x.in&&entry(x)?'':' red');b.innerHTML=`<i>${(ITEMS.find(d=>d.id===x.def)||{i:'📦'}).i}</i><span></span>`;b.lastChild.textContent=x.name+(x.in?(N>1?' · '+t('trip',{n:x.trip}):''):' ✘');b.onclick=()=>openItem(x.id);$('mine').append(b)}
+ $('mine').innerHTML='';for(const x of items){const b=document.createElement('button');b.className='b'+(x.in&&entry(x)?'':' red');b.innerHTML=`<i>${icon(ITEMS.find(d=>d.id===x.def)||{m:x.m||'box'})}</i><span></span>`;b.lastChild.textContent=x.name+(x.in?(N>1?' · '+t('trip',{n:x.trip}):''):' ✘');b.onclick=()=>openItem(x.id);$('mine').append(b)}
  $('vF').textContent=`${Math.round(s.F)} / ${MAX_F} kg`;$('vR').textContent=`${Math.round(s.R)} / ${MAX_R} kg`;$('vF').style.color=s.F>MAX_F?'var(--red)':'';$('vR').style.color=s.R>MAX_R?'var(--red)':'';
  // hoja de la cosa
  if(it&&$('shItem').classList.contains('open')){$('itemTitle').textContent=it.name+(N>1&&it.in?' · '+t('trip',{n:it.trip}):'');for(const [k,f] of [['dL','L'],['dW','W'],['dH','H'],['dK','kg']])if(document.activeElement!==$(k))$(k).value=it[f];
@@ -217,8 +221,8 @@ function applyLang(){document.documentElement.lang=lang;for(const e of document.
  for(const b of $('langs').children)b.setAttribute('aria-pressed',b.dataset.l===lang);$('doorsTxt').textContent=t(view.doorsOpen?'doorsClose':'doorsOpen');$('micTxt').textContent=t('voice');
  $('sndTxt').textContent=t(sound?'soundOn':'soundOff');$('srcnote').textContent=(V.note&&V.note[lang])||'';
  for(const it of items)if(it.names)it.name=it.names[lang];
- $('cat').innerHTML='';for(const d of ITEMS){const b=document.createElement('button');b.innerHTML=`<i>${d.i}</i><span></span><small>${d.L}×${d.W}×${d.H} · ${d.kg} kg</small>`;b.children[1].textContent=d.n[lang];b.onclick=()=>{hideHint();addItem(d)};$('cat').append(b)}
- const ob=document.createElement('button');ob.innerHTML=`<i>➕</i><span></span><small>cm · kg</small>`;ob.children[1].textContent=t('own');ob.onclick=()=>{hideHint();openSheet('shOwn')};$('cat').append(ob);update()}
+ $('cat').innerHTML='';for(const d of ITEMS){const b=document.createElement('button');b.innerHTML=`<i>${icon(d)}</i><span></span><small>${d.L}×${d.W}×${d.H} · ${d.kg} kg</small>`;b.children[1].textContent=d.n[lang];b.onclick=()=>{hideHint();addItem(d)};$('cat').append(b)}
+ const ob=document.createElement('button');ob.innerHTML=`<i style="position:relative">${icon({m:'box'})}<b style="position:absolute;right:-6px;top:-4px;font-size:20px;color:var(--teal,#0e9c8c)">+</b></i><span></span><small>cm · kg</small>`;ob.children[1].textContent=t('own');ob.onclick=()=>{hideHint();openSheet('shOwn')};$('cat').append(ob);update()}
 // hojas
 function openSheet(id){closeSheets();$(id).classList.add('open');const f=$(id).querySelector('button,input');f&&f.focus({preventScroll:true})}
 function closeSheets(){for(const s of document.querySelectorAll('.sheet.open'))s.classList.remove('open')}
@@ -347,5 +351,5 @@ const restored=restorePlan();applyLang();if(restored){$('veh').value=V.id;hideHi
 const load=$('load');
 function fail(k){load.innerHTML='';const p=document.createElement('div');p.textContent=t(k);p.style.maxWidth='340px';const b=document.createElement('button');b.className='b teal';b.innerHTML='<i>↻</i><span></span>';b.lastChild.textContent=t('retry');b.onclick=()=>location.reload();load.append(p,b);window.__fail=k}
 let gl3=null;try{const cv=document.createElement('canvas');gl3=cv.getContext('webgl2')||cv.getContext('webgl')}catch(e){}
-if(!gl3)fail('noGL');else import('./scene.js?v=3').then(m=>m.start(view,{V:()=>V,dims,items:()=>items,trip:()=>curTrip,t,sel:()=>selId,pick:id=>openItem(id),okDoor:it=>!!entry(it)&&it.in,onReady:update,fail,onDoors:o=>{$('doorsTxt').textContent=t(o?'doorsClose':'doorsOpen')}})).catch(e=>{console.error(e);fail('err3d')});
+if(!gl3)fail('noGL');else import('./scene.js?v=4').then(m=>m.start(view,{V:()=>V,dims,items:()=>items,trip:()=>curTrip,t,sel:()=>selId,pick:id=>openItem(id),okDoor:it=>!!entry(it)&&it.in,onReady:update,fail,onDoors:o=>{$('doorsTxt').textContent=t(o?'doorsClose':'doorsOpen')}})).catch(e=>{console.error(e);fail('err3d')});
 if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});

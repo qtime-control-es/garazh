@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import {GLTFLoader} from './lib/GLTFLoader.js';
 import {OrbitControls} from './lib/OrbitControls.js';
 import {MeshoptDecoder} from './lib/meshopt_decoder.module.js';
-import {robots} from './robots.js?v=2';
+import {robots} from './robots.js?v=3';
 
 export function start(view,api){
 const c=document.getElementById('c'),host=document.getElementById('view'),load=document.getElementById('load');
@@ -32,9 +32,13 @@ const paintEnv=(()=>{const R=new THREE.Scene();const B=(c,sx,sy,sz,x,y,z,side)=>
  return pm.fromScene(R,.01).texture})();
 const cam=new THREE.PerspectiveCamera(phone?50:40,1,.1,400);
 const ctl=new OrbitControls(cam,c);ctl.enableDamping=true;ctl.minDistance=2.5;ctl.maxDistance=22;ctl.maxPolarAngle=Math.PI*.49;ctl.enablePan=false;
-function camOut(){cam.position.set(-9.5,3.4,7.2);ctl.target.set(-.6,1.1,0);ctl.update()}
+// камера: машина крупно в кадре (расстояние по ширине экрана)
+let camTw=null,camBack=null;
+const OUT_DIR=new THREE.Vector3(-8.9,2.3,7.2).normalize();
+function fitDist(w,h){const vf=cam.fov*Math.PI/180,hf=2*Math.atan(Math.tan(vf/2)*cam.aspect);return Math.max(h/2/Math.tan(vf/2),w/2/Math.tan(hf/2))*1.06}
+function camOut(){ctl.target.set(-.35,1.05,0);cam.position.copy(ctl.target).addScaledVector(OUT_DIR,fitDist(cam.aspect<1.7?7.3:6.6,2.9));ctl.update()}
 camOut();window.__v={cam,ctl,view,scene:s};
-function size(){const w=host.clientWidth,h=host.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}size();addEventListener('resize',size);new ResizeObserver(size).observe(host);
+let camMoved=false;function size(){const w=host.clientWidth,h=host.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();if(!camMoved&&!camTw)camOut()}size();ctl.addEventListener('start',()=>{camMoved=true});addEventListener('resize',size);new ResizeObserver(size).observe(host);
 const ld=new GLTFLoader();ld.setMeshoptDecoder(MeshoptDecoder);
 robots.init(s);
 
@@ -43,11 +47,12 @@ let V=api.V();const holdG=new THREE.Group();s.add(holdG);
 const W2=()=>V.hold.W/200;
 const toWorld=(u,v,w)=>new THREE.Vector3(V.scene.x0-u/100,V.scene.y0+w/100,-W2()+v/100);
 const ringMat=new THREE.MeshStandardMaterial({color:0x1fb5a5,emissive:0x0d6b62,emissiveIntensity:0,metalness:.6,roughness:.35});let ringsOn=false;
-function buildHold(){holdG.clear();const H=V.hold,a=toWorld(0,0,0),b=toWorld(H.L,H.W,H.H);
- const box=new THREE.Box3(a.clone().min(b),a.clone().max(b));const edges=new THREE.Box3Helper(box,0x40e0d0);edges.material.transparent=true;edges.material.opacity=.55;edges.material.depthTest=false;edges.renderOrder=5;edges.name='holdEdges';holdG.add(edges);
+let frameG=null,glassOn=false;
+function buildHold(){holdG.clear();frameG=new THREE.Group();frameG.visible=glassOn;holdG.add(frameG);const H=V.hold,a=toWorld(0,0,0),b=toWorld(H.L,H.W,H.H);
+ const box=new THREE.Box3(a.clone().min(b),a.clone().max(b));const edges=new THREE.Box3Helper(box,0x40e0d0);edges.material.transparent=true;edges.material.opacity=.3;edges.material.depthTest=false;edges.renderOrder=5;edges.name='holdEdges';frameG.add(edges);
  // проёмы: задний и боковой
- const dr=V.doorRear,ds=V.doorSide,lm=new THREE.LineBasicMaterial({color:0xffc83d,depthTest:false,transparent:true,opacity:.9});
- const rect=pts=>{const g=new THREE.BufferGeometry().setFromPoints(pts);const l=new THREE.LineLoop(g,lm);l.renderOrder=6;holdG.add(l)};
+ const dr=V.doorRear,ds=V.doorSide,lm=new THREE.LineBasicMaterial({color:0xffc83d,depthTest:false,transparent:true,opacity:.45});
+ const rect=pts=>{const g=new THREE.BufferGeometry().setFromPoints(pts);const l=new THREE.LineLoop(g,lm);l.renderOrder=6;frameG.add(l)};
  const xr=V.scene.x0-H.L/100,zr=dr.w/200;rect([new THREE.Vector3(xr,V.scene.y0,-zr),new THREE.Vector3(xr,V.scene.y0,zr),new THREE.Vector3(xr,V.scene.y0+dr.h/100,zr),new THREE.Vector3(xr,V.scene.y0+dr.h/100,-zr)]);
  const zs=ds.side==='right'?W2():-W2(),x1=V.scene.x0-ds.u0/100,x2=V.scene.x0-ds.u1/100;rect([new THREE.Vector3(x1,V.scene.y0,zs),new THREE.Vector3(x2,V.scene.y0,zs),new THREE.Vector3(x2,V.scene.y0+ds.h/100,zs),new THREE.Vector3(x1,V.scene.y0+ds.h/100,zs)]);
  // кольца крепления
@@ -64,17 +69,22 @@ function doors(gl){const D=V.doors;if(!D)return;const v=(x,y,z)=>gl.localToWorld
  const S=D.slide;if(S){const sd=pivot(S.parts,S.p);if(sd){const L=(x,z)=>sd.par.worldToLocal(v(x,S.p[1],z));const dOut=L(...S.out).sub(sd.base),dSl=L(...S.to).sub(L(...S.out));
   DR.push(t=>{sd.pv.position.copy(sd.base).addScaledVector(dOut,ease(t,S.t[0],S.t[1])).addScaledVector(dSl,ease(t,S.t[2],S.t[3]))})}}}
 let slowT=setTimeout(()=>{const e=document.getElementById('loadtxt');if(e)e.textContent=api.t('slow')},12000);
-function loadVan(){ld.load(V.model,g=>{clearTimeout(slowT);const gl=g.scene;
- gl.traverse(o=>{if(/_x$/.test(o.name))o.visible=false});
+function prepVan(gl){gl.traverse(o=>{if(/_x$/.test(o.name))o.visible=false});
  gl.traverse(o=>{if(!o.isMesh)return;o.castShadow=o.receiveShadow=true;const m=o.material;if(!m)return;
   if(m.name==='paint'){m.color.setRGB(.82,.825,.835);m.roughness=.05;if('ior'in m){m.ior=2.3;m.clearcoat=1;m.clearcoatRoughness=.03;m.specularIntensity=1;m.specularColor&&m.specularColor.setScalar(3)}m.envMapIntensity=.9;m.envMap=paintEnv}
   if(/^(trim|panel|dark|rubber)$/.test(m.name)){m.color.setRGB(.011,.012,.013);m.roughness=.72;m.envMapIntensity=.45}
   if(m.name==='steklo'){m.envMapIntensity=1.6;m.depthWrite=false;o.renderOrder=2}});
  let b=new THREE.Box3().setFromObject(gl,true);const sz=b.getSize(new THREE.Vector3());gl.scale.setScalar(V.length/Math.max(sz.x,sz.z));
- b=new THREE.Box3().setFromObject(gl,true);gl.position.set(-(b.min.x+b.max.x)/2,-b.min.y,-(b.min.z+b.max.z)/2);s.add(gl);gl.updateMatrixWorld(true);van=gl;doors(gl);if(view.doorsOpen)dGoal=1;
- load.style.opacity=0;load.style.pointerEvents='none';setTimeout(()=>load.remove(),500);window.__ok=1;props()},
+ b=new THREE.Box3().setFromObject(gl,true);gl.position.set(-(b.min.x+b.max.x)/2,-b.min.y,-(b.min.z+b.max.z)/2);gl.updateMatrixWorld(true);return gl}
+function mountVan(gl){if(van){if(roof){for(const r of roof){r.o.material=r.m;r.o.remove(r.e)}roof=null}s.remove(van);van.traverse(o=>{if(o.isMesh){o.geometry.dispose()}})}
+ s.add(gl);van=gl;DR.length=0;doors(gl);for(const f of DR)f(dT);if(glassOn){findRoof();applyGlass(true)}}
+// 2 уровня: сначала лёгкая модель (быстро), потом незаметно — полная
+function loadVan(){ld.load(V.modelLight||V.model,g=>{clearTimeout(slowT);mountVan(prepVan(g.scene));if(view.doorsOpen)dGoal=1;
+ load.style.opacity=0;load.style.pointerEvents='none';setTimeout(()=>load.remove(),500);window.__ok=1;props();
+ if(V.modelLight&&V.model!==V.modelLight)setTimeout(loadFull,600)},
  e=>{if(e.total){const p=e.loaded/e.total*100;load.querySelector('#bar i').style.width=p+'%';load.querySelector('#pct').textContent=Math.round(p)+'%'}},
  e=>{clearTimeout(slowT);console.error(e);api.fail('err3d')})}
+function loadFull(){ld.load(V.model,g=>{const gl=prepVan(g.scene);const swap=()=>{if(drv||robots.any()){setTimeout(swap,400);return}mountVan(gl);window.__hq=1};swap()},undefined,e=>console.warn('hq',e))}
 loadVan();
 // лёгкая улица — после машины
 function props(){const put=(n,x,z,ry,h)=>ld.load('m/'+n+'.glb',g=>{const w=new THREE.Group(),m=g.scene;m.rotation.y=ry;w.add(m);w.updateMatrixWorld(true);let b=new THREE.Box3().setFromObject(w);w.scale.setScalar(h/b.getSize(new THREE.Vector3()).y);w.updateMatrixWorld(true);b=new THREE.Box3().setFromObject(w);w.position.set(x-(b.min.x+b.max.x)/2,-b.min.y,z-(b.min.z+b.max.z)/2);w.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});s.add(w)},undefined,()=>{});
@@ -108,7 +118,12 @@ const strapMat=new THREE.MeshStandardMaterial({color:0xff7a00,roughness:.7});
 function makeStrap(d){const g=new THREE.Group(),du=d.du/100,dw=d.dw/100,dv=d.dv/100;const xs=du>1.2?[-du/4,du/4]:[0];
  for(const x of xs){const top=new THREE.Mesh(new THREE.BoxGeometry(.05,.012,dv+.024),strapMat);top.position.set(x,dw/2+.006,0);g.add(top);
   for(const z of [-1,1]){const sd=new THREE.Mesh(new THREE.BoxGeometry(.05,dw+.024,.012),strapMat);sd.position.set(x,0,z*(dv/2+.006));g.add(sd)}}return g}
-view.add=(it,animate,ent)=>{sync(animate?{id:it.id,ent}:null)};
+// после загрузки вещи — плавно к открытым задним дверям, чтобы груз было видно
+function camTo(tt,dir,dist){const from=cam.position.clone(),tf=ctl.target.clone();const sp=new THREE.Spherical().setFromVector3(dir.clone().normalize().multiplyScalar(dist));camTw={from,tf,tt,phi:sp.phi,th:sp.theta,rad:sp.radius,k:0};camMoved=true}
+const DOOR_DIR=new THREE.Vector3(-6,2.3,-.7); // почти прямо сзади: открытые двери не закрывают груз
+view.focusLoad=()=>{if(glassOn||drv)return;const tt=new THREE.Vector3(V.scene.x0-V.hold.L/200-.6,1.15,0);const d=Math.max(fitDist(3.6,2.7),4.4);
+ if(cam.position.distanceTo(tt.clone().addScaledVector(DOOR_DIR.clone().normalize(),d))<.6&&ctl.target.distanceTo(tt)<.3)return;camTo(tt,DOOR_DIR,d)};
+view.add=(it,animate,ent)=>{sync(animate?{id:it.id,ent}:null);if(animate)view.focusLoad()};
 view.showEntry=(it,ent)=>{if(!ent)return;sync({id:it.id,ent,slow:1});if(!view.doorsOpen)view.setDoors(true)};
 view.steps=(ids,hi)=>{stepF=ids?{ids:new Set(ids),hi}:null;sync(null)};
 view.remove=it=>{const e=G.get(it.id);if(e){robots.cancel(e.grp);s.remove(e.grp);G.delete(it.id)}};
@@ -139,14 +154,15 @@ view.sync=()=>{if(!drv)sync(null)};
 view.rings=on=>{ringsOn=on};
 view.setDoors=o=>{view.doorsOpen=o;dGoal=o?1:0;api.onDoors(o)};
 // «Стекло»: крыша остаётся на месте, но становится прозрачной, с тонким контуром
-let roof=null,glassOn=false;const glassMat=new THREE.MeshStandardMaterial({color:0xa8dcff,transparent:true,opacity:.07,roughness:.1,metalness:0,depthWrite:false,envMapIntensity:.35,side:THREE.DoubleSide});
+let roof=null;const glassMat=new THREE.MeshStandardMaterial({color:0xa8dcff,transparent:true,opacity:.07,roughness:.1,metalness:0,depthWrite:false,envMapIntensity:.35,side:THREE.DoubleSide});
 const edgeMat=new THREE.LineBasicMaterial({color:0x2b4a66,transparent:true,opacity:.45});
 function findRoof(){roof=[];if(!van)return;van.updateMatrixWorld(true);const b=new THREE.Box3();
  van.traverse(o=>{if(!o.isMesh||!o.visible||!o.material||o.material.name==='steklo')return;let p=o,vis=true;while(p){if(!p.visible)vis=false;p=p.parent}if(!vis)return;
   o.geometry.computeBoundingBox();b.copy(o.geometry.boundingBox).applyMatrix4(o.matrixWorld);if(b.min.y>(V.roofY||2.05)&&b.max.x-b.min.x>.5){const e=new THREE.LineSegments(new THREE.EdgesGeometry(o.geometry,40),edgeMat);e.visible=false;e.renderOrder=3;o.add(e);roof.push({o,m:o.material,e,cs:o.castShadow})}})}
-let camTw=null,camBack=null;
+
 const itemLight=new THREE.PointLight(0xffffff,0,9,1.2);itemLight.position.set(-1.2,2.3,0);s.add(itemLight);
-view.glass=on=>{glassOn=on;if(!roof)findRoof();itemLight.intensity=on?6:0;itemTint.opacity=on?.22:0;itemEdge.depthTest=!on;itemEdge.needsUpdate=true;for(const r of roof){r.o.material=on?glassMat:r.m;r.e.visible=on;r.o.castShadow=on?false:r.cs;r.o.renderOrder=on?4:0}
+function applyGlass(on){if(!roof)findRoof();itemLight.intensity=on?6:0;itemTint.opacity=on?.22:0;itemEdge.depthTest=!on;itemEdge.needsUpdate=true;for(const r of roof){r.o.material=on?glassMat:r.m;r.e.visible=on;r.o.castShadow=on?false:r.cs;r.o.renderOrder=on?4:0}if(frameG)frameG.visible=on}
+view.glass=on=>{glassOn=on;applyGlass(on);
  // камера плавно чуть выше: отсек виден сверху и сбоку
  const off=cam.position.clone().sub(ctl.target),sp=new THREE.Spherical().setFromVector3(off);
  if(on){camBack={p:cam.position.clone(),t:ctl.target.clone()};camTw={from:cam.position.clone(),tf:ctl.target.clone(),tt:new THREE.Vector3(-1.1,1.1,0),phi:Math.min(sp.phi,.8),th:sp.theta,rad:Math.max(Math.min(sp.radius,phone?9.5:11),7.5),k:0}}

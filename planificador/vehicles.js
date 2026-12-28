@@ -7,18 +7,20 @@ export const VEHICLES={
   // Внутренние размеры: q-time.es «Ver medidas interiores» (cargo.js) ← брошюра Renault NewMASTERJuly2020.pdf
   hold:{L:373.3,W:176.5,H:189.4,arches:138.0},
   // Колёсные арки: между ними 138 см (Renault). Длина/высота арки — замер по 3D-модели (примерно)
-  arch:{u0:224,u1:325,h:34},
+  arch:{u0:236,u1:338,h:34},
   // Проёмы — брошюра Renault (FWD panel van): задняя дверь 1580 (на 169 мм от пола) × 1820, сдвижная 1270 × 1780
   doorRear:{w:158,h:182},
   doorSide:{w:127,h:178,u0:0,u1:127,side:'right'},
-  // Брошюра Renault, L3H2 3,5 т FWD: грузоподъёмность 1384 (Business) / 1359 (Business+) — берём меньшую;
-  // макс. на переднюю ось 1850, на заднюю 2100. Разделение веса пустой машины 1250/850 — примерно (снаряжённая 2116–2141)
-  payload:1359,
-  axle:{emptyF:1250,emptyR:850,maxF:1850,maxR:2100},
+  // Техпаспорт и COC нашей машины: полная масса 3500; пустая 2295 (реально; по документу 2147);
+  // грузоподъёмность для расчёта 1200 (3500 − 2295, с запасом); оси: макс. 1850 / 2100, пустая 1379 / 768 (COC)
+  mass:{gvw:3500,kerb:2295},
+  payload:1200,
+  axle:{emptyF:1379,emptyR:768,maxF:1850,maxR:2100},
+  size:{L:6198,W:2070,H:2475,wb:4332}, // габариты, мм (COC)
   // 3D: модель, длина машины, где в сцене перегородка, пол и оси (м)
-  model:'m/van.glb',length:6.2,
+  model:'m/van_hq.glb',modelLight:'m/van_lt.glb',length:6.198,
   arUsdz:'van_ar.usdz',arGlb:'van_ar.glb', // AR: пустая машина 1:1 (iPhone / Android)
-  scene:{x0:.67,y0:.559,xf:2.235,xr:-2.08},
+  scene:{x0:.803,y0:.559,xf:2.235,xr:-2.08},
   // Двери в координатах модели (длина = 1): петли и углы открытия
   doors:{
    hinge:[
@@ -28,9 +30,9 @@ export const VEHICLES={
   },
   roofY:2.05, // всё, что выше (м), — крыша: для режима «Стекло»
   note:{
-   es:'Medidas reales por dentro: largo 373,3 · ancho 176,5 (138 entre las ruedas) · alto 189,4 cm (folleto de Renault, como en q-time.es). Puertas: traseras 158×182, lateral 127×178 cm. Peso máximo 1359 kg (1384 en la versión Business); máximo delante 1850 kg, detrás 2100 kg (folleto de Renault). El reparto del peso de la furgoneta vacía es aproximado. El dibujo 3D es unos 20 cm más corto que la furgoneta real; las cuentas usan las medidas reales.',
-   en:'Real inside size: length 373.3 · width 176.5 (138 between the wheels) · height 189.4 cm (Renault brochure, as on q-time.es). Doors: back 158×182, side 127×178 cm. Max load 1359 kg (1384 on Business); max front 1850 kg, back 2100 kg (Renault brochure). The empty-van weight split is approximate. The 3D drawing is about 20 cm shorter than the real van; the maths uses real sizes.',
-   ru:'Реальные размеры внутри: длина 373,3 · ширина 176,5 (138 между колёсами) · высота 189,4 см (брошюра Renault, как на q-time.es). Двери: задние 158×182, сдвижная 127×178 см. Грузоподъёмность 1359 кг (1384 в версии Business); макс. спереди 1850 кг, сзади 2100 кг (брошюра Renault). Распределение веса пустой машины — примерно. 3D-рисунок примерно на 20 см короче настоящей машины; расчёт идёт по реальным размерам.'},
+   es:'Medidas reales por dentro: largo 373,3 · ancho 176,5 (138 entre las ruedas) · alto 189,4 cm (folleto de Renault, como en q-time.es). Puertas: traseras 158×182, lateral 127×178 cm. Carga máxima 1200 kg (3500 kg en total; la furgoneta vacía pesa 2295 kg); máximo delante 1850 kg, detrás 2100 kg (documentación de la furgoneta).',
+   en:'Real inside size: length 373.3 · width 176.5 (138 between the wheels) · height 189.4 cm (Renault brochure, as on q-time.es). Doors: back 158×182, side 127×178 cm. Max load 1200 kg (3500 kg in total; the empty van weighs 2295 kg); max front 1850 kg, back 2100 kg (van papers).',
+   ru:'Реальные размеры внутри: длина 373,3 · ширина 176,5 (138 между колёсами) · высота 189,4 см (брошюра Renault, как на q-time.es). Двери: задние 158×182, сдвижная 127×178 см. Грузоподъёмность 1200 кг (всего 3500 кг; пустая машина 2295 кг); макс. спереди 1850 кг, сзади 2100 кг (документы машины).'},
   booking:'https://q-time.es/#inquiry',
   rings:[20,120,215,345] // кольца крепления у бортов, см от перегородки (по фото аналога, примерно)
  }
