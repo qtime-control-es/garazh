@@ -1,5 +1,5 @@
 // Planificador de carga (QTime). Todo en el navegador: no se envía ni se guarda nada en servidores.
-import {VEHICLES,DEFAULT_VEHICLE} from './vehicles.js?v=3';
+import {VEHICLES,DEFAULT_VEHICLE} from './vehicles.js?v=4';
 const $=id=>document.getElementById(id);
 
 // ===== Furgoneta: todo sale de vehicles.js =====
@@ -30,7 +30,7 @@ tipEmpty:'Toca una cosa de la lista.',tipHeavy:'Lo pesado, abajo y contra la par
 fridgeOnly:'La nevera va solo de pie.',cantRot:'Así no cabe aquí.',blocked:'No se puede mover más.',moved:'Hecho.',
 stepT:'Paso {i} de {n}: {x}',stepLast:'Listo. Átalo todo con correas.',pCab:'contra la cabina',pDoor:'junto a las puertas',pMid:'en el centro',pL:'a la izquierda',pR:'a la derecha',pC:'en medio',pTop:'encima',oStand:'de pie',oLay:'tumbado',noSteps:'Primero carga algo.',
 voiceNo:'Aquí no funciona la voz. Usa los botones.',voiceDenied:'No hay permiso para el micrófono. Usa los botones.',voiceWhat:'No te entendí. Prueba: «carga el sofá», «gira», «a la cabina», «quita».',
-copied:'Enlace copiado. El plan va dentro del enlace.',shareHint:'Copia este enlace. El plan va dentro del enlace.',restored:'Plan abierto desde el enlace.'},
+copied:'Enlace copiado. El plan va dentro del enlace.',strap:'Atar con correa',strapOn:'Atado con correa',drive:'¡Vamos!',shot:'Foto',shotShare:'Compartir',shotSave:'Guardar',shotHint:'En iPhone: mantén pulsada la foto para guardarla.',ar:'La Master en tu calle',arHint:'Apunta el móvil a un suelo plano. Hace falta luz de día.',arGo:'Abrir cámara',reset:'Dejar como estaba',ready:'¡Todo listo! ¿Reservamos la {v}?',bookShort:'Reservar',stay:'Quedarme',count:'Vamos a las fechas en {n} s…',dMoved:'{n} cosas se han movido: átalas con correa.',dMoved1:'{x} se ha movido: átalo con correa.',dOk:'Nada se ha movido.',shareHint:'Copia este enlace. El plan va dentro del enlace.',restored:'Plan abierto desde el enlace.'},
 en:{loading:'Loading 3D…',step1:'Pick your things',step2:'See if it fits',step3:'Book',hint1:'Tap a thing: it loads into the van by itself',
 volume:'Space used',weight:'Weight',catalog:'Pick your things',own:'Something else',ownTitle:'Something else',ownName:'Name',add:'Load',
 undo:'Undo',more:'More',close:'Close',change:'Change',prev:'Back',next:'Next',
@@ -49,7 +49,7 @@ tipEmpty:'Tap a thing in the list.',tipHeavy:'Heavy things low and against the c
 fridgeOnly:'The fridge travels upright only.',cantRot:'Like that it does not fit here.',blocked:'It cannot move further.',moved:'Done.',
 stepT:'Step {i} of {n}: {x}',stepLast:'Done. Strap everything down.',pCab:'against the cab',pDoor:'by the doors',pMid:'in the middle',pL:'on the left',pR:'on the right',pC:'in the centre',pTop:'on top',oStand:'standing',oLay:'lying',noSteps:'Load something first.',
 voiceNo:'Voice does not work here. Use the buttons.',voiceDenied:'No microphone permission. Use the buttons.',voiceWhat:'Did not get that. Try: “load the sofa”, “turn”, “to the cab”, “remove”.',
-copied:'Link copied. The plan is inside the link.',shareHint:'Copy this link. The plan is inside the link.',restored:'Plan opened from the link.'},
+copied:'Link copied. The plan is inside the link.',strap:'Strap it',strapOn:'Strapped',drive:'Let’s go!',shot:'Photo',shotShare:'Share',shotSave:'Save',shotHint:'On iPhone: press and hold the photo to save it.',ar:'The Master in your street',arHint:'Point the phone at flat ground. Daylight helps.',arGo:'Open camera',reset:'Put it back',ready:'All set! Shall we book the {v}?',bookShort:'Book',stay:'Stay here',count:'Going to the dates in {n} s…',dMoved:'{n} things moved: strap them.',dMoved1:'{x} moved: strap it.',dOk:'Nothing moved.',shareHint:'Copy this link. The plan is inside the link.',restored:'Plan opened from the link.'},
 ru:{loading:'Загрузка 3D…',step1:'Выберите вещи',step2:'Смотрите, влезает ли',step3:'Забронировать',hint1:'Нажмите на вещь — она сама загрузится в машину',
 volume:'Занято места',weight:'Вес',catalog:'Выберите вещи',own:'Своя вещь',ownTitle:'Своя вещь',ownName:'Название',add:'Загрузить',
 undo:'Отменить',more:'Ещё',close:'Закрыть',change:'Изменить',prev:'Назад',next:'Далее',
@@ -68,7 +68,7 @@ tipEmpty:'Нажмите на вещь в списке.',tipHeavy:'Тяжёло�
 fridgeOnly:'Холодильник — только стоя.',cantRot:'Так здесь не влезает.',blocked:'Дальше не сдвинуть.',moved:'Готово.',
 stepT:'Шаг {i} из {n}: {x}',stepLast:'Готово. Закрепите всё ремнями.',pCab:'к перегородке',pDoor:'у дверей',pMid:'в середину',pL:'слева',pR:'справа',pC:'по центру',pTop:'сверху',oStand:'стоя',oLay:'лёжа',noSteps:'Сначала загрузите вещи.',
 voiceNo:'Голос здесь не работает. Пользуйтесь кнопками.',voiceDenied:'Нет доступа к микрофону. Пользуйтесь кнопками.',voiceWhat:'Не понял. Скажите: «загрузи диван», «поверни», «к кабине», «убери».',
-copied:'Ссылка скопирована. План — внутри ссылки.',shareHint:'Скопируйте ссылку. План — внутри ссылки.',restored:'План открыт по ссылке.'}};
+copied:'Ссылка скопирована. План — внутри ссылки.',strap:'Закрепить ремнём',strapOn:'Закреплено ремнём',drive:'Поехали',shot:'Снимок',shotShare:'Поделиться',shotSave:'Сохранить',shotHint:'На iPhone: нажмите и держите фото, чтобы сохранить.',ar:'Master у вас во дворе',arHint:'Наведите телефон на ровную землю. Нужен дневной свет.',arGo:'Открыть камеру',reset:'Вернуть как было',ready:'Всё готово! Бронируем {v}?',bookShort:'Забронировать',stay:'Остаться',count:'Переход к датам через {n} с…',dMoved:'{n} вещи сдвинулись — закрепите их ремнями.',dMoved1:'{x} сдвинулся — закрепите ремнём.',dOk:'Ничего не сдвинулось.',shareHint:'Скопируйте ссылку. План — внутри ссылки.',restored:'План открыт по ссылке.'}};
 const ITEMS=[
  {id:'sofa',i:'🛋️',m:'sofa',L:210,W:90,H:85,kg:60,n:{es:'Sofá',en:'Sofa',ru:'Диван'},v:['sof','couch','диван']},
  {id:'wardrobe',i:'🚪',m:'wardrobe',L:100,W:60,H:200,kg:70,n:{es:'Armario',en:'Wardrobe',ru:'Шкаф'},v:['armario','wardrobe','closet','шкаф']},
@@ -109,7 +109,7 @@ function autoPlace(it,maxT=MAXT,minT=1){const os=allowedO(it);const order=[it.o,
  for(let tr=minT;tr<=maxT;tr++){const empty=tripEmpty(tr,it);if(!empty&&tripKg(tr,it)+(+it.kg||0)>PAYLOAD)continue;
   const keep=it.trip;it.trip=tr;const b=findSpot(it,order);if(b){Object.assign(it,{u:b.u,v:b.v,w:b.w,o:b.o,in:true});return true}it.trip=keep;if(empty)break}
  it.in=false;it.trip=1;return false}
-function settle(){for(const it of items.filter(i=>i.in).sort((a,b)=>a.w-b.w))it.w=rest(it,it.u,it.v,dims(it))}
+function settle(keepStrap){for(const it of items.filter(i=>i.in&&!(keepStrap&&i.strap)).sort((a,b)=>a.w-b.w))it.w=rest(it,it.u,it.v,dims(it))}
 // tras quitar algo: lo de viajes posteriores intenta pasar a uno anterior
 function compact(){for(const it of [...items].sort((a,b)=>(a.in?a.trip:99)-(b.in?b.trip:99))){if(it.in&&it.trip===1)continue;
   const keep={...it};const lim=it.in?it.trip-1:MAXT;if(!autoPlace(it,lim))Object.assign(it,keep)}settle()}
@@ -131,20 +131,21 @@ function packsIn(id){const keepV=V.id,keep=items;const copy=items.map(i=>({...i,
 // ===== Deshacer =====
 const hist=[];
 function snap(){hist.push(JSON.stringify({v:V.id,items,selId,curTrip,uid}));if(hist.length>60)hist.shift()}
-function undo(){const h=hist.pop();if(!h){toast(t('nothing'));return}const s=JSON.parse(h);if(s.v!==V.id){useVehicle(s.v);$('veh').value=s.v;view.setVehicle(V)}
+function undo(){if(driving)return;const h=hist.pop();if(!h){toast(t('nothing'));return}const s=JSON.parse(h);if(s.v!==V.id){useVehicle(s.v);$('veh').value=s.v;view.setVehicle(V)}
  for(const it of items)if(!s.items.some(x=>x.id===it.id))view.remove(it);items=s.items;selId=s.selId;curTrip=s.curTrip;uid=s.uid;for(const it of items)view.rebuild(it);msg='';update()}
 
 // ===== Acciones =====
 const sel=()=>items.find(i=>i.id===selId);
 let msg='',msgCls='';
-function addItem(def,ov_){snap();const it={id:uid++,def:def.id,m:def.m,up:def.up,name:def.n?def.n[lang]:def.name,names:def.n||null,L:def.L,W:def.W,H:def.H,kg:def.kg,o:0,u:0,v:0,w:0,in:false,trip:1,...ov_};
+function addItem(def,ov_){if(driving)return null;snap();const it={id:uid++,def:def.id,m:def.m,up:def.up,name:def.n?def.n[lang]:def.name,names:def.n||null,L:def.L,W:def.W,H:def.H,kg:def.kg,o:0,u:0,v:0,w:0,in:false,trip:1,...ov_};
  items.push(it);autoPlace(it);selId=it.id;if(it.in)curTrip=it.trip;msg='';
  view.add(it,true,entry(it));if(!view.doorsOpen)view.setDoors(true);
  const et=entry(it);toast(it.in?(it.trip>1?t('loadedT',{n:it.name,t:it.trip}):(et&&et.how!=='straight'?entryText(it):t('loaded',{n:it.name}))):t('noFit',{n:it.name}),it.id);
  update();if(et&&et.how!=='straight')say(entryText(it));return it}
-function act(a){const it=sel();if(!it)return;msg='';msgCls='';
+function act(a){const it=sel();if(!it||driving)return;msg='';msgCls='';
  if(a==='entry'){msg=entryText(it);msgCls=entry(it)?(entry(it).how==='straight'?'':'warn'):'bad';closeSheets();if(it.in)curTrip=it.trip;view.showEntry(it,entry(it));update();say(msg);return}
  snap();
+ if(a==='strap'){it.strap=!it.strap;msg=t(it.strap?'strapOn':'moved');update();say(msg);return}
  if(a==='del'){items.splice(items.indexOf(it),1);view.remove(it);selId=null;compact();if(curTrip>nTrips())curTrip=nTrips();closeSheets();update();return}
  if(a==='auto'){autoPlace(it,MAXT);settle()}
  else if(a==='up'){if(!it.in){autoPlace(it)}else{const b=findSpot(it,allowedO(it),(u,v,w)=>(w>0?0:1e6)-w*10+u+v);if(b&&b.w>0)Object.assign(it,{u:b.u,v:b.v,w:b.w,o:b.o});else{msg=t('blocked');msgCls='warn'}}settle()}
@@ -210,7 +211,7 @@ function update(){const s=stats();const nin=items.filter(i=>!i.in);const never=i
  // hoja de la cosa
  if(it&&$('shItem').classList.contains('open')){$('itemTitle').textContent=it.name+(N>1&&it.in?' · '+t('trip',{n:it.trip}):'');for(const [k,f] of [['dL','L'],['dW','W'],['dH','H'],['dK','kg']])if(document.activeElement!==$(k))$(k).value=it[f];
   let m=msg,c=msgCls;if(!it.in){m=t('noFit',{n:it.name});c='bad'}else if(!m||m===t('moved')){const e=entry(it);if(!e){m=t('eNever',{n:it.name});c='bad'}else if(e.how!=='straight'){m=entryText(it);c='warn'}}
-  $('itemmsg').textContent=m;$('itemmsg').className=c}
+  $('itemmsg').textContent=m;$('itemmsg').className=c;$('strapBtn').setAttribute('aria-pressed',!!it.strap);$('strapBtn').querySelector('span').textContent=t(it.strap?'strapOn':'strap')}
  view.sync()}
 function applyLang(){document.documentElement.lang=lang;for(const e of document.querySelectorAll('[data-t]'))e.textContent=t(e.dataset.t);
  for(const b of $('langs').children)b.setAttribute('aria-pressed',b.dataset.l===lang);$('doorsTxt').textContent=t(view.doorsOpen?'doorsClose':'doorsOpen');$('micTxt').textContent=t('voice');
@@ -289,27 +290,62 @@ $('mic').onclick=()=>{closeSheets();if(!SR){heard(t('voiceNo'),5000);return}if(l
 // ===== El plan dentro del enlace (después de #, no llega a ningún servidor) =====
 const b64e=str=>btoa(unescape(encodeURIComponent(str))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
 const b64d=str=>decodeURIComponent(escape(atob(str.replace(/-/g,'+').replace(/_/g,'/'))));
-function planLink(){const st={v:V.id,i:items.map(i=>[i.def,i.names?0:i.name,i.L,i.W,i.H,+i.kg||0,i.o,i.in?i.trip:0,+i.u.toFixed(1),+i.v.toFixed(1),+i.w.toFixed(1)])};
+function planLink(){const st={v:V.id,i:items.map(i=>[i.def,i.names?0:i.name,i.L,i.W,i.H,+i.kg||0,i.o,i.in?i.trip:0,+i.u.toFixed(1),+i.v.toFixed(1),+i.w.toFixed(1),i.strap?1:0])};
  return location.origin+location.pathname+'#plan='+b64e(JSON.stringify(st))}
 function restorePlan(){const m=location.hash.match(/plan=([\w-]+)/);if(!m)return false;let st;try{st=JSON.parse(b64d(m[1]))}catch(e){return false}
  if(!st||!Array.isArray(st.i))return false;if(VEHICLES[st.v])useVehicle(st.v);const num=(x,a,b)=>Math.min(Math.max(+x||0,a),b);
  for(const r of st.i.slice(0,200)){if(!Array.isArray(r))continue;const def=ITEMS.find(d=>d.id===r[0])||{id:'own',m:'box'};const named=def.n&&!r[1];
   const it={id:uid++,def:def.id,m:def.m,up:def.up,names:named?def.n:null,name:named?def.n[lang]:String(r[1]||'?').slice(0,40),L:num(r[2],1,999),W:num(r[3],1,999),H:num(r[4],1,999),kg:num(r[5],0,5000),o:num(r[6],0,5)|0,in:false,trip:num(r[7],0,MAXT)|0||1,u:0,v:0,w:0};
-  if(it.up&&it.o>1)it.o=0;items.push(it);const d=dims(it);
+  if(it.up&&it.o>1)it.o=0;it.strap=!!r[11];items.push(it);const d=dims(it);
   if(r[7]&&free(+r[8],+r[9],+r[10],d,it)){it.u=+r[8];it.v=+r[9];it.w=+r[10];it.in=true}else if(r[7])autoPlace(it)}
  settle();return true}
 $('bShare').onclick=async()=>{const url=planLink();history.replaceState(null,'',url);$('shareBox').hidden=false;$('shareUrl').value=url;$('shareMsg').textContent='';
  if(navigator.share){try{await navigator.share({title:document.title,url});return}catch(e){if(e&&e.name==='AbortError')return}}
  try{await navigator.clipboard.writeText(url);$('shareMsg').textContent=t('copied')}catch(e){$('shareMsg').textContent=t('shareHint');$('shareUrl').select()}};
 
-window.__plan={get items(){return items},planLink,act,stats,dims,entry,entryText,nTrips,voiceCmd,undo,clearAll,get HOLD(){return HOLD},trip:()=>curTrip,
+// ===== ¡Vamos!: la furgoneta arranca, gira y frena; lo que no está atado se desliza =====
+function slideItem(it,du,dv,dist){const d=dims(it);let n=0;for(let k=0;k<dist;k++){const u=it.u+du,v=it.v+dv;if(u<-EPS||v<-EPS||u+d.du>HOLD.L+EPS||v+d.dv>HOLD.W+EPS)break;const w=rest(it,u,v,d);if(w>it.w+EPS||!free(u,v,w,d,it))break;it.u=u;it.v=v;it.w=w;n++}return n}
+function drivePhases(){const list=items.filter(i=>i.in&&i.trip===curTrip);const st=()=>list.map(i=>({id:i.id,u:i.u,v:i.v,w:i.w}));const states=[st()];
+ // arranque: hacia las puertas · curva a la izquierda: hacia la derecha · frenada: hacia la cabina (cm, simplificado)
+ for(const [du,dv,dist] of [[1,0,12],[0,1,10],[-1,0,22]]){const mv=list.filter(i=>!i.strap).sort((a,b)=>du>0?b.u-a.u:du<0?a.u-b.u:b.v-a.v);for(const it of mv)slideItem(it,du,dv,dist);settle(true);states.push(st())}
+ const moved=list.filter((i,k)=>Math.abs(i.u-states[0][k].u)+Math.abs(i.v-states[0][k].v)+Math.abs(i.w-states[0][k].w)>.5);return {states,moved,loose:new Set(list.filter(i=>!i.strap).map(i=>i.id))}}
+let driving=false,preDrive=null,cdT=0;
+function restoreSnap(h){const s=JSON.parse(h);for(const it of items)if(!s.items.some(x=>x.id===it.id))view.remove(it);items=s.items;selId=s.selId;curTrip=s.curTrip;uid=s.uid;msg='';update()}
+$('bDrive').onclick=()=>{if(driving)return;closeSheets();$('drivebar').style.display='none';$('stepbar').style.display='none';$('toast').style.display='none';
+ snap();preDrive=hist[hist.length-1];driving=true;const r=drivePhases();view.drive(r.states,r.loose,()=>{driving=false;afterDrive(r)})};
+function afterDrive(r){update();const nin=items.filter(i=>!i.in),N=nTrips(),bad=[...Array(N)].some((_,k)=>tripBad(k+1))||items.some(i=>!entry(i));
+ if(r.moved.length||nin.length||N>1||bad){const txt=r.moved.length?(r.moved.length===1?t('dMoved1',{x:r.moved[0].name}):t('dMoved',{n:r.moved.length})):(N>1?t('stTrips',{n:N,v:short(V)}):(nin.length?t('noFit',{n:nin[0].name}):t('stKg')));
+  $('drivetxt').textContent=txt;$('dReset').style.display=r.moved.length?'':'none';$('drivebar').style.display='flex';say(txt);return}
+ if(!items.length)return;
+ // todo cabe y nada se ha movido → reservar con cuenta atrás (se puede cancelar)
+ let n=5;$('rdTitle').textContent=t('ready',{v:short(V)});$('rdBook').href=V.booking||'https://q-time.es/#inquiry';const tick=()=>{$('rdCount').textContent=t('count',{n})};tick();openSheet('shReady');say($('rdTitle').textContent);
+ clearInterval(cdT);cdT=setInterval(()=>{n--;tick();if(n<=0){clearInterval(cdT);goBook()}},1000)}
+function goBook(){history.replaceState(null,'',planLink());location.assign(V.booking||'https://q-time.es/#inquiry')}
+$('rdBook').onclick=e=>{e.preventDefault();clearInterval(cdT);goBook()};
+$('rdStay').onclick=()=>{clearInterval(cdT);closeSheets()};
+$('shReady').addEventListener('click',e=>{if(e.target===$('shReady'))clearInterval(cdT)});
+$('dReset').onclick=()=>{if(preDrive){restoreSnap(preDrive);hist.pop()}$('drivebar').style.display='none'};$('dClose').onclick=()=>{$('drivebar').style.display='none'};
+// ===== Foto con el logo de QTime =====
+let shotBlob=null;
+$('bShot').onclick=async()=>{closeSheets();const blob=await view.snapshot();if(!blob)return;shotBlob=blob;const url=URL.createObjectURL(blob);$('shotImg').src=url;$('shotSave').href=url;
+ $('shotShare').style.display=(navigator.canShare&&navigator.canShare({files:[new File([blob],'qtime-master.jpg',{type:'image/jpeg'})]}))?'':'none';openSheet('shShot')};
+$('shotShare').onclick=async()=>{try{await navigator.share({files:[new File([shotBlob],'qtime-master.jpg',{type:'image/jpeg'})],title:'QTime · Renault Master'})}catch(e){}};
+// ===== AR: la Master vacía a tamaño real (iPhone: AR Quick Look · Android: Scene Viewer) =====
+const AR=(()=>{const a=document.createElement('a');if(a.relList&&a.relList.supports&&a.relList.supports('ar'))return 'ios';if(/Android/i.test(navigator.userAgent)&&/Mobile|Android/i.test(navigator.userAgent))return 'android';return null})();
+if(AR)$('bAR').hidden=false;
+$('bAR').onclick=()=>openSheet('shAR');
+$('arGo').onclick=()=>{closeSheets();const base=new URL('m/',location.href).href;
+ if(AR==='ios'){const a=document.createElement('a');a.rel='ar';a.href=base+(V.arUsdz||'van_ar.usdz')+'#allowsContentScaling=0';const img=document.createElement('img');a.appendChild(img);document.body.appendChild(a);a.click();setTimeout(()=>a.remove(),1000)}
+ else if(AR==='android'){const f=encodeURIComponent(base+(V.arGlb||'van_ar.glb'));location.href=`intent://arvr.google.com/scene-viewer/1.2?file=${f}&mode=ar_preferred&resizable=false&title=${encodeURIComponent(V.name)}#Intent;scheme=https;package=com.google.android.googlequicksearchbox;action=android.intent.action.VIEW;S.browser_fallback_url=${encodeURIComponent(location.href)};end;`}};
+
+window.__plan={get items(){return items},drivePhases,ar:()=>AR,planLink,act,stats,dims,entry,entryText,nTrips,voiceCmd,undo,clearAll,get HOLD(){return HOLD},trip:()=>curTrip,
  addItem:(id,o)=>addItem(ITEMS.find(d=>d.id===id)||{id:'own',m:'box',name:id,...o},o),sel:id=>{selId=id;update()},openItem};
 
 // ===== 3D =====
-const view={doorsOpen:false,add(){},remove(){},sync(){},rebuild(){},rings(){},glass(){},steps(){},showEntry(){},setVehicle(){},setDoors(o){this.doorsOpen=o;$('doorsTxt').textContent=t(o?'doorsClose':'doorsOpen')}};
+const view={doorsOpen:false,drive(s,l,done){done()},snapshot:async()=>null,add(){},remove(){},sync(){},rebuild(){},rings(){},glass(){},steps(){},showEntry(){},setVehicle(){},setDoors(o){this.doorsOpen=o;$('doorsTxt').textContent=t(o?'doorsClose':'doorsOpen')}};
 const restored=restorePlan();applyLang();if(restored){$('veh').value=V.id;hideHint();toast(t('restored'))}
 const load=$('load');
 function fail(k){load.innerHTML='';const p=document.createElement('div');p.textContent=t(k);p.style.maxWidth='340px';const b=document.createElement('button');b.className='b teal';b.innerHTML='<i>↻</i><span></span>';b.lastChild.textContent=t('retry');b.onclick=()=>location.reload();load.append(p,b);window.__fail=k}
 let gl3=null;try{const cv=document.createElement('canvas');gl3=cv.getContext('webgl2')||cv.getContext('webgl')}catch(e){}
-if(!gl3)fail('noGL');else import('./scene.js?v=2').then(m=>m.start(view,{V:()=>V,dims,items:()=>items,trip:()=>curTrip,t,sel:()=>selId,pick:id=>openItem(id),okDoor:it=>!!entry(it)&&it.in,onReady:update,fail,onDoors:o=>{$('doorsTxt').textContent=t(o?'doorsClose':'doorsOpen')}})).catch(e=>{console.error(e);fail('err3d')});
+if(!gl3)fail('noGL');else import('./scene.js?v=3').then(m=>m.start(view,{V:()=>V,dims,items:()=>items,trip:()=>curTrip,t,sel:()=>selId,pick:id=>openItem(id),okDoor:it=>!!entry(it)&&it.in,onReady:update,fail,onDoors:o=>{$('doorsTxt').textContent=t(o?'doorsClose':'doorsOpen')}})).catch(e=>{console.error(e);fail('err3d')});
 if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});

@@ -103,6 +103,11 @@ function targetOf(it,idx){const d=api.dims(it);if(it.in){const p=toWorld(it.u+d.
  return new THREE.Vector3(V.scene.x0-V.hold.L/100-2.6-(idx%3)*1.6,d.dw/200,-2+Math.floor(idx/3)*1.8)}
 function keyOf(it){return [it.L,it.W,it.H,it.m].join()}
 let stepF=null;
+// ремень: оранжевая полоска поверх вещи (через верх и по бокам)
+const strapMat=new THREE.MeshStandardMaterial({color:0xff7a00,roughness:.7});
+function makeStrap(d){const g=new THREE.Group(),du=d.du/100,dw=d.dw/100,dv=d.dv/100;const xs=du>1.2?[-du/4,du/4]:[0];
+ for(const x of xs){const top=new THREE.Mesh(new THREE.BoxGeometry(.05,.012,dv+.024),strapMat);top.position.set(x,dw/2+.006,0);g.add(top);
+  for(const z of [-1,1]){const sd=new THREE.Mesh(new THREE.BoxGeometry(.05,dw+.024,.012),strapMat);sd.position.set(x,0,z*(dv/2+.006));g.add(sd)}}return g}
 view.add=(it,animate,ent)=>{sync(animate?{id:it.id,ent}:null)};
 view.showEntry=(it,ent)=>{if(!ent)return;sync({id:it.id,ent,slow:1});if(!view.doorsOpen)view.setDoors(true)};
 view.steps=(ids,hi)=>{stepF=ids?{ids:new Set(ids),hi}:null;sync(null)};
@@ -118,7 +123,9 @@ function sync(anim){const items=api.items(),cur=api.trip();let outIdx=0;
  for(const it of items){let e=G.get(it.id);
   if(!e){const grp=new THREE.Group();grp.userData.id=it.id;s.add(grp);e={grp,key:'',inner:null};G.set(it.id,e)}
   if(e.key!==keyOf(it)){if(e.inner)e.grp.remove(e.inner);e.inner=makeInner(it);e.grp.add(e.inner);e.key=keyOf(it)}
-  const q=basisFor(PERMS[it.o]);if(!robots.busy(e.grp))e.grp.quaternion.copy(q);
+  const q=basisFor(PERMS[it.o]);if(!robots.busy(e.grp)&&!drv)e.grp.quaternion.copy(q);
+  const sk=it.strap?[it.L,it.W,it.H,it.o].join():'';if(e.sk!==sk){if(e.strap){e.grp.remove(e.strap);e.strap=null}if(sk){e.strap=makeStrap(api.dims(it));e.grp.add(e.strap)}e.sk=sk}
+  if(e.strap)e.strap.quaternion.copy(q).invert();
   const tg=targetOf(it,it.in?0:outIdx++);e.target=tg;
   e.grp.visible=stepF?stepF.ids.has(it.id):(!it.in||it.trip===cur);
   if(anim&&it.id===anim.id){robots.cancel(e.grp);
@@ -128,7 +135,7 @@ function sync(anim){const items=api.items(),cur=api.trip();let outIdx=0;
  for(const [id,e] of G)if(!items.some(i=>i.id===id)){s.remove(e.grp);G.delete(id)}
  const hid=stepF?stepF.hi:api.sel();const it=items.find(i=>i.id===hid);selBox.visible=!!it&&G.get(it.id).grp.visible;
  if(it){selBox.userData.it=it;selBox.material.color.set(stepF?0xffb703:(api.okDoor(it)?0x40e0d0:0xd7263d))}}
-view.sync=()=>sync(null);
+view.sync=()=>{if(!drv)sync(null)};
 view.rings=on=>{ringsOn=on};
 view.setDoors=o=>{view.doorsOpen=o;dGoal=o?1:0;api.onDoors(o)};
 // «Стекло»: крыша остаётся на месте, но становится прозрачной, с тонким контуром
@@ -152,11 +159,41 @@ const rc=new THREE.Raycaster(),pt=new THREE.Vector2();let down=null;
 c.addEventListener('pointerdown',e=>{down=[e.clientX,e.clientY]});
 c.addEventListener('pointerup',e=>{if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>6)return;const b=c.getBoundingClientRect();pt.set((e.clientX-b.left)/b.width*2-1,-(e.clientY-b.top)/b.height*2+1);rc.setFromCamera(pt,cam);
  const hits=rc.intersectObjects([...G.values()].map(x=>x.grp),true);if(hits.length){let o=hits[0].object;while(o&&o.userData.id==null)o=o.parent;if(o)api.pick(o.userData.id)}});
+// ===== «Поехали»: трогается, поворачивает налево, тормозит, возвращается =====
+const rig=new THREE.Group();s.add(rig);let drv=null;
+const PH=[2.8,5.6,7.4,8.0,10.0];
+function pose(t){let x=0,z=0,h=0,v=0;const dt=.02;const vmax=2*5/PH[0];
+ for(let k=0;k<Math.min(t,PH[3]);k+=dt){const a=k<PH[0]?vmax/PH[0]:k<PH[1]?0:k<PH[2]?-vmax/(PH[2]-PH[1]):0;v=Math.max(0,k<PH[0]?vmax*k/PH[0]:k<PH[1]?vmax:k<PH[2]?vmax*(1-(k-PH[1])/(PH[2]-PH[1])):0);
+  if(k>=PH[0]&&k<PH[1])h+=.6/(PH[1]-PH[0])*dt;x+=v*Math.cos(h)*dt;z-=v*Math.sin(h)*dt}
+ const pitch=t<PH[0]?-.012:(t>=PH[1]&&t<PH[2]?.018:0),roll=(t>=PH[0]&&t<PH[1])?.02:0;return {x,z,h,pitch,roll}}
+view.drive=(states,loose,done)=>{const items=api.items();const list=states[0].map(x=>items.find(i=>i.id===x.id)).filter(Boolean);
+ const P=list.map((it,k)=>states.map(st=>{const d=api.dims(it);return toWorld(st[k].u+d.du/2,st[k].v+d.dv/2,st[k].w+d.dw/2)}));
+ selBox.visible=false;dGoal=0;view.doorsOpen=false;api.onDoors(false);
+ drv={t:-(dT*2.3+.2),list,P,loose,done,att:null,cam0:cam.position.clone(),tg0:ctl.target.clone(),q0:list.map(it=>basisFor(PERMS[it.o]))}};
+const smd=x=>{x=Math.min(Math.max(x,0),1);return x*x*(3-2*x)};
+function driveStep(dt){const D=drv;D.t+=dt;if(D.t<0)return;
+ if(!D.att){D.att=[van,holdG,...D.list.map(it=>G.get(it.id)&&G.get(it.id).grp)].filter(Boolean);for(const o of D.att)rig.attach(o)}
+ const t=D.t;let p;if(t<=PH[3])p=pose(t);else{const e=pose(PH[3]),k=smd((t-PH[3])/(PH[4]-PH[3]));p={x:e.x*(1-k),z:e.z*(1-k),h:e.h*(1-k),pitch:0,roll:0}}
+ rig.position.set(p.x,0,p.z);rig.rotation.set(p.roll,p.h,p.pitch,'YXZ');
+ // вещи: незакреплённые съезжают по фазам и покачиваются
+ const ph=t<PH[0]?1:t<PH[1]?2:3,k0=ph===1?0:PH[ph-2],k=t>=PH[2]?1:smd((t-k0)/(PH[ph-1]-k0));
+ D.list.forEach((it,i)=>{const e=G.get(it.id);if(!e)return;const a=t>=PH[2]?D.P[i][3]:D.P[i][ph-1].clone().lerp(D.P[i][ph],k);e.grp.position.copy(a);
+  if(D.loose.has(it.id)&&t<PH[3]){const amp=.035*(t<PH[2]?1:Math.max(0,1-(t-PH[2])/.6));const w=new THREE.Quaternion().setFromEuler(new THREE.Euler(Math.sin(t*11)*amp*(ph===2?1:.3),0,Math.sin(t*9)*amp*(ph===2?.3:1)));e.grp.quaternion.copy(w).multiply(D.q0[i])}else e.grp.quaternion.copy(D.q0[i])});
+ const rp=new THREE.Vector3(p.x,0,p.z);cam.position.copy(D.cam0).add(rp);ctl.target.copy(D.tg0).add(rp);
+ if(t>=PH[4]){rig.position.set(0,0,0);rig.rotation.set(0,0,0);rig.updateMatrixWorld(true);for(const o of D.att)s.attach(o);cam.position.copy(D.cam0);ctl.target.copy(D.tg0);const done=D.done;drv=null;sync(null);done()}}
+// ===== снимок: текущий вид + логотип QTime + www.q-time.es =====
+let logo=null;
+view.snapshot=async()=>{if(!logo)logo=await new Promise(res=>{const i=new Image();i.onload=()=>res(i);i.onerror=()=>res(null);i.src='m/qtime.png'});
+ const hv=holdG.visible,sv=selBox.visible;holdG.visible=false;selBox.visible=false;r.render(s,cam);
+ const W=r.domElement.width,H=r.domElement.height,cv=document.createElement('canvas');cv.width=W;cv.height=H;const g=cv.getContext('2d');g.drawImage(r.domElement,0,0);holdG.visible=hv;selBox.visible=sv;
+ const m=Math.round(Math.min(W,H)*.035);if(logo){const lw=Math.min(W*.26,H*.5),lh=lw*logo.height/logo.width;g.drawImage(logo,m,H-m-lh,lw,lh)}
+ const fs=Math.round(Math.max(14,Math.min(W,H)*.045));g.font=`700 ${fs}px system-ui,sans-serif`;g.textAlign='right';g.textBaseline='bottom';g.shadowColor='rgba(0,0,0,.55)';g.shadowBlur=fs*.4;g.fillStyle='#fff';g.fillText('www.q-time.es',W-m,H-m);
+ return await new Promise(res=>cv.toBlob(res,'image/jpeg',.9))};
 let last=performance.now();
 r.setAnimationLoop(()=>{const n=performance.now(),dt=Math.min((n-last)/1000,.1);last=n;
  if(dT!==dGoal){dT=dGoal>dT?Math.min(dT+dt/2.2,1):Math.max(dT-dt/2.2,0);for(const f of DR)f(dT)}
  robots.update(dt);
- for(const e of G.values())if(e.target&&!robots.busy(e.grp))e.grp.position.lerp(e.target,Math.min(1,dt*10));
+ if(drv)driveStep(dt);else for(const e of G.values())if(e.target&&!robots.busy(e.grp))e.grp.position.lerp(e.target,Math.min(1,dt*10));
  if(selBox.visible){const it=selBox.userData.it,e=G.get(it.id);if(e){const pulse=stepF?1+.04*Math.sin(n/160):1;const d=api.dims(it);const h=new THREE.Vector3(d.du/200+.01,d.dw/200+.01,d.dv/200+.01);h.multiplyScalar(pulse);selBox.box.set(e.grp.position.clone().sub(h),e.grp.position.clone().add(h))}}
  ringMat.emissiveIntensity=ringsOn?1.2+Math.sin(n/250)*.8:0;
  if(camTw){camTw.k=Math.min(camTw.k+dt/1.2,1);const e=camTw.k*camTw.k*(3-2*camTw.k);ctl.target.lerpVectors(camTw.tf,camTw.tt,e);const to=ctl.target.clone().add(new THREE.Vector3().setFromSpherical(new THREE.Spherical(camTw.rad,camTw.phi,camTw.th)));cam.position.lerpVectors(camTw.from,to,e);if(camTw.k>=1)camTw=null}

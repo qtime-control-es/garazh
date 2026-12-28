@@ -17,6 +17,7 @@ export const VEHICLES={
   axle:{emptyF:1250,emptyR:850,maxF:1850,maxR:2100},
   // 3D: модель, длина машины, где в сцене перегородка, пол и оси (м)
   model:'m/van.glb',length:6.2,
+  arUsdz:'van_ar.usdz',arGlb:'van_ar.glb', // AR: пустая машина 1:1 (iPhone / Android)
   scene:{x0:.67,y0:.559,xf:2.235,xr:-2.08},
   // Двери в координатах модели (длина = 1): петли и углы открытия
   doors:{

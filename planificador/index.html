@@ -29,7 +29,8 @@ canvas{display:block;width:100%;height:100%;touch-action:none}
 #toast span{flex:1}
 #stepbar{position:absolute;left:8px;right:8px;bottom:12px;display:none;flex-direction:column;gap:8px;background:#fff;border-radius:16px;padding:12px;box-shadow:0 6px 20px rgba(0,0,0,.22)}
 #stepbar .row{display:flex;gap:8px}#stepbar .row button{flex:1}
-#steptxt{font-size:16px;font-weight:600}
+#steptxt,#drivetxt{font-size:16px;font-weight:600}
+#drivebar{position:absolute;left:8px;right:8px;bottom:12px;display:none;flex-direction:column;gap:8px;background:#fff;border-radius:16px;padding:12px;box-shadow:0 6px 20px rgba(0,0,0,.22)}#drivebar .row{display:flex;gap:8px}#drivebar .row button{flex:1}
 #load{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--bg);color:#fff;gap:12px;z-index:5;text-align:center;padding:20px;transition:opacity .4s}
 #bar{width:min(300px,70%);height:6px;border-radius:3px;background:#24395a;overflow:hidden}#bar i{display:block;height:100%;width:0;background:var(--teal2)}
 .b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 14px;border:0;border-radius:14px;background:#eaf1f4;font-weight:700;font-size:16px;text-align:center;line-height:1.15}
@@ -90,6 +91,7 @@ select{font:700 17px system-ui;min-height:48px;border:1px solid var(--line);bord
   <button id="hint1" hidden data-t="hint1">Toca una cosa: se carga sola en la furgoneta</button>
   <div id="toast" role="status"><span id="toasttxt"></span><button class="b dark" id="toastbtn"><i>✎</i><span data-t="change">Cambiar</span></button></div>
   <div id="stepbar"><div id="steptxt" role="status"></div><div class="row"><button class="b" id="sPrev"><i>←</i><span data-t="prev">Atrás</span></button><button class="b teal" id="sNext"><span data-t="next">Siguiente</span><i>→</i></button><button class="b" id="sEnd"><i>✕</i><span data-t="close">Cerrar</span></button></div></div>
+  <div id="drivebar"><div id="drivetxt" role="status"></div><div class="row"><button class="b teal" id="dReset"><i>↶</i><span data-t="reset">Dejar como estaba</span></button><button class="b" id="dClose"><i>✕</i><span data-t="close">Cerrar</span></button></div></div>
   <div id="load"><div id="loadtxt" data-t="loading">Cargando 3D…</div><div id="bar"><i></i></div><div id="pct" style="opacity:.7;font-size:14px"></div></div>
  </div>
  <div id="panel">
@@ -124,6 +126,7 @@ select{font:700 17px system-ui;min-height:48px;border:1px solid var(--line);bord
   <button class="b" data-a="right"><i>→</i><span data-t="right">Derecha</span></button>
   <button class="b" data-a="up"><i>⇡</i><span data-t="onTop">Encima</span></button>
   <button class="b" data-a="entry"><i>🚪</i><span data-t="entry">Cómo meterlo</span></button>
+  <button class="b" data-a="strap" id="strapBtn" aria-pressed="false"><i>🪢</i><span data-t="strap">Atar con correa</span></button>
   <button class="b red" data-a="del"><i>✕</i><span data-t="del">Quitar</span></button>
  </div>
  <div id="itemmsg" role="status"></div>
@@ -157,6 +160,9 @@ select{font:700 17px system-ui;min-height:48px;border:1px solid var(--line);bord
   <button class="b" id="mic"><i>🎤</i><span id="micTxt">Hablar</span></button>
   <button class="b" id="bSound" aria-pressed="false"><i id="sndIcon">🔇</i><span id="sndTxt">Sonido</span></button>
   <button class="b" id="bShare"><i>🔗</i><span data-t="share">Guardar / Compartir</span></button>
+  <button class="b" id="bDrive"><i>🚐</i><span data-t="drive">¡Vamos!</span></button>
+  <button class="b" id="bShot"><i>📷</i><span data-t="shot">Foto</span></button>
+  <button class="b" id="bAR" hidden><i>📱</i><span data-t="ar">La Master en tu calle</span></button>
  </div>
  <div id="tripsBox" hidden><div class="sec" data-t="trips">Viajes</div><div class="langs" id="tripBtns"></div></div>
  <div id="shareBox" hidden><input id="shareUrl" readonly aria-label="link" style="width:100%;font-size:15px;padding:10px;border:1px solid var(--line);border-radius:10px;margin-top:10px"><div id="shareMsg" class="note" style="margin-top:4px"></div></div>
@@ -178,8 +184,26 @@ select{font:700 17px system-ui;min-height:48px;border:1px solid var(--line);bord
  <div class="langs"><button class="b red" id="cfYes"><i>🗑</i><span data-t="clearYes">Sí, vaciar</span></button><button class="b" data-close><i>✕</i><span data-t="no">No</span></button></div>
 </div></div>
 
+<div class="sheet" id="shAR" role="dialog" aria-modal="true" aria-labelledby="arTitle"><div>
+ <header><h3 id="arTitle" data-t="arHint">Apunta el móvil a un suelo plano. Hace falta luz de día.</h3></header>
+ <div class="langs"><button class="b teal" id="arGo"><i>📷</i><span data-t="arGo">Abrir cámara</span></button><button class="b" data-close><i>✕</i><span data-t="close">Cerrar</span></button></div>
+</div></div>
+
+<div class="sheet" id="shReady" role="alertdialog" aria-modal="true" aria-labelledby="rdTitle"><div>
+ <header><h3 id="rdTitle" data-t="ready">¡Todo listo! ¿Reservamos la Master?</h3></header>
+ <p id="rdCount" style="font-size:17px;margin:0 0 12px"></p>
+ <div class="langs"><a class="b teal" id="rdBook" href="https://q-time.es/#inquiry" style="text-decoration:none"><i>📅</i><span data-t="bookShort">Reservar</span></a><button class="b" id="rdStay"><i>✋</i><span data-t="stay">Quedarme</span></button></div>
+</div></div>
+
+<div class="sheet" id="shShot" role="dialog" aria-modal="true" aria-labelledby="shotTitle"><div>
+ <header><h3 id="shotTitle" data-t="shot">Foto</h3><button class="b" data-close><i>✕</i><span data-t="close">Cerrar</span></button></header>
+ <img id="shotImg" alt="" style="width:100%;border-radius:12px;display:block">
+ <div class="langs" style="margin-top:10px"><button class="b teal" id="shotShare"><i>📤</i><span data-t="shotShare">Compartir</span></button><a class="b" id="shotSave" download="qtime-master.jpg" style="text-decoration:none"><i>💾</i><span data-t="shotSave">Guardar</span></a></div>
+ <p class="note" data-t="shotHint">En iPhone: mantén pulsada la foto para guardarla.</p>
+</div></div>
+
 <script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
-<script type="module" src="./app.js?v=2"></script>
+<script type="module" src="./app.js?v=3"></script>
 <script nomodule>document.getElementById('loadtxt').textContent='Navegador no compatible / Browser not supported';</script>
 </body>
 </html>
