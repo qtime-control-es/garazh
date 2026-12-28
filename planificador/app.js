@@ -1,5 +1,5 @@
 // Planificador de carga (QTime). Todo en el navegador: no se envía ni se guarda nada en servidores.
-import {VEHICLES,DEFAULT_VEHICLE} from './vehicles.js?v=2';
+import {VEHICLES,DEFAULT_VEHICLE} from './vehicles.js?v=3';
 const $=id=>document.getElementById(id);
 
 // ===== Furgoneta: todo sale de vehicles.js =====
