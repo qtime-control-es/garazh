@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset=utf-8></head><body>
+<script type=importmap>{"imports":{"three":"./three/build/three.module.js","three/addons/":"./three/examples/jsm/"}}</script>
+<script type=module>
+import * as THREE from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';import {GLTFExporter} from 'three/addons/exporters/GLTFExporter.js';import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+function tex(w,h,draw,rep){const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.wrapS=t.wrapT=THREE.RepeatWrapping;if(rep)t.repeat.set(...rep);return t}
+function noise(g,w,h,a){for(let i=0;i<w*h/6;i++){g.fillStyle=`rgba(${rnd()<.5?0:255},${rnd()<.5?0:255},0,${a*rnd()})`;g.fillRect(rnd()*w,rnd()*h,2,2)}}
+const cardTex=tex(512,512,(g,w,h)=>{g.fillStyle='#b88a56';g.fillRect(0,0,w,h);noise(g,w,h,.08);g.strokeStyle='rgba(90,60,30,.12)';for(let y=0;y<h;y+=6){g.beginPath();g.moveTo(0,y);g.lineTo(w,y);g.stroke()}
+ g.fillStyle='rgba(150,110,60,.85)';g.fillRect(w*.44,0,w*.12,h);g.fillStyle='rgba(255,255,255,.12)';g.fillRect(w*.45,0,w*.02,h)});
+const card=new THREE.MeshStandardMaterial({map:cardTex,roughness:.9,name:'card'});
+const oakTex=tex(1024,256,(g,w,h)=>{g.fillStyle='#c9a06a';g.fillRect(0,0,w,h);for(let i=0;i<70;i++){g.strokeStyle=`rgba(120,80,40,${.05+rnd()*.12})`;g.lineWidth=1+rnd()*3;g.beginPath();const y=rnd()*h;g.moveTo(0,y);for(let x=0;x<=w;x+=64)g.lineTo(x,y+Math.sin(x*.01+i)*6*rnd());g.stroke()}});
+const oak=new THREE.MeshStandardMaterial({map:oakTex,roughness:.6,name:'oak'}),white=new THREE.MeshStandardMaterial({color:0xf1f0ec,roughness:.45,name:'laminate'}),edge=new THREE.MeshStandardMaterial({color:0xd8cdb8,roughness:.8,name:'chip'});
+const out={};const ex=new GLTFExporter();
+async function save(n,obj){const root=new THREE.Group();const w=new THREE.Group();w.rotation.y=Math.PI/2;w.add(obj);root.add(w);root.updateMatrixWorld(true);
+ const b=await ex.parseAsync(root,{binary:true});let s='';const u=new Uint8Array(b);for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode.apply(null,u.subarray(i,i+32768));out[n]=btoa(s)}
+function box(w,h,d,m,x,y,z){const me=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);me.position.set(x,y,z);return me}
+// 1 палета с коробками в плёнке (длинная сторона вдоль X)
+{const ld=new GLTFLoader();ld.setMeshoptDecoder(MeshoptDecoder);const p=(await ld.loadAsync('pallet.glb')).scene;p.rotation.y=-Math.PI/2;const pg=new THREE.Group();pg.add(p);pg.updateMatrixWorld(true);
+ let bb=new THREE.Box3().setFromObject(pg),sz=bb.getSize(new THREE.Vector3());pg.scale.set(1.2/sz.x,.144/sz.y,.8/sz.z);pg.updateMatrixWorld(true);bb=new THREE.Box3().setFromObject(pg);pg.position.set(-(bb.min.x+bb.max.x)/2,-bb.min.y,-(bb.min.z+bb.max.z)/2);
+ const g=new THREE.Group();g.add(pg);for(let l=0;l<3;l++)for(let i=0;i<3;i++)for(let j=0;j<2;j++)g.add(box(.395,.295,.395,card,-.4+i*.4,.144+.15+l*.3,-.2+j*.4));
+ const fT=tex(512,512,(g,w,h)=>{g.fillStyle='rgba(235,242,248,1)';g.fillRect(0,0,w,h);for(let i=0;i<60;i++){g.strokeStyle=`rgba(255,255,255,${.3+rnd()*.5})`;g.lineWidth=1+rnd()*4;const y=rnd()*h*1.4-h*.2;g.beginPath();g.moveTo(0,y);g.lineTo(w,y-h*.25);g.stroke()}for(let i=0;i<25;i++){g.strokeStyle='rgba(170,185,200,.5)';g.lineWidth=1;const y=rnd()*h*1.4-h*.2;g.beginPath();g.moveTo(0,y);g.lineTo(w,y-h*.25);g.stroke()}});
+ const film=new THREE.MeshPhysicalMaterial({map:fT,color:0xffffff,transparent:true,opacity:.42,roughness:.12,metalness:0,name:'film',depthWrite:false});g.add(box(1.212,.91,.812,film,0,.144+.45,0));await save('palletload',g)}
+// 2 пачка щитов разобранной мебели
+{const g=new THREE.Group();const L=[[2.0,.58,white],[2.0,.58,white],[1.8,.45,oak],[1.6,.58,white],[1.6,.45,oak],[1.2,.4,white],[1.2,.4,white],[0.9,.55,oak],[0.8,.4,white],[0.6,.35,oak]];let y=0;
+ L.forEach(([l,w,m],i)=>{const t=.018;const me=new THREE.Mesh(new THREE.BoxGeometry(l,t,w),[edge,edge,m,m,edge,edge]);me.position.set(-1+l/2+(rnd()-.5)*.04,y+t/2,(rnd()-.5)*.05+(.58-w)/2*(i%2?1:-1)*.3);g.add(me);y+=t+.001});
+ g.add(box(.05,.004,.62,new THREE.MeshStandardMaterial({color:0x333333,name:'strap'}),-.5,y+.002,0));g.add(box(.05,.004,.62,new THREE.MeshStandardMaterial({color:0x333333,name:'strap2'}),.5,y+.002,0));await save('panels',g)}
+// 3 плоская коробка с мебелью
+{const g=new THREE.Group();g.add(box(2.0,.12,.6,card,0,.06,0));await save('flatbox',g)}
+// 4 колёса 225/65 R16 стопкой
+{const g=new THREE.Group();const tread=tex(512,256,(g2,w,h)=>{g2.fillStyle='#1d1e20';g2.fillRect(0,0,w,h);g2.fillStyle='#0c0c0d';for(let x=0;x<w;x+=32){g2.fillRect(x,h*.38,14,h*.24)}for(const y of [.4,.6])g2.fillRect(0,h*y-3,w,6)},[24,1]);
+ const rub=new THREE.MeshStandardMaterial({map:tread,roughness:.85,name:'rubber'}),alu=new THREE.MeshStandardMaterial({color:0xc4c8cc,metalness:.85,roughness:.3,name:'alloy'});
+ const P=[[.205,-.098],[.27,-.11],[.33,-.108],[.348,-.085],[.352,0],[.348,.085],[.33,.108],[.27,.11],[.205,.098]].map(([r,y])=>new THREE.Vector2(r,y));
+ const tg=new THREE.LatheGeometry(P,64);
+ const s=new THREE.Shape();s.absarc(0,0,.205,0,Math.PI*2);for(let k=0;k<5;k++){const a=k*Math.PI*2/5,h=new THREE.Path();h.absellipse(Math.cos(a)*.13,Math.sin(a)*.13,.045,.045,0,Math.PI*2);s.holes.push(h)}const hub=new THREE.Path();hub.absarc(0,0,.03,0,Math.PI*2);s.holes.push(hub);
+ const face=new THREE.ExtrudeGeometry(s,{depth:.012,bevelEnabled:false,curveSegments:32});face.rotateX(-Math.PI/2);
+ for(let i=0;i<4;i++){const y=.112+i*.224;const t=new THREE.Mesh(tg,rub);t.position.y=y;g.add(t);const f=new THREE.Mesh(face,alu);f.position.y=y+.06;g.add(f);
+  const bar=new THREE.Mesh(new THREE.CylinderGeometry(.205,.205,.2,48,1,true),alu);bar.position.y=y;g.add(bar)}
+ await save('tires',g)}
+window.out=out;window.done=1;
+</script></body></html>
