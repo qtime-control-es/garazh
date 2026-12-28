@@ -1,5 +1,5 @@
 // Офлайн для страницы «Фургон 3D»: всё, что загрузилось один раз, берётся из кэша
-const C='furgon-v1';
+const C='furgon-v2';
 const SHELL=['./','./index.html','./lib/three.module.js','./lib/GLTFLoader.js','./lib/OrbitControls.js','./lib/meshopt_decoder.module.js','./lib/utils/BufferGeometryUtils.js',
  './models/house.glb','./models/house2.glb','./models/house3.glb','./models/palm.glb','./models/bench.glb','./models/lamp.glb','./models/fence.glb','./models/bush.glb'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
