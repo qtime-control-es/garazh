@@ -43,7 +43,10 @@ function nextFor(code){
 }
 
 /* ---- карточка детали (п.4) ---- */
+/* новые детали модели, у которых код в программе прежний (код постоянный) */
+var ALIAS={fara_pered_lev:"fara_lev",fara_pered_prav:"fara_prav"};
 function card(box,code){
+ code=ALIAS[code]||code;
  box.append(el("div","g","История замен"));
  var h=history(code),c=el("div","cat");
  if(!h.length)c.append(el("div","cm","Пока нет записей."));
