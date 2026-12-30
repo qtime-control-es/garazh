@@ -50,7 +50,7 @@ header p{margin:2px 0 0;color:var(--mut);font-size:14px}
 #list input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;color:var(--ink);background:#0d2140;border:1px solid #2c5288;border-radius:10px;min-height:44px;padding:0 12px}
 #list .g{color:var(--acc);font-size:13px;margin:12px 0 4px}
 #list .it{display:block;width:100%;text-align:left;background:transparent;border-color:transparent;font-size:15px;padding:0 8px}
-#list .it:hover{background:#163058}
+#list .it:hover{background:#163058}#list .un{display:block;width:100%;text-align:left;background:transparent;border-color:transparent;font-size:15px;font-weight:600;padding:0 8px;min-height:40px}#list .un:hover{background:#163058}#list .ub{margin-left:12px;border-left:1px solid #23406b}
 @media (max-width:640px){#list{top:12px;left:12px;right:12px;width:auto;max-height:calc(100% - 200px - env(safe-area-inset-bottom))}}
 #bar{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(880px,calc(100% - 24px));background:var(--pan);border:1px solid #23406b;border-radius:16px;padding:10px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;backdrop-filter:blur(6px)}
 button{font:inherit;font-size:15px;color:var(--ink);background:#163058;border:1px solid #2c5288;border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer}
@@ -110,7 +110,7 @@ body.sheet header,body.sheet #bar{display:none}
 #load{position:fixed;inset:0;display:grid;place-items:center;color:var(--mut);font-size:15px;pointer-events:none}
 </style></head><body>
 <canvas id="c"></canvas>
-<header><h1>Master: разлёт на детали</h1><p>Кузов, навесное и ходовая. Двигатель и КПП — позже. Крутите пальцем, нажмите на деталь.</p></header>
+<header><h1>Master: разлёт на детали</h1><p>Кузов, навесное, ходовая и салон. Двигатель и КПП — позже. Крутите пальцем, нажмите на деталь.</p></header>
 <div id="info"></div>
 <div id="list"></div>
 <div id="load">Загрузка модели…</div>
@@ -122,4 +122,4 @@ body.sheet header,body.sheet #bar{display:none}
 <button id="ls">Детали</button>
 <button id="rs">↺</button>
 </div>
-<script>addEventListener("error",e=>{const l=document.getElementById("load");if(l)l.textContent="Ошибка: "+e.message})</script><script src="loader.js?v=53"></script><script src="order.js?v=50"></script><script src="qtsto.js?v=50"></script><script src="doors.js?v=52"></script><script src="sub.js?v=52"></script><script src="chassis.js?v=53"></script><script src="app.js?v=53"></script></body></html>
+<script>addEventListener("error",e=>{const l=document.getElementById("load");if(l)l.textContent="Ошибка: "+e.message})</script><script src="loader.js?v=54"></script><script src="order.js?v=50"></script><script src="qtsto.js?v=50"></script><script src="doors.js?v=52"></script><script src="sub.js?v=52"></script><script src="chassis.js?v=54"></script><script src="systems.js?v=54"></script><script src="menu.js?v=54"></script><script src="app.js?v=54"></script></body></html>
