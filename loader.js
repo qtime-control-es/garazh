@@ -1,6 +1,6 @@
 /* Лёгкая загрузка: телефон сначала грузит упрощённую модель, подробная — по кнопке. Модели кэшируются в браузере. */
 (function(){
-var V="70",CN="qt-models",LITE="models/master_lite_m.glb",FULL_M="models/master_razlet_m.glb",FULL="models/master_razlet.glb";
+var V="72",CN="qt-models",LITE="models/master_lite_m.glb",FULL_M="models/master_razlet_m.glb",FULL="models/master_razlet.glb";
 var q=location.search;
 function mb(n){return (n/1048576).toFixed(1).replace(".",",")+" МБ"}
 async function cached(url){try{if(!window.caches)return null;var c=await caches.open(CN);return await c.match(url)}catch(e){return null}}
