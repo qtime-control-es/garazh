@@ -18,7 +18,7 @@ G.slice(0,7).forEach(function(i){A(/[34R]/.test(i)?'upper':'lower','needle'+i,'i
  function S(ax,ns){A(ax,'drive',ns.split(' ').map(function(n){return n+'_'+sd}).join(' '))}
  S('diff','shrus_vnutrenniy homut_shrusa_1');S(sd+'bar','val_privoda tripod tripod_rolik_1 tripod_rolik_2 tripod_rolik_3 stopor_tripoda homut_shrusa_2');
  S(sd+'end','zvezda_shrusa homut_shrusa_3');S(sd+'cup','shrus_naruzhny homut_shrusa_4');S(sd+'mid','separator_shrusa sharik_shrusa_1 sharik_shrusa_2 sharik_shrusa_3 sharik_shrusa_4 sharik_shrusa_5 sharik_shrusa_6')});
-function entry(k){if(/^(dm_|sd_|vc_podshipnik$)/.test(k))return ['input','input'];if(/^diff_(venec|korpus|os|dyubel|fl_bolt_\d+|poluos_\w+|satellit_\d+|podkladka_\d+|shayba_\w+)$/.test(k))return ['diff','drive'];return B[k]}
+function entry(k){if(/^(dm_(?!front_|reg_|sl_|rear_)|sd_|vc_podshipnik$)/.test(k))return ['input','input'];if(/^diff_(venec|korpus|os|dyubel|fl_bolt_\d+|poluos_\w+|satellit_\d+|podkladka_\d+|shayba_\w+)$/.test(k))return ['diff','drive'];return B[k]}
 var on=false,raf=0,deg=0,last=0,gear='1',st=null,btn,gb,paused=false;
 function L(){return (window.__qt&&__qt.lr())||[]}
 function set(a){var th=a*Math.PI/180,r={input:1,release:.41,cageIn:.423};r.output=W[gear];r.drive=gear==='N'?0:-W[gear]*16/67;r.cageOut=r.output*.43;
