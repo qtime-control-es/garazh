@@ -1,6 +1,6 @@
 /* Офлайн: оболочка сайта хранится в телефоне. Модели кэширует loader.js (кэш qt-models). */
-var SH="qt-shell-51";
-var FILES=["./","index.html","loader.js","order.js","qtsto.js","doors.js","app.js","catalog.json","parts.json","manifest.webmanifest","icon-180.png","icon-512.png"];
+var SH="qt-shell-52";
+var FILES=["./","index.html","loader.js","order.js","qtsto.js","doors.js","sub.js","app.js","catalog.json","parts.json","manifest.webmanifest","icon-180.png","icon-512.png"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(SH).then(function(c){return Promise.all(FILES.map(function(f){return fetch(f,{cache:"no-cache"}).then(function(r){if(r.ok)return c.put(f,r)}).catch(function(){})}))}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf("qt-shell-")===0&&k!==SH}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
 self.addEventListener("fetch",function(e){var r=e.request;if(r.method!=="GET")return;var u=new URL(r.url);
