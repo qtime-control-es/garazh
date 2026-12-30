@@ -23,6 +23,8 @@ function setup(){
  var any=Object.values(G)[0];V3=any.position.constructor;M4=any.matrixWorld.constructor;
  if(Q.et()>0.001)return false;
  Object.keys(DEF).forEach(function(k){var d=DEF[k];if(!G[k])return;var gs=[G[k]].concat((d.with||[]).map(function(n){return G[n]}).filter(Boolean));
+  /* детали, выделенные из двери (ручки, зеркало, стёкла…), открываются вместе с ней */
+  Object.keys(G).forEach(function(n){var u=G[n].userData||{};if(u.parent===k&&gs.indexOf(G[n])<0)gs.push(G[n])});
   var b=bbox([G[k]],fr),hin;
   if(d.type==="cab")hin=[b.mx[0]-0.004,(b.mn[1]+b.mx[1])/2,d.side<0?b.mn[2]:b.mx[2]];
   else if(d.type==="rear")hin=[b.mn[0],(b.mn[1]+b.mx[1])/2,d.side<0?b.mn[2]:b.mx[2]];
