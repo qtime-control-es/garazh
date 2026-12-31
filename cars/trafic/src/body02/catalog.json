@@ -1,0 +1,7064 @@
+{
+ "bokovina_lev": {
+  "key": "bokovina_lev",
+  "title": "Боковина фургона, лев.",
+  "category": "Боковины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 1,
+  "global_num": 1,
+  "origin_mm": [
+   -1011,
+   1086.5,
+   -889.0209006215014
+  ],
+  "bbox": [
+   -2435.999993,
+   253.999989,
+   -970.242101,
+   413.999993,
+   1919.000011,
+   -807.7997
+  ],
+  "triangles": 21348,
+  "pieces": 1,
+  "path": "Fit/001_bokovina_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "styk_boka_lev": {
+  "key": "styk_boka_lev",
+  "title": "Стык наружных панелей левого борта",
+  "category": "Боковины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 2,
+  "global_num": 2,
+  "origin_mm": [
+   -887.0008763433259,
+   1082.722871352244,
+   -906.5454999524574
+  ],
+  "bbox": [
+   -908.399986,
+   448.000005,
+   -966.55545,
+   -875.239262,
+   1905.727811,
+   -846.53555
+  ],
+  "triangles": 984,
+  "pieces": 1,
+  "path": "Fit/002_styk_boka_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "karkas_vnutr_lev": {
+  "key": "karkas_vnutr_lev",
+  "title": "Внутренняя штамповка борта, лев.",
+  "category": "Усилители",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 3,
+  "global_num": 3,
+  "origin_mm": [
+   -1024.5,
+   1207,
+   -826.5000000000001
+  ],
+  "bbox": [
+   -2469.999986,
+   519.999977,
+   -858.000027,
+   420.999986,
+   1841.999986,
+   -795.737184
+  ],
+  "triangles": 11980,
+  "pieces": 1,
+  "path": "Fit/003_karkas_vnutr_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "stoika_c_lev": {
+  "key": "stoika_c_lev",
+  "title": "Стойка C, лев.",
+  "category": "Стойки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 4,
+  "global_num": 4,
+  "origin_mm": [
+   -744,
+   1216,
+   -838.1893701508429
+  ],
+  "bbox": [
+   -809,
+   520.000011,
+   -926.23971,
+   -679,
+   1911.999989,
+   -750.13903
+  ],
+  "triangles": 2008,
+  "pieces": 1,
+  "path": "Fit/004_stoika_c_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "stoika_d_lev": {
+  "key": "stoika_d_lev",
+  "title": "Стойка D, лев.",
+  "category": "Стойки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 5,
+  "global_num": 5,
+  "origin_mm": [
+   -2415,
+   1216,
+   -826.1393012016064
+  ],
+  "bbox": [
+   -2480.499998,
+   520.000011,
+   -915.943368,
+   -2349.500002,
+   1911.999989,
+   -736.335234
+  ],
+  "triangles": 2568,
+  "pieces": 1,
+  "path": "Fit/005_stoika_d_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "stoika_b_lev": {
+  "key": "stoika_b_lev",
+  "title": "Стойка B, лев.",
+  "category": "Стойки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 6,
+  "global_num": 6,
+  "origin_mm": [
+   527.5,
+   1086,
+   -854.6027227293356
+  ],
+  "bbox": [
+   394.999998,
+   253.999964,
+   -965.086006,
+   660.000002,
+   1918.000036,
+   -744.119439
+  ],
+  "triangles": 4584,
+  "pieces": 1,
+  "path": "Fit/006_stoika_b_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "usil_b_lev": {
+  "key": "usil_b_lev",
+  "title": "Усилитель стойки B, лев.",
+  "category": "Усилители",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 7,
+  "global_num": 7,
+  "origin_mm": [
+   456,
+   1124,
+   -790.4860982518833
+  ],
+  "bbox": [
+   313.999999,
+   355.000006,
+   -849.999998,
+   598.000001,
+   1892.999994,
+   -730.972199
+  ],
+  "triangles": 2930,
+  "pieces": 1,
+  "path": "Fit/007_usil_b_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_kabiny_lev": {
+  "key": "porog_kabiny_lev",
+  "title": "Наружный порог кабины, лев.",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 8,
+  "global_num": 8,
+  "origin_mm": [
+   871.4850000000001,
+   308.5,
+   -908.5
+  ],
+  "bbox": [
+   404.99999,
+   243.800002,
+   -898,
+   1344.999992,
+   364.200002,
+   -805.000005
+  ],
+  "triangles": 622,
+  "pieces": 1,
+  "path": "Fit/008_porog_kabiny_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_bok_lev": {
+  "key": "porog_bok_lev",
+  "title": "Наружный порог грузового отсека, лев.",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 9,
+  "global_num": 9,
+  "origin_mm": [
+   -438.77549999999997,
+   304.5,
+   -900
+  ],
+  "bbox": [
+   -1313.000042,
+   243.799999,
+   -898,
+   405.000012,
+   364.199999,
+   -836.999998
+  ],
+  "triangles": 204,
+  "pieces": 1,
+  "path": "Fit/009_porog_bok_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "ramka_pered_lev": {
+  "key": "ramka_pered_lev",
+  "title": "Отбортовка дверного проёма, лев.",
+  "category": "Стойки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 10,
+  "global_num": 10,
+  "origin_mm": [
+   988.0485,
+   1089.4895000000001,
+   -828.021496407007
+  ],
+  "bbox": [
+   432.09701,
+   282.000017,
+   -920.382283,
+   1543.99999,
+   1896.978983,
+   -735.632969
+  ],
+  "triangles": 11232,
+  "pieces": 1,
+  "path": "Fit/010_ramka_pered_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "bokovina_prav": {
+  "key": "bokovina_prav",
+  "title": "Боковина фургона, прав.",
+  "category": "Боковины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 11,
+  "global_num": 11,
+  "origin_mm": [
+   -1011,
+   1086.5,
+   889.0209006215014
+  ],
+  "bbox": [
+   -2435.999993,
+   253.999989,
+   807.7997,
+   413.999993,
+   1919.000011,
+   970.242101
+  ],
+  "triangles": 14646,
+  "pieces": 1,
+  "path": "Fit/011_bokovina_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "karkas_vnutr_prav": {
+  "key": "karkas_vnutr_prav",
+  "title": "Внутренняя штамповка борта, прав.",
+  "category": "Усилители",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 12,
+  "global_num": 12,
+  "origin_mm": [
+   -1028.5,
+   1207,
+   826.5000000000001
+  ],
+  "bbox": [
+   -2470.000001,
+   519.999977,
+   795.843107,
+   413.000001,
+   1841.999986,
+   858.000001
+  ],
+  "triangles": 12100,
+  "pieces": 1,
+  "path": "Fit/012_karkas_vnutr_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "stoika_c_prav": {
+  "key": "stoika_c_prav",
+  "title": "Стойка C, прав.",
+  "category": "Стойки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 13,
+  "global_num": 13,
+  "origin_mm": [
+   -727,
+   1216,
+   838.1893701508402
+  ],
+  "bbox": [
+   -792,
+   520.000011,
+   750.13903,
+   -661.999994,
+   1911.999989,
+   926.23971
+  ],
+  "triangles": 3060,
+  "pieces": 1,
+  "path": "Fit/013_stoika_c_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "stoika_d_prav": {
+  "key": "stoika_d_prav",
+  "title": "Стойка D, прав.",
+  "category": "Стойки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 14,
+  "global_num": 14,
+  "origin_mm": [
+   -2415,
+   1216,
+   826.1393012016064
+  ],
+  "bbox": [
+   -2480.499998,
+   520.000011,
+   736.335234,
+   -2349.500002,
+   1911.999989,
+   915.943368
+  ],
+  "triangles": 2566,
+  "pieces": 1,
+  "path": "Fit/014_stoika_d_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "ramka_sd": {
+  "key": "ramka_sd",
+  "title": "Обвязка сдвижного проёма",
+  "category": "Боковины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 15,
+  "global_num": 15,
+  "origin_mm": [
+   -248,
+   1137.5,
+   813.9031986028789
+  ],
+  "bbox": [
+   -921.999979,
+   358.000023,
+   729.470459,
+   425.999979,
+   1916.999977,
+   898.335938
+  ],
+  "triangles": 7284,
+  "pieces": 1,
+  "path": "Fit/015_ramka_sd_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "stoika_b_prav": {
+  "key": "stoika_b_prav",
+  "title": "Стойка B, прав.",
+  "category": "Стойки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 16,
+  "global_num": 16,
+  "origin_mm": [
+   527.5,
+   1086,
+   854.6027227293356
+  ],
+  "bbox": [
+   394.999986,
+   253.999964,
+   744.119439,
+   660.000002,
+   1918.000036,
+   965.086006
+  ],
+  "triangles": 5052,
+  "pieces": 1,
+  "path": "Fit/016_stoika_b_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "usil_b_prav": {
+  "key": "usil_b_prav",
+  "title": "Усилитель стойки B, прав.",
+  "category": "Усилители",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 17,
+  "global_num": 17,
+  "origin_mm": [
+   456,
+   1124,
+   790.4860982518833
+  ],
+  "bbox": [
+   313.770592,
+   355.000006,
+   730.972199,
+   598.000001,
+   1892.999994,
+   849.999998
+  ],
+  "triangles": 2952,
+  "pieces": 1,
+  "path": "Fit/017_usil_b_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_kabiny_prav": {
+  "key": "porog_kabiny_prav",
+  "title": "Наружный порог кабины, прав.",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 18,
+  "global_num": 18,
+  "origin_mm": [
+   871.4850000000001,
+   308.5,
+   908.5
+  ],
+  "bbox": [
+   404.99999,
+   243.800002,
+   805.000005,
+   1344.999992,
+   364.200002,
+   898
+  ],
+  "triangles": 624,
+  "pieces": 1,
+  "path": "Fit/018_porog_kabiny_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_bok_prav": {
+  "key": "porog_bok_prav",
+  "title": "Наружный порог грузового отсека, прав.",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 19,
+  "global_num": 19,
+  "origin_mm": [
+   -438.77549999999997,
+   304.5,
+   900
+  ],
+  "bbox": [
+   -1313.000042,
+   243.799999,
+   836.999998,
+   405.000012,
+   364.199999,
+   898
+  ],
+  "triangles": 378,
+  "pieces": 1,
+  "path": "Fit/019_porog_bok_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "ramka_pered_prav": {
+  "key": "ramka_pered_prav",
+  "title": "Отбортовка дверного проёма, прав.",
+  "category": "Стойки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 20,
+  "global_num": 20,
+  "origin_mm": [
+   988.0485,
+   1089.4895000000001,
+   828.021496407007
+  ],
+  "bbox": [
+   432.09701,
+   282.000017,
+   735.632969,
+   1543.99999,
+   1896.978983,
+   920.382283
+  ],
+  "triangles": 11248,
+  "pieces": 1,
+  "path": "Fit/020_ramka_pered_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "krysha": {
+  "key": "krysha",
+  "title": "Крыша H1 с продольными выштамповками",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 21,
+  "global_num": 21,
+  "origin_mm": [
+   -752,
+   1918,
+   0
+  ],
+  "bbox": [
+   -2532.000008,
+   1868.999998,
+   -836.000021,
+   1027.569603,
+   1967.000002,
+   836.000021
+  ],
+  "triangles": 18466,
+  "pieces": 1,
+  "path": "Fit/021_krysha_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "duga_kr_1": {
+  "key": "duga_kr_1",
+  "title": "Поперечина крыши № 1",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 22,
+  "global_num": 22,
+  "origin_mm": [
+   -2075,
+   1940.5,
+   0
+  ],
+  "bbox": [
+   -2119.000006,
+   1930.981424,
+   -770.892246,
+   -2030.999994,
+   1950.972209,
+   770.892246
+  ],
+  "triangles": 1412,
+  "pieces": 1,
+  "path": "Fit/022_duga_kr_1_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "duga_kr_2": {
+  "key": "duga_kr_2",
+  "title": "Поперечина крыши № 2",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 23,
+  "global_num": 23,
+  "origin_mm": [
+   -1390,
+   1940.5,
+   0
+  ],
+  "bbox": [
+   -1434.000006,
+   1930.981424,
+   -770.892246,
+   -1345.999997,
+   1950.972209,
+   770.892246
+  ],
+  "triangles": 1416,
+  "pieces": 1,
+  "path": "Fit/023_duga_kr_2_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "duga_kr_3": {
+  "key": "duga_kr_3",
+  "title": "Поперечина крыши № 3",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 24,
+  "global_num": 24,
+  "origin_mm": [
+   -685,
+   1940.5,
+   0
+  ],
+  "bbox": [
+   -729.000006,
+   1930.981424,
+   -770.892246,
+   -640.999994,
+   1950.972209,
+   770.892246
+  ],
+  "triangles": 1392,
+  "pieces": 1,
+  "path": "Fit/024_duga_kr_3_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "duga_kr_4": {
+  "key": "duga_kr_4",
+  "title": "Поперечина крыши № 4",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 25,
+  "global_num": 25,
+  "origin_mm": [
+   15.000000000000002,
+   1940.5,
+   0
+  ],
+  "bbox": [
+   -29.000006,
+   1930.981424,
+   -770.892246,
+   59.000006,
+   1950.972209,
+   770.892246
+  ],
+  "triangles": 1388,
+  "pieces": 1,
+  "path": "Fit/025_duga_kr_4_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "duga_kr_5": {
+  "key": "duga_kr_5",
+  "title": "Поперечина крыши № 5",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 26,
+  "global_num": 26,
+  "origin_mm": [
+   572,
+   1937.5,
+   0
+  ],
+  "bbox": [
+   528,
+   1930.981424,
+   -770.892246,
+   616,
+   1945,
+   770.892246
+  ],
+  "triangles": 576,
+  "pieces": 1,
+  "path": "Fit/026_duga_kr_5_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "verh_stekla": {
+  "key": "verh_stekla",
+  "title": "Лобовая поперечина",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 27,
+  "global_num": 27,
+  "origin_mm": [
+   963.0211664000001,
+   1881.7990288000003,
+   0
+  ],
+  "bbox": [
+   880.067196,
+   1828.816817,
+   -782.435359,
+   1058.520287,
+   1936.761812,
+   782.435359
+  ],
+  "triangles": 2652,
+  "pieces": 1,
+  "path": "Fit/027_verh_stekla_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "stoika_a_lev": {
+  "key": "stoika_a_lev",
+  "title": "Стойка A, лев.",
+  "category": "Стойки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 28,
+  "global_num": 28,
+  "origin_mm": [
+   1018.9,
+   1634.2,
+   -805.8948025103072
+  ],
+  "bbox": [
+   378.999982,
+   1312.399991,
+   -895.489575,
+   1658.800018,
+   1956.000009,
+   -716.000005
+  ],
+  "triangles": 2194,
+  "pieces": 1,
+  "path": "Fit/028_stoika_a_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "bok_schita_lev": {
+  "key": "bok_schita_lev",
+  "title": "Опора передней стойки, лев.",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 29,
+  "global_num": 29,
+  "origin_mm": [
+   1693.5,
+   1089,
+   -799.0061583046015
+  ],
+  "bbox": [
+   1523.999998,
+   716.000006,
+   -839.999998,
+   1863.000002,
+   1461.999994,
+   -758.012318
+  ],
+  "triangles": 2050,
+  "pieces": 1,
+  "path": "Fit/029_bok_schita_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "riel_kr_lev": {
+  "key": "riel_kr_lev",
+  "title": "Боковой усилитель крыши, лев.",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 30,
+  "global_num": 30,
+  "origin_mm": [
+   -806,
+   1892.5,
+   -802.3135911891479
+  ],
+  "bbox": [
+   -2474.000057,
+   1841.999998,
+   -850.000002,
+   862.000057,
+   1943.000025,
+   -754.62718
+  ],
+  "triangles": 6546,
+  "pieces": 1,
+  "path": "Fit/030_riel_kr_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "kant_kr_lev": {
+  "key": "kant_kr_lev",
+  "title": "Шов панели крыши, лев.",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 31,
+  "global_num": 31,
+  "origin_mm": [
+   -823.6860955032759,
+   1931.8544006266334,
+   -805.7833852415719
+  ],
+  "bbox": [
+   -2435.755004,
+   1919.049891,
+   -809.662775,
+   788.382813,
+   1944.65891,
+   -801.903995
+  ],
+  "triangles": 156,
+  "pieces": 1,
+  "path": "Fit/031_kant_kr_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "opora_lev_1": {
+  "key": "opora_lev_1",
+  "title": "Посадочная площадка крыши, лев. № 1",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 32,
+  "global_num": 32,
+  "origin_mm": [
+   518,
+   1959.4999999999998,
+   -707
+  ],
+  "bbox": [
+   474.999999,
+   1954,
+   -751,
+   561.000001,
+   1965,
+   -663
+  ],
+  "triangles": 260,
+  "pieces": 1,
+  "path": "Fit/032_opora_lev_1_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "opora_lev_2": {
+  "key": "opora_lev_2",
+  "title": "Посадочная площадка крыши, лев. № 2",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 33,
+  "global_num": 33,
+  "origin_mm": [
+   -726,
+   1959.4999999999998,
+   -707
+  ],
+  "bbox": [
+   -769.000001,
+   1954,
+   -751,
+   -682.999999,
+   1965,
+   -663
+  ],
+  "triangles": 260,
+  "pieces": 1,
+  "path": "Fit/033_opora_lev_2_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "opora_lev_3": {
+  "key": "opora_lev_3",
+  "title": "Посадочная площадка крыши, лев. № 3",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 34,
+  "global_num": 34,
+  "origin_mm": [
+   -2101,
+   1959.4999999999998,
+   -707
+  ],
+  "bbox": [
+   -2144.000001,
+   1954,
+   -751,
+   -2057.999999,
+   1965,
+   -663
+  ],
+  "triangles": 260,
+  "pieces": 1,
+  "path": "Fit/034_opora_lev_3_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "stoika_a_prav": {
+  "key": "stoika_a_prav",
+  "title": "Стойка A, прав.",
+  "category": "Стойки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 35,
+  "global_num": 35,
+  "origin_mm": [
+   1018.9,
+   1634.2,
+   805.8948025103072
+  ],
+  "bbox": [
+   378.999982,
+   1312.399991,
+   716.000005,
+   1658.800018,
+   1956.000009,
+   895.489592
+  ],
+  "triangles": 2352,
+  "pieces": 1,
+  "path": "Fit/035_stoika_a_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "bok_schita_prav": {
+  "key": "bok_schita_prav",
+  "title": "Опора передней стойки, прав.",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 36,
+  "global_num": 36,
+  "origin_mm": [
+   1693.5,
+   1089,
+   799.0061583046015
+  ],
+  "bbox": [
+   1523.999998,
+   716.000006,
+   758.012318,
+   1863.000002,
+   1461.999994,
+   839.999998
+  ],
+  "triangles": 2060,
+  "pieces": 1,
+  "path": "Fit/036_bok_schita_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "riel_kr_prav": {
+  "key": "riel_kr_prav",
+  "title": "Боковой усилитель крыши, прав.",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 37,
+  "global_num": 37,
+  "origin_mm": [
+   -806,
+   1892.5,
+   802.3135911891479
+  ],
+  "bbox": [
+   -2474.000057,
+   1841.999975,
+   754.62718,
+   862.000057,
+   1943.000002,
+   850.000002
+  ],
+  "triangles": 7842,
+  "pieces": 1,
+  "path": "Fit/037_riel_kr_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "kant_kr_prav": {
+  "key": "kant_kr_prav",
+  "title": "Шов панели крыши, прав.",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 38,
+  "global_num": 38,
+  "origin_mm": [
+   -823.6860955032759,
+   1931.8544006266334,
+   806.0246147584282
+  ],
+  "bbox": [
+   -2435.755004,
+   1919.049891,
+   802.145225,
+   788.382813,
+   1944.65891,
+   809.904005
+  ],
+  "triangles": 156,
+  "pieces": 1,
+  "path": "Fit/038_kant_kr_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "opora_prav_1": {
+  "key": "opora_prav_1",
+  "title": "Посадочная площадка крыши, прав. № 1",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 39,
+  "global_num": 39,
+  "origin_mm": [
+   518,
+   1959.4999999999998,
+   707
+  ],
+  "bbox": [
+   474.999999,
+   1954,
+   663,
+   561.000001,
+   1965,
+   751
+  ],
+  "triangles": 260,
+  "pieces": 1,
+  "path": "Fit/039_opora_prav_1_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "opora_prav_2": {
+  "key": "opora_prav_2",
+  "title": "Посадочная площадка крыши, прав. № 2",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 40,
+  "global_num": 40,
+  "origin_mm": [
+   -726,
+   1959.4999999999998,
+   707
+  ],
+  "bbox": [
+   -769.000001,
+   1954,
+   663,
+   -682.999999,
+   1965,
+   751
+  ],
+  "triangles": 260,
+  "pieces": 1,
+  "path": "Fit/040_opora_prav_2_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "opora_prav_3": {
+  "key": "opora_prav_3",
+  "title": "Посадочная площадка крыши, прав. № 3",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 41,
+  "global_num": 41,
+  "origin_mm": [
+   -2101,
+   1959.4999999999998,
+   707
+  ],
+  "bbox": [
+   -2144.000001,
+   1954,
+   663,
+   -2057.999999,
+   1965,
+   751
+  ],
+  "triangles": 260,
+  "pieces": 1,
+  "path": "Fit/041_opora_prav_3_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "ugolok_kr_lev": {
+  "key": "ugolok_kr_lev",
+  "title": "Угловой усилитель крыши, лев.",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 42,
+  "global_num": 42,
+  "origin_mm": [
+   882.7727999999998,
+   1889.1064268736877,
+   -690.954
+  ],
+  "bbox": [
+   795.640485,
+   1857.457306,
+   -835.999999,
+   972.825602,
+   1926.571757,
+   -545.908001
+  ],
+  "triangles": 308,
+  "pieces": 1,
+  "path": "Fit/042_ugolok_kr_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "ugolok_kr_prav": {
+  "key": "ugolok_kr_prav",
+  "title": "Угловой усилитель крыши, прав.",
+  "category": "Крыша",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 43,
+  "global_num": 43,
+  "origin_mm": [
+   882.7727999999998,
+   1889.1064268736877,
+   690.954
+  ],
+  "bbox": [
+   795.640485,
+   1857.457306,
+   545.908001,
+   972.825602,
+   1926.571757,
+   835.999999
+  ],
+  "triangles": 314,
+  "pieces": 1,
+  "path": "Fit/043_ugolok_kr_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "bok_portala_lev": {
+  "key": "bok_portala_lev",
+  "title": "Боковая панель заднего проёма, лев.",
+  "category": "Задний портал",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 44,
+  "global_num": 44,
+  "origin_mm": [
+   -2442.5,
+   1212.5,
+   -461.00000000000006
+  ],
+  "bbox": [
+   -2482,
+   546.000016,
+   -921.999988,
+   -2402.999997,
+   1847.000011,
+   -0.000012
+  ],
+  "triangles": 4010,
+  "pieces": 1,
+  "path": "Fit/044_bok_portala_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "opora_petli_lev_839": {
+  "key": "opora_petli_lev_839",
+  "title": "Закладная петли на высоте 839 мм, лев.",
+  "category": "Задний портал",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 45,
+  "global_num": 45,
+  "origin_mm": [
+   -2483,
+   837,
+   -773
+  ],
+  "bbox": [
+   -2491,
+   773.000002,
+   -817,
+   -2475,
+   900.999998,
+   -729
+  ],
+  "triangles": 280,
+  "pieces": 1,
+  "path": "Fit/045_opora_petli_lev_839_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "opora_petli_lev_1550": {
+  "key": "opora_petli_lev_1550",
+  "title": "Закладная петли на высоте 1550 мм, лев.",
+  "category": "Задний портал",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 46,
+  "global_num": 46,
+  "origin_mm": [
+   -2483,
+   1548,
+   -773
+  ],
+  "bbox": [
+   -2491,
+   1484.000002,
+   -817,
+   -2475,
+   1611.999998,
+   -729
+  ],
+  "triangles": 252,
+  "pieces": 1,
+  "path": "Fit/046_opora_petli_lev_1550_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "bok_portala_prav": {
+  "key": "bok_portala_prav",
+  "title": "Боковая панель заднего проёма, прав.",
+  "category": "Задний портал",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 47,
+  "global_num": 47,
+  "origin_mm": [
+   -2442.5,
+   1212.5,
+   461.00000000000006
+  ],
+  "bbox": [
+   -2482.000017,
+   546.000016,
+   0.000012,
+   -2402.999997,
+   1847.000011,
+   921.999988
+  ],
+  "triangles": 4104,
+  "pieces": 1,
+  "path": "Fit/047_bok_portala_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "opora_petli_prav_839": {
+  "key": "opora_petli_prav_839",
+  "title": "Закладная петли на высоте 839 мм, прав.",
+  "category": "Задний портал",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 48,
+  "global_num": 48,
+  "origin_mm": [
+   -2483,
+   837,
+   773
+  ],
+  "bbox": [
+   -2491,
+   773.000002,
+   729,
+   -2475,
+   900.999998,
+   817
+  ],
+  "triangles": 280,
+  "pieces": 1,
+  "path": "Fit/048_opora_petli_prav_839_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "opora_petli_prav_1550": {
+  "key": "opora_petli_prav_1550",
+  "title": "Закладная петли на высоте 1550 мм, прав.",
+  "category": "Задний портал",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 49,
+  "global_num": 49,
+  "origin_mm": [
+   -2483,
+   1548,
+   773
+  ],
+  "bbox": [
+   -2491,
+   1484.000002,
+   729,
+   -2475,
+   1611.999998,
+   817
+  ],
+  "triangles": 252,
+  "pieces": 1,
+  "path": "Fit/049_opora_petli_prav_1550_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "zadniy_portal": {
+  "key": "zadniy_portal",
+  "title": "Верхняя балка заднего проёма",
+  "category": "Задний портал",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 50,
+  "global_num": 50,
+  "origin_mm": [
+   -2437.5,
+   1894.5000000000002,
+   0
+  ],
+  "bbox": [
+   -2491.000002,
+   1847.000001,
+   -816.68457,
+   -2383.999998,
+   1941.999999,
+   816.68457
+  ],
+  "triangles": 1524,
+  "pieces": 1,
+  "path": "Fit/050_zadniy_portal_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_zad": {
+  "key": "porog_zad",
+  "title": "Порог задних дверей",
+  "category": "Задний портал",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "shell",
+  "num": 51,
+  "global_num": 51,
+  "origin_mm": [
+   -2456,
+   462,
+   0
+  ],
+  "bbox": [
+   -2501.999999,
+   372.000001,
+   -904.261441,
+   -2410.000001,
+   551.999999,
+   904.261441
+  ],
+  "triangles": 5840,
+  "pieces": 1,
+  "path": "Fit/051_porog_zad_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "pol_gruz_zad": {
+  "key": "pol_gruz_zad",
+  "title": "Пол грузового отсека · задний лист",
+  "category": "Пол",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 52,
+  "global_num": 52,
+  "origin_mm": [
+   -1742,
+   546.65,
+   0
+  ],
+  "bbox": [
+   -2459.999999,
+   541.299993,
+   -641.00001,
+   -1024.000001,
+   552,
+   641.00001
+  ],
+  "triangles": 4090,
+  "pieces": 1,
+  "path": "Fit/052_pol_gruz_zad_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "pol_gruz_pered": {
+  "key": "pol_gruz_pered",
+  "title": "Пол грузового отсека · передний лист",
+  "category": "Пол",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 53,
+  "global_num": 53,
+  "origin_mm": [
+   -267.5,
+   546.65,
+   0
+  ],
+  "bbox": [
+   -1030.999991,
+   536.200006,
+   -641.00001,
+   495.999991,
+   552,
+   641.00001
+  ],
+  "triangles": 3844,
+  "pieces": 1,
+  "path": "Fit/053_pol_gruz_pered_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "pol_bok_zad_lev": {
+  "key": "pol_bok_zad_lev",
+  "title": "Задняя секция пола у борта · левая",
+  "category": "Пол",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 54,
+  "global_num": 54,
+  "origin_mm": [
+   -2306.75,
+   544.7249999999999,
+   -743.575
+  ],
+  "bbox": [
+   -2460.000005,
+   540.95,
+   -846.999999,
+   -2153.499995,
+   548.5,
+   -640.150001
+  ],
+  "triangles": 638,
+  "pieces": 1,
+  "path": "Fit/054_pol_bok_zad_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "pol_bok_pered_lev": {
+  "key": "pol_bok_pered_lev",
+  "title": "Передняя секция пола у борта · левая",
+  "category": "Пол",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 55,
+  "global_num": 55,
+  "origin_mm": [
+   -406.75,
+   546.4749999999999,
+   -743.575
+  ],
+  "bbox": [
+   -1309.500014,
+   540.95,
+   -846.999999,
+   496.000014,
+   552.000001,
+   -640.150001
+  ],
+  "triangles": 1198,
+  "pieces": 1,
+  "path": "Fit/055_pol_bok_pered_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "arka_zad_opora_zad_lev": {
+  "key": "arka_zad_opora_zad_lev",
+  "title": "Задняя опора арки · левая",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 56,
+  "global_num": 56,
+  "origin_mm": [
+   -2169.5,
+   397.22499999999997,
+   -798
+  ],
+  "bbox": [
+   -2186,
+   252.999994,
+   -956.999995,
+   -2152.999963,
+   541.450006,
+   -639.000005
+  ],
+  "triangles": 1058,
+  "pieces": 1,
+  "path": "Fit/056_arka_zad_opora_zad_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "arka_zad_opora_pered_lev": {
+  "key": "arka_zad_opora_pered_lev",
+  "title": "Передняя опора арки · левая",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 57,
+  "global_num": 57,
+  "origin_mm": [
+   -1293.5,
+   397.22499999999997,
+   -798
+  ],
+  "bbox": [
+   -1310,
+   252.999994,
+   -956.999995,
+   -1277,
+   541.450006,
+   -639.000005
+  ],
+  "triangles": 758,
+  "pieces": 1,
+  "path": "Fit/057_arka_zad_opora_pered_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_zad_lev": {
+  "key": "porog_zad_lev",
+  "title": "Внутренняя стенка за задним колесом · левая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 58,
+  "global_num": 58,
+  "origin_mm": [
+   -2307.25,
+   452.05,
+   -852.5
+  ],
+  "bbox": [
+   -2459.999996,
+   362.600002,
+   -878.999999,
+   -2154.500004,
+   541.300002,
+   -826.000001
+  ],
+  "triangles": 236,
+  "pieces": 1,
+  "path": "Fit/058_porog_zad_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_gruz_lev": {
+  "key": "porog_gruz_lev",
+  "title": "Внутренняя стенка под грузовым полом · левая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 59,
+  "global_num": 59,
+  "origin_mm": [
+   -406.25000000000006,
+   452.05,
+   -852.5
+  ],
+  "bbox": [
+   -1308.500039,
+   362.600002,
+   -844,
+   496.000039,
+   541.499998,
+   -818.799999
+  ],
+  "triangles": 184,
+  "pieces": 1,
+  "path": "Fit/059_porog_gruz_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "pol_bok_zad_prav": {
+  "key": "pol_bok_zad_prav",
+  "title": "Задняя секция пола у борта · правая",
+  "category": "Пол",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 60,
+  "global_num": 60,
+  "origin_mm": [
+   -2306.75,
+   544.7249999999999,
+   743.575
+  ],
+  "bbox": [
+   -2460.000005,
+   540.95,
+   640.150001,
+   -2153.499995,
+   548.5,
+   846.999999
+  ],
+  "triangles": 634,
+  "pieces": 1,
+  "path": "Fit/060_pol_bok_zad_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "pol_bok_pered_prav": {
+  "key": "pol_bok_pered_prav",
+  "title": "Передняя секция пола у борта · правая",
+  "category": "Пол",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 61,
+  "global_num": 61,
+  "origin_mm": [
+   -406.75,
+   546.4749999999999,
+   743.575
+  ],
+  "bbox": [
+   -1309.500014,
+   535.850017,
+   640.150001,
+   496.000014,
+   552.000002,
+   846.999999
+  ],
+  "triangles": 1290,
+  "pieces": 1,
+  "path": "Fit/061_pol_bok_pered_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "arka_zad_opora_zad_prav": {
+  "key": "arka_zad_opora_zad_prav",
+  "title": "Задняя опора арки · правая",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 62,
+  "global_num": 62,
+  "origin_mm": [
+   -2169.5,
+   397.22499999999997,
+   798
+  ],
+  "bbox": [
+   -2186,
+   252.999994,
+   639.000005,
+   -2152.999978,
+   541.450006,
+   956.999995
+  ],
+  "triangles": 1054,
+  "pieces": 1,
+  "path": "Fit/062_arka_zad_opora_zad_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "arka_zad_opora_pered_prav": {
+  "key": "arka_zad_opora_pered_prav",
+  "title": "Передняя опора арки · правая",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 63,
+  "global_num": 63,
+  "origin_mm": [
+   -1293.5,
+   397.22499999999997,
+   798
+  ],
+  "bbox": [
+   -1310,
+   252.999994,
+   639.000005,
+   -1277,
+   541.450006,
+   956.999995
+  ],
+  "triangles": 746,
+  "pieces": 1,
+  "path": "Fit/063_arka_zad_opora_pered_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_zad_prav": {
+  "key": "porog_zad_prav",
+  "title": "Внутренняя стенка за задним колесом · правая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 64,
+  "global_num": 64,
+  "origin_mm": [
+   -2307.25,
+   452.05,
+   852.5
+  ],
+  "bbox": [
+   -2459.999996,
+   362.600002,
+   826.000001,
+   -2154.500004,
+   541.300002,
+   878.999999
+  ],
+  "triangles": 234,
+  "pieces": 1,
+  "path": "Fit/064_porog_zad_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_gruz_prav": {
+  "key": "porog_gruz_prav",
+  "title": "Внутренняя стенка под грузовым полом · правая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 65,
+  "global_num": 65,
+  "origin_mm": [
+   -406.25000000000006,
+   456.3,
+   851.9999999999999
+  ],
+  "bbox": [
+   -1308.500039,
+   362.600001,
+   818,
+   496.000039,
+   549.999999,
+   844
+  ],
+  "triangles": 384,
+  "pieces": 1,
+  "path": "Fit/065_porog_gruz_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_sdvizhnoy_nastil": {
+  "key": "porog_sdvizhnoy_nastil",
+  "title": "Настил порога правой сдвижной двери",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 66,
+  "global_num": 66,
+  "origin_mm": [
+   -177,
+   542,
+   868.4
+  ],
+  "bbox": [
+   -745.000005,
+   532,
+   840.999999,
+   391.000005,
+   552,
+   874
+  ],
+  "triangles": 68,
+  "pieces": 1,
+  "path": "Fit/066_porog_sdvizhnoy_nastil_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "kozhuh_kolesa_zad_lev": {
+  "key": "kozhuh_kolesa_zad_lev",
+  "title": "Внутренняя арка заднего колеса · левая",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 67,
+  "global_num": 67,
+  "origin_mm": [
+   -1731.5000000000002,
+   582.5,
+   -798
+  ],
+  "bbox": [
+   -2156.499984,
+   337.999989,
+   -962,
+   -1306.500016,
+   827.000011,
+   -634
+  ],
+  "triangles": 5840,
+  "pieces": 1,
+  "path": "Fit/067_kozhuh_kolesa_zad_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "arka_zad_bort_lev": {
+  "key": "arka_zad_bort_lev",
+  "title": "Отбортовка колёсной арки · левая",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 68,
+  "global_num": 68,
+  "origin_mm": [
+   -1731.5000000000002,
+   545.99,
+   -717
+  ],
+  "bbox": [
+   -2174.500009,
+   542.255901,
+   -818.000004,
+   -1288.499991,
+   550.000013,
+   -615.999996
+  ],
+  "triangles": 800,
+  "pieces": 1,
+  "path": "Fit/068_arka_zad_bort_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "kozhuh_kolesa_zad_prav": {
+  "key": "kozhuh_kolesa_zad_prav",
+  "title": "Внутренняя арка заднего колеса · правая",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 69,
+  "global_num": 69,
+  "origin_mm": [
+   -1731.5000000000002,
+   582.5,
+   798
+  ],
+  "bbox": [
+   -2156.499984,
+   337.999989,
+   634,
+   -1306.500016,
+   827.000011,
+   962
+  ],
+  "triangles": 5840,
+  "pieces": 1,
+  "path": "Fit/069_kozhuh_kolesa_zad_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "arka_zad_bort_prav": {
+  "key": "arka_zad_bort_prav",
+  "title": "Отбортовка колёсной арки · правая",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 70,
+  "global_num": 70,
+  "origin_mm": [
+   -1731.5000000000002,
+   545.99,
+   717
+  ],
+  "bbox": [
+   -2174.500009,
+   542.255901,
+   615.999996,
+   -1288.499991,
+   550.000031,
+   818.000004
+  ],
+  "triangles": 796,
+  "pieces": 1,
+  "path": "Fit/070_arka_zad_bort_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "pol_kab_perehod": {
+  "key": "pol_kab_perehod",
+  "title": "Ступенчатая панель за сиденьями",
+  "category": "Пол",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 71,
+  "global_num": 71,
+  "origin_mm": [
+   533.5,
+   489.7999999999999,
+   0
+  ],
+  "bbox": [
+   491.999999,
+   427.8,
+   -844.500059,
+   575.000001,
+   551.800023,
+   844.500059
+  ],
+  "triangles": 2126,
+  "pieces": 1,
+  "path": "Fit/071_pol_kab_perehod_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "pol_kab_lev": {
+  "key": "pol_kab_lev",
+  "title": "Панель пола кабины · левая",
+  "category": "Пол",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 72,
+  "global_num": 72,
+  "origin_mm": [
+   1047.5,
+   426.075,
+   -392
+  ],
+  "bbox": [
+   574.999985,
+   421.348474,
+   -655.000012,
+   1520.000015,
+   430.35,
+   -128.999988
+  ],
+  "triangles": 3256,
+  "pieces": 1,
+  "path": "Fit/072_pol_kab_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "stupen_kab_lev": {
+  "key": "stupen_kab_lev",
+  "title": "Основание ступени кабины · левая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 73,
+  "global_num": 73,
+  "origin_mm": [
+   916.4999999999999,
+   384.5,
+   -784
+  ],
+  "bbox": [
+   488.000006,
+   338.999999,
+   -813.999995,
+   1344.999994,
+   430.000001,
+   -639.00001
+  ],
+  "triangles": 340,
+  "pieces": 1,
+  "path": "Fit/073_stupen_kab_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "stupen_zagib_lev": {
+  "key": "stupen_zagib_lev",
+  "title": "Передняя отбортовка ступени · левая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 74,
+  "global_num": 74,
+  "origin_mm": [
+   1342.5,
+   387,
+   -778.5
+  ],
+  "bbox": [
+   1340,
+   345.000001,
+   -814,
+   1345.000001,
+   428.999999,
+   -643.088664
+  ],
+  "triangles": 380,
+  "pieces": 1,
+  "path": "Fit/074_stupen_zagib_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "stupen_stenka_lev": {
+  "key": "stupen_stenka_lev",
+  "title": "Задняя стенка ступени · левая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 75,
+  "global_num": 75,
+  "origin_mm": [
+   501.5,
+   455.85,
+   -752
+  ],
+  "bbox": [
+   479.999999,
+   362.700002,
+   -802.820098,
+   523.000001,
+   548.999998,
+   -639.817729
+  ],
+  "triangles": 206,
+  "pieces": 1,
+  "path": "Fit/075_stupen_stenka_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "stupen_usilitel_lev": {
+  "key": "stupen_usilitel_lev",
+  "title": "Ребристая накладка ступени · левая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 76,
+  "global_num": 76,
+  "origin_mm": [
+   919.4999999999999,
+   367.9,
+   -789
+  ],
+  "bbox": [
+   560.999999,
+   365.000001,
+   -802.520001,
+   1278.000001,
+   371,
+   -690
+  ],
+  "triangles": 760,
+  "pieces": 1,
+  "path": "Fit/076_stupen_usilitel_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "pol_kab_prav": {
+  "key": "pol_kab_prav",
+  "title": "Панель пола кабины · правая",
+  "category": "Пол",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 77,
+  "global_num": 77,
+  "origin_mm": [
+   1047.5,
+   426.075,
+   392
+  ],
+  "bbox": [
+   574.999985,
+   421.348474,
+   128.999988,
+   1520.000015,
+   430.35,
+   655.000012
+  ],
+  "triangles": 3256,
+  "pieces": 1,
+  "path": "Fit/077_pol_kab_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "stupen_kab_prav": {
+  "key": "stupen_kab_prav",
+  "title": "Основание ступени кабины · правая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 78,
+  "global_num": 78,
+  "origin_mm": [
+   916.4999999999999,
+   384.5,
+   784
+  ],
+  "bbox": [
+   488.000006,
+   338.999999,
+   639.00001,
+   1344.999994,
+   430.000001,
+   813.999995
+  ],
+  "triangles": 346,
+  "pieces": 1,
+  "path": "Fit/078_stupen_kab_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "stupen_zagib_prav": {
+  "key": "stupen_zagib_prav",
+  "title": "Передняя отбортовка ступени · правая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 79,
+  "global_num": 79,
+  "origin_mm": [
+   1342.5,
+   387,
+   778.5
+  ],
+  "bbox": [
+   1340,
+   345.000001,
+   643.088664,
+   1345.000001,
+   428.999999,
+   814
+  ],
+  "triangles": 382,
+  "pieces": 1,
+  "path": "Fit/079_stupen_zagib_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "stupen_stenka_prav": {
+  "key": "stupen_stenka_prav",
+  "title": "Задняя стенка ступени · правая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 80,
+  "global_num": 80,
+  "origin_mm": [
+   501.5,
+   455.85,
+   752
+  ],
+  "bbox": [
+   479.999999,
+   362.700002,
+   639.817729,
+   523.000001,
+   549.000003,
+   802.820098
+  ],
+  "triangles": 284,
+  "pieces": 1,
+  "path": "Fit/080_stupen_stenka_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "stupen_usilitel_prav": {
+  "key": "stupen_usilitel_prav",
+  "title": "Ребристая накладка ступени · правая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 81,
+  "global_num": 81,
+  "origin_mm": [
+   919.4999999999999,
+   367.9,
+   789
+  ],
+  "bbox": [
+   560.999999,
+   365.000001,
+   690,
+   1278.000001,
+   371,
+   802.520001
+  ],
+  "triangles": 760,
+  "pieces": 1,
+  "path": "Fit/081_stupen_usilitel_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "pol_tonnel": {
+  "key": "pol_tonnel",
+  "title": "Продольная выштамповка пола кабины",
+  "category": "Пол",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 82,
+  "global_num": 82,
+  "origin_mm": [
+   1047.5,
+   427.94,
+   0
+  ],
+  "bbox": [
+   574.999985,
+   418.509603,
+   -129.000004,
+   1520.000015,
+   434.08,
+   129.000004
+  ],
+  "triangles": 1002,
+  "pieces": 1,
+  "path": "Fit/082_pol_tonnel_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_vnutr_zad_lev": {
+  "key": "porog_vnutr_zad_lev",
+  "title": "Порог за задним колесом · левый",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 83,
+  "global_num": 83,
+  "origin_mm": [
+   -2307.5,
+   307.7,
+   -841.5
+  ],
+  "bbox": [
+   -2459.999997,
+   251.999998,
+   -880.000001,
+   -2155.000003,
+   363.400002,
+   -802.999999
+  ],
+  "triangles": 250,
+  "pieces": 1,
+  "path": "Fit/083_porog_vnutr_zad_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_usil_zad_lev": {
+  "key": "porog_usil_zad_lev",
+  "title": "Усилитель задней секции порога · левый",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 84,
+  "global_num": 84,
+  "origin_mm": [
+   -2307.5,
+   307.6,
+   -893
+  ],
+  "bbox": [
+   -2459.999997,
+   252.699998,
+   -871.299999,
+   -2155.000003,
+   363.284882,
+   -856.802325
+  ],
+  "triangles": 282,
+  "pieces": 1,
+  "path": "Fit/084_porog_usil_zad_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_m2457_lev": {
+  "key": "porog_diafragma_m2457_lev",
+  "title": "Торцевая диафрагма порога · левая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 85,
+  "global_num": 85,
+  "origin_mm": [
+   -2455.5,
+   319.5,
+   -858.5
+  ],
+  "bbox": [
+   -2457.000002,
+   279.000001,
+   -881.191279,
+   -2453.999999,
+   362,
+   -806
+  ],
+  "triangles": 132,
+  "pieces": 1,
+  "path": "Fit/085_porog_diafragma_m2457_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_m2161_lev": {
+  "key": "porog_diafragma_m2161_lev",
+  "title": "Торцевая диафрагма порога · левая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 86,
+  "global_num": 86,
+  "origin_mm": [
+   -2159.5,
+   319.5,
+   -858.5
+  ],
+  "bbox": [
+   -2161,
+   279.000001,
+   -912.000002,
+   -2158,
+   362,
+   -806
+  ],
+  "triangles": 120,
+  "pieces": 1,
+  "path": "Fit/086_porog_diafragma_m2161_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_vnutr_lev": {
+  "key": "porog_vnutr_lev",
+  "title": "Внутренний порог · левый",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 87,
+  "global_num": 87,
+  "origin_mm": [
+   20,
+   307.7,
+   -841.5
+  ],
+  "bbox": [
+   -1304.999997,
+   249.600002,
+   -837,
+   1344.999997,
+   364.399999,
+   -793.61081
+  ],
+  "triangles": 506,
+  "pieces": 1,
+  "path": "Fit/087_porog_vnutr_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_usil_lev": {
+  "key": "porog_usil_lev",
+  "title": "Продольный усилитель порога · левый",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 88,
+  "global_num": 88,
+  "origin_mm": [
+   20,
+   307.6,
+   -893
+  ],
+  "bbox": [
+   -1304.999997,
+   248.5,
+   -888.8,
+   1344.999997,
+   354.5,
+   -806.000001
+  ],
+  "triangles": 500,
+  "pieces": 1,
+  "path": "Fit/088_porog_usil_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_m1302_lev": {
+  "key": "porog_diafragma_m1302_lev",
+  "title": "Торцевая диафрагма порога · левая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 89,
+  "global_num": 89,
+  "origin_mm": [
+   -1300.5,
+   319.5,
+   -858.5
+  ],
+  "bbox": [
+   -1302,
+   268.999998,
+   -835.500001,
+   -1299,
+   355.999999,
+   -797.413777
+  ],
+  "triangles": 228,
+  "pieces": 1,
+  "path": "Fit/089_porog_diafragma_m1302_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_m987_lev": {
+  "key": "porog_diafragma_m987_lev",
+  "title": "Диафрагма порога · левая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 90,
+  "global_num": 90,
+  "origin_mm": [
+   -985.4999999999999,
+   319.5,
+   -858.5
+  ],
+  "bbox": [
+   -987,
+   268.999998,
+   -835.500001,
+   -984,
+   355.999999,
+   -797.413777
+  ],
+  "triangles": 228,
+  "pieces": 1,
+  "path": "Fit/090_porog_diafragma_m987_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_m420_lev": {
+  "key": "porog_diafragma_m420_lev",
+  "title": "Диафрагма порога · левая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 91,
+  "global_num": 91,
+  "origin_mm": [
+   -418.5,
+   319.5,
+   -858.5
+  ],
+  "bbox": [
+   -420,
+   268.999998,
+   -835.500001,
+   -417,
+   355.999999,
+   -797.413777
+  ],
+  "triangles": 228,
+  "pieces": 1,
+  "path": "Fit/091_porog_diafragma_m420_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_325_lev": {
+  "key": "porog_diafragma_325_lev",
+  "title": "Диафрагма порога · левая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 92,
+  "global_num": 92,
+  "origin_mm": [
+   326.5,
+   319.5,
+   -858.5
+  ],
+  "bbox": [
+   325,
+   268.999998,
+   -835.500001,
+   328,
+   355.999999,
+   -797.413777
+  ],
+  "triangles": 228,
+  "pieces": 1,
+  "path": "Fit/092_porog_diafragma_325_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_544_lev": {
+  "key": "porog_diafragma_544_lev",
+  "title": "Диафрагма порога · левая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 93,
+  "global_num": 93,
+  "origin_mm": [
+   545.5,
+   319.5,
+   -858.5
+  ],
+  "bbox": [
+   544,
+   268.999998,
+   -835.500001,
+   547,
+   355.999999,
+   -797.413777
+  ],
+  "triangles": 216,
+  "pieces": 1,
+  "path": "Fit/093_porog_diafragma_544_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_1130_lev": {
+  "key": "porog_diafragma_1130_lev",
+  "title": "Диафрагма порога · левая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 94,
+  "global_num": 94,
+  "origin_mm": [
+   1131.5,
+   319.5,
+   -858.5
+  ],
+  "bbox": [
+   1130,
+   268.999998,
+   -835.500001,
+   1133,
+   355.999999,
+   -797.413777
+  ],
+  "triangles": 216,
+  "pieces": 1,
+  "path": "Fit/094_porog_diafragma_1130_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_1339_lev": {
+  "key": "porog_diafragma_1339_lev",
+  "title": "Торцевая диафрагма порога · левая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 95,
+  "global_num": 95,
+  "origin_mm": [
+   1340.5,
+   319.5,
+   -858.5
+  ],
+  "bbox": [
+   1339,
+   268.999998,
+   -835.500001,
+   1342,
+   355.999999,
+   -797.413777
+  ],
+  "triangles": 216,
+  "pieces": 1,
+  "path": "Fit/095_porog_diafragma_1339_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "lonzheron_pol_lev": {
+  "key": "lonzheron_pol_lev",
+  "title": "Продольный лонжерон днища · левый",
+  "category": "Лонжероны",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 96,
+  "global_num": 96,
+  "origin_mm": [
+   -470,
+   428.7,
+   -481
+  ],
+  "bbox": [
+   -2460.000056,
+   316.000003,
+   -580,
+   1520.000056,
+   541.399997,
+   -382
+  ],
+  "triangles": 3264,
+  "pieces": 1,
+  "path": "Fit/096_lonzheron_pol_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "lonzheron_kosynka_lev": {
+  "key": "lonzheron_kosynka_lev",
+  "title": "Косынка стыка переднего лонжерона · левая",
+  "category": "Лонжероны",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 97,
+  "global_num": 97,
+  "origin_mm": [
+   1505,
+   370.9,
+   -477.99999999999994
+  ],
+  "bbox": [
+   1490,
+   315.999998,
+   -512.999999,
+   1520,
+   425.800002,
+   -443.000001
+  ],
+  "triangles": 72,
+  "pieces": 1,
+  "path": "Fit/097_lonzheron_kosynka_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_vnutr_zad_prav": {
+  "key": "porog_vnutr_zad_prav",
+  "title": "Порог за задним колесом · правый",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 98,
+  "global_num": 98,
+  "origin_mm": [
+   -2307.5,
+   307.7,
+   841.5
+  ],
+  "bbox": [
+   -2459.999997,
+   251.999998,
+   802.999999,
+   -2155.000003,
+   363.400002,
+   880.000001
+  ],
+  "triangles": 248,
+  "pieces": 1,
+  "path": "Fit/098_porog_vnutr_zad_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_usil_zad_prav": {
+  "key": "porog_usil_zad_prav",
+  "title": "Усилитель задней секции порога · правый",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 99,
+  "global_num": 99,
+  "origin_mm": [
+   -2307.5,
+   307.6,
+   893
+  ],
+  "bbox": [
+   -2459.999997,
+   252.699998,
+   856.802325,
+   -2155.000003,
+   363.284882,
+   871.299999
+  ],
+  "triangles": 282,
+  "pieces": 1,
+  "path": "Fit/099_porog_usil_zad_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_m2457_prav": {
+  "key": "porog_diafragma_m2457_prav",
+  "title": "Торцевая диафрагма порога · правая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 100,
+  "global_num": 100,
+  "origin_mm": [
+   -2455.5,
+   319.5,
+   858.5
+  ],
+  "bbox": [
+   -2457.000002,
+   279.000001,
+   806,
+   -2453.999999,
+   362,
+   881.191279
+  ],
+  "triangles": 132,
+  "pieces": 1,
+  "path": "Fit/100_porog_diafragma_m2457_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_m2161_prav": {
+  "key": "porog_diafragma_m2161_prav",
+  "title": "Торцевая диафрагма порога · правая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 101,
+  "global_num": 101,
+  "origin_mm": [
+   -2159.5,
+   319.5,
+   858.5
+  ],
+  "bbox": [
+   -2161,
+   279.000001,
+   806,
+   -2158,
+   362,
+   912.000002
+  ],
+  "triangles": 120,
+  "pieces": 1,
+  "path": "Fit/101_porog_diafragma_m2161_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_vnutr_prav": {
+  "key": "porog_vnutr_prav",
+  "title": "Внутренний порог · правый",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 102,
+  "global_num": 102,
+  "origin_mm": [
+   20,
+   307.7,
+   841.5
+  ],
+  "bbox": [
+   -1304.999997,
+   249.600002,
+   793.61081,
+   1344.999997,
+   364.399999,
+   837
+  ],
+  "triangles": 508,
+  "pieces": 1,
+  "path": "Fit/102_porog_vnutr_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_usil_prav": {
+  "key": "porog_usil_prav",
+  "title": "Продольный усилитель порога · правый",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 103,
+  "global_num": 103,
+  "origin_mm": [
+   20,
+   307.6,
+   893
+  ],
+  "bbox": [
+   -1304.999997,
+   248.5,
+   806.000001,
+   1344.999997,
+   354.5,
+   888.8
+  ],
+  "triangles": 498,
+  "pieces": 1,
+  "path": "Fit/103_porog_usil_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_m1302_prav": {
+  "key": "porog_diafragma_m1302_prav",
+  "title": "Торцевая диафрагма порога · правая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 104,
+  "global_num": 104,
+  "origin_mm": [
+   -1300.5,
+   319.5,
+   858.5
+  ],
+  "bbox": [
+   -1302,
+   268.999998,
+   797.413777,
+   -1299,
+   355.999999,
+   835.500001
+  ],
+  "triangles": 228,
+  "pieces": 1,
+  "path": "Fit/104_porog_diafragma_m1302_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_m987_prav": {
+  "key": "porog_diafragma_m987_prav",
+  "title": "Диафрагма порога · правая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 105,
+  "global_num": 105,
+  "origin_mm": [
+   -985.4999999999999,
+   319.5,
+   858.5
+  ],
+  "bbox": [
+   -987,
+   268.999998,
+   797.413777,
+   -984,
+   355.999999,
+   835.500001
+  ],
+  "triangles": 228,
+  "pieces": 1,
+  "path": "Fit/105_porog_diafragma_m987_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_m420_prav": {
+  "key": "porog_diafragma_m420_prav",
+  "title": "Диафрагма порога · правая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 106,
+  "global_num": 106,
+  "origin_mm": [
+   -418.5,
+   319.5,
+   858.5
+  ],
+  "bbox": [
+   -420,
+   268.999998,
+   797.413777,
+   -417,
+   355.999999,
+   835.500001
+  ],
+  "triangles": 228,
+  "pieces": 1,
+  "path": "Fit/106_porog_diafragma_m420_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_325_prav": {
+  "key": "porog_diafragma_325_prav",
+  "title": "Диафрагма порога · правая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 107,
+  "global_num": 107,
+  "origin_mm": [
+   326.5,
+   319.5,
+   858.5
+  ],
+  "bbox": [
+   325,
+   268.999998,
+   797.413777,
+   328,
+   355.999999,
+   835.500001
+  ],
+  "triangles": 228,
+  "pieces": 1,
+  "path": "Fit/107_porog_diafragma_325_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_544_prav": {
+  "key": "porog_diafragma_544_prav",
+  "title": "Диафрагма порога · правая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 108,
+  "global_num": 108,
+  "origin_mm": [
+   545.5,
+   319.5,
+   858.5
+  ],
+  "bbox": [
+   544,
+   268.999998,
+   797.413777,
+   547,
+   355.999999,
+   835.500001
+  ],
+  "triangles": 216,
+  "pieces": 1,
+  "path": "Fit/108_porog_diafragma_544_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_1130_prav": {
+  "key": "porog_diafragma_1130_prav",
+  "title": "Диафрагма порога · правая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 109,
+  "global_num": 109,
+  "origin_mm": [
+   1131.5,
+   319.5,
+   858.5
+  ],
+  "bbox": [
+   1130,
+   268.999998,
+   797.413777,
+   1133,
+   355.999999,
+   835.500001
+  ],
+  "triangles": 216,
+  "pieces": 1,
+  "path": "Fit/109_porog_diafragma_1130_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "porog_diafragma_1339_prav": {
+  "key": "porog_diafragma_1339_prav",
+  "title": "Торцевая диафрагма порога · правая",
+  "category": "Пороги",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 110,
+  "global_num": 110,
+  "origin_mm": [
+   1340.5,
+   319.5,
+   858.5
+  ],
+  "bbox": [
+   1339,
+   268.999998,
+   797.413777,
+   1342,
+   355.999999,
+   835.500001
+  ],
+  "triangles": 216,
+  "pieces": 1,
+  "path": "Fit/110_porog_diafragma_1339_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "lonzheron_pol_prav": {
+  "key": "lonzheron_pol_prav",
+  "title": "Продольный лонжерон днища · правый",
+  "category": "Лонжероны",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 111,
+  "global_num": 111,
+  "origin_mm": [
+   -470,
+   428.7,
+   481
+  ],
+  "bbox": [
+   -2460.000056,
+   316.000003,
+   382,
+   1520.000056,
+   541.399997,
+   580
+  ],
+  "triangles": 3294,
+  "pieces": 1,
+  "path": "Fit/111_lonzheron_pol_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "lonzheron_kosynka_prav": {
+  "key": "lonzheron_kosynka_prav",
+  "title": "Косынка стыка переднего лонжерона · правая",
+  "category": "Лонжероны",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 112,
+  "global_num": 112,
+  "origin_mm": [
+   1505,
+   370.9,
+   477.99999999999994
+  ],
+  "bbox": [
+   1490,
+   315.999998,
+   443.000001,
+   1520,
+   425.800002,
+   512.999999
+  ],
+  "triangles": 72,
+  "pieces": 1,
+  "path": "Fit/112_lonzheron_kosynka_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_01": {
+  "key": "poperechina_dna_01",
+  "title": "Поперечина пола отсека № 1",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 113,
+  "global_num": 113,
+  "origin_mm": [
+   -2352,
+   500.75,
+   0
+  ],
+  "bbox": [
+   -2404.999998,
+   459.999999,
+   -444.440011,
+   -2299.000002,
+   541.500001,
+   444.440011
+  ],
+  "triangles": 1108,
+  "pieces": 1,
+  "path": "Fit/113_poperechina_dna_01_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_01_lev": {
+  "key": "poperechina_dna_01_lev",
+  "title": "Боковая консоль поперечины № 1 · левая",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 114,
+  "global_num": 114,
+  "origin_mm": [
+   -2352,
+   452.25,
+   -682.22
+  ],
+  "bbox": [
+   -2404.999998,
+   362.999998,
+   -842.999997,
+   -2299.000002,
+   541.500002,
+   -521.440003
+  ],
+  "triangles": 594,
+  "pieces": 1,
+  "path": "Fit/114_poperechina_dna_01_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_01_prav": {
+  "key": "poperechina_dna_01_prav",
+  "title": "Боковая консоль поперечины № 1 · правая",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 115,
+  "global_num": 115,
+  "origin_mm": [
+   -2352,
+   452.25,
+   682.22
+  ],
+  "bbox": [
+   -2404.999998,
+   362.999998,
+   521.440003,
+   -2299.000002,
+   541.500002,
+   842.999997
+  ],
+  "triangles": 594,
+  "pieces": 1,
+  "path": "Fit/115_poperechina_dna_01_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_02": {
+  "key": "poperechina_dna_02",
+  "title": "Поперечина пола отсека № 2",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 116,
+  "global_num": 116,
+  "origin_mm": [
+   -2060,
+   508.25,
+   0
+  ],
+  "bbox": [
+   -2103.000001,
+   475,
+   -417.250002,
+   -2016.999999,
+   541.5,
+   417.250002
+  ],
+  "triangles": 1072,
+  "pieces": 1,
+  "path": "Fit/116_poperechina_dna_02_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_03": {
+  "key": "poperechina_dna_03",
+  "title": "Поперечина пола отсека № 3",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 117,
+  "global_num": 117,
+  "origin_mm": [
+   -1510,
+   505.75,
+   0
+  ],
+  "bbox": [
+   -1555.999999,
+   470.000001,
+   -405.65216,
+   -1464.000001,
+   541.499999,
+   405.65216
+  ],
+  "triangles": 1006,
+  "pieces": 1,
+  "path": "Fit/117_poperechina_dna_03_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_04": {
+  "key": "poperechina_dna_04",
+  "title": "Поперечина пола отсека № 4",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 118,
+  "global_num": 118,
+  "origin_mm": [
+   -1026,
+   494.25,
+   0
+  ],
+  "bbox": [
+   -1086.000001,
+   447,
+   -467.053813,
+   -965.999999,
+   541.5,
+   467.053813
+  ],
+  "triangles": 1308,
+  "pieces": 1,
+  "path": "Fit/118_poperechina_dna_04_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_04_lev": {
+  "key": "poperechina_dna_04_lev",
+  "title": "Боковая консоль поперечины № 4 · левая",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 119,
+  "global_num": 119,
+  "origin_mm": [
+   -1026,
+   452.25,
+   -694.0269058295964
+  ],
+  "bbox": [
+   -1086.000001,
+   362.999998,
+   -844,
+   -965.999999,
+   541.500002,
+   -544.053812
+  ],
+  "triangles": 706,
+  "pieces": 1,
+  "path": "Fit/119_poperechina_dna_04_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_04_prav": {
+  "key": "poperechina_dna_04_prav",
+  "title": "Боковая консоль поперечины № 4 · правая",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 120,
+  "global_num": 120,
+  "origin_mm": [
+   -1026,
+   452.25,
+   694.0269058295964
+  ],
+  "bbox": [
+   -1086.000001,
+   362.999998,
+   544.053812,
+   -965.999999,
+   541.500002,
+   844
+  ],
+  "triangles": 712,
+  "pieces": 1,
+  "path": "Fit/120_poperechina_dna_04_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_05": {
+  "key": "poperechina_dna_05",
+  "title": "Поперечина пола отсека № 5",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 121,
+  "global_num": 121,
+  "origin_mm": [
+   -548,
+   493.75,
+   0
+  ],
+  "bbox": [
+   -600.000002,
+   445.999999,
+   -482.000002,
+   -495.999998,
+   541.500001,
+   482.000002
+  ],
+  "triangles": 1098,
+  "pieces": 1,
+  "path": "Fit/121_poperechina_dna_05_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_05_lev": {
+  "key": "poperechina_dna_05_lev",
+  "title": "Боковая консоль поперечины № 5 · левая",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 122,
+  "global_num": 122,
+  "origin_mm": [
+   -548,
+   452.25,
+   -701.5
+  ],
+  "bbox": [
+   -600.000002,
+   362.999998,
+   -843.999999,
+   -495.999998,
+   541.500002,
+   -559.000001
+  ],
+  "triangles": 636,
+  "pieces": 1,
+  "path": "Fit/122_poperechina_dna_05_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_05_prav": {
+  "key": "poperechina_dna_05_prav",
+  "title": "Боковая консоль поперечины № 5 · правая",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 123,
+  "global_num": 123,
+  "origin_mm": [
+   -548,
+   452.25,
+   701.5
+  ],
+  "bbox": [
+   -600.000002,
+   362.999998,
+   559.000001,
+   -495.999998,
+   541.500002,
+   841.89215
+  ],
+  "triangles": 612,
+  "pieces": 1,
+  "path": "Fit/123_poperechina_dna_05_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_06": {
+  "key": "poperechina_dna_06",
+  "title": "Поперечина пола отсека № 6",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 124,
+  "global_num": 124,
+  "origin_mm": [
+   -99,
+   495.75,
+   0
+  ],
+  "bbox": [
+   -147,
+   450,
+   -482.000002,
+   -51,
+   541.5,
+   482.000002
+  ],
+  "triangles": 1088,
+  "pieces": 1,
+  "path": "Fit/124_poperechina_dna_06_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_06_lev": {
+  "key": "poperechina_dna_06_lev",
+  "title": "Боковая консоль поперечины № 6 · левая",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 125,
+  "global_num": 125,
+  "origin_mm": [
+   -99,
+   452.25,
+   -701.5
+  ],
+  "bbox": [
+   -147,
+   362.999998,
+   -843.999999,
+   -51,
+   541.500002,
+   -559.000001
+  ],
+  "triangles": 636,
+  "pieces": 1,
+  "path": "Fit/125_poperechina_dna_06_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_06_prav": {
+  "key": "poperechina_dna_06_prav",
+  "title": "Боковая консоль поперечины № 6 · правая",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 126,
+  "global_num": 126,
+  "origin_mm": [
+   -99,
+   452.25,
+   701.5
+  ],
+  "bbox": [
+   -147,
+   362.999998,
+   559.000001,
+   -51,
+   541.500002,
+   841.891698
+  ],
+  "triangles": 620,
+  "pieces": 1,
+  "path": "Fit/126_poperechina_dna_06_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_07": {
+  "key": "poperechina_dna_07",
+  "title": "Поперечина пола отсека № 7",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 127,
+  "global_num": 127,
+  "origin_mm": [
+   353,
+   489.75000000000006,
+   0
+  ],
+  "bbox": [
+   297.999997,
+   438.000003,
+   -468.973197,
+   408.000003,
+   541.499997,
+   468.973197
+  ],
+  "triangles": 1146,
+  "pieces": 1,
+  "path": "Fit/127_poperechina_dna_07_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_07_lev": {
+  "key": "poperechina_dna_07_lev",
+  "title": "Боковая консоль поперечины № 7 · левая",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 128,
+  "global_num": 128,
+  "origin_mm": [
+   353,
+   452.25,
+   -694.9866071428571
+  ],
+  "bbox": [
+   297.999997,
+   366.347216,
+   -831.319928,
+   408.000003,
+   541.500002,
+   -545.973217
+  ],
+  "triangles": 556,
+  "pieces": 1,
+  "path": "Fit/128_poperechina_dna_07_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_07_prav": {
+  "key": "poperechina_dna_07_prav",
+  "title": "Боковая консоль поперечины № 7 · правая",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 129,
+  "global_num": 129,
+  "origin_mm": [
+   353,
+   452.25,
+   694.9866071428571
+  ],
+  "bbox": [
+   297.999997,
+   366.347216,
+   545.973217,
+   408.000003,
+   541.500002,
+   831.284877
+  ],
+  "triangles": 548,
+  "pieces": 1,
+  "path": "Fit/129_poperechina_dna_07_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_08": {
+  "key": "poperechina_dna_08",
+  "title": "Поперечина пола кабины № 1",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 130,
+  "global_num": 130,
+  "origin_mm": [
+   732,
+   388.46500000000003,
+   0
+  ],
+  "bbox": [
+   679.999998,
+   355,
+   -438.999978,
+   784.000002,
+   421.93,
+   438.999978
+  ],
+  "triangles": 976,
+  "pieces": 1,
+  "path": "Fit/130_poperechina_dna_08_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_08_lev": {
+  "key": "poperechina_dna_08_lev",
+  "title": "Боковая консоль поперечины № 8 · левая",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 131,
+  "global_num": 131,
+  "origin_mm": [
+   732,
+   388.46500000000003,
+   -587
+  ],
+  "bbox": [
+   679.999998,
+   355,
+   -658.000001,
+   784.000002,
+   421.93,
+   -515.999999
+  ],
+  "triangles": 452,
+  "pieces": 1,
+  "path": "Fit/131_poperechina_dna_08_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_08_prav": {
+  "key": "poperechina_dna_08_prav",
+  "title": "Боковая консоль поперечины № 8 · правая",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 132,
+  "global_num": 132,
+  "origin_mm": [
+   732,
+   388.46500000000003,
+   587
+  ],
+  "bbox": [
+   679.999998,
+   355,
+   515.999999,
+   784.000002,
+   421.93,
+   658.000001
+  ],
+  "triangles": 452,
+  "pieces": 1,
+  "path": "Fit/132_poperechina_dna_08_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_09": {
+  "key": "poperechina_dna_09",
+  "title": "Поперечина пола кабины № 2",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 133,
+  "global_num": 133,
+  "origin_mm": [
+   1142,
+   388.95,
+   0
+  ],
+  "bbox": [
+   1084.000003,
+   349.999999,
+   -438.999978,
+   1199.999997,
+   427.900001,
+   438.999978
+  ],
+  "triangles": 2880,
+  "pieces": 1,
+  "path": "Fit/133_poperechina_dna_09_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_09_lev": {
+  "key": "poperechina_dna_09_lev",
+  "title": "Боковая консоль поперечины № 9 · левая",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 134,
+  "global_num": 134,
+  "origin_mm": [
+   1142,
+   388.95,
+   -587
+  ],
+  "bbox": [
+   1084.000003,
+   349.999999,
+   -658.000001,
+   1199.999997,
+   427.900001,
+   -515.999999
+  ],
+  "triangles": 976,
+  "pieces": 1,
+  "path": "Fit/134_poperechina_dna_09_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_09_prav": {
+  "key": "poperechina_dna_09_prav",
+  "title": "Боковая консоль поперечины № 9 · правая",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 135,
+  "global_num": 135,
+  "origin_mm": [
+   1142,
+   388.95,
+   587
+  ],
+  "bbox": [
+   1084.000003,
+   349.999999,
+   515.999999,
+   1199.999997,
+   427.900001,
+   658.000001
+  ],
+  "triangles": 972,
+  "pieces": 1,
+  "path": "Fit/135_poperechina_dna_09_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_10": {
+  "key": "poperechina_dna_10",
+  "title": "Поперечина пола кабины № 3",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 136,
+  "global_num": 136,
+  "origin_mm": [
+   1390,
+   388.96500000000003,
+   0
+  ],
+  "bbox": [
+   1345.000001,
+   356.000001,
+   -438.999978,
+   1434.999999,
+   421.929999,
+   438.999978
+  ],
+  "triangles": 944,
+  "pieces": 1,
+  "path": "Fit/136_poperechina_dna_10_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_10_lev": {
+  "key": "poperechina_dna_10_lev",
+  "title": "Боковая консоль поперечины № 10 · левая",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 137,
+  "global_num": 137,
+  "origin_mm": [
+   1390,
+   388.96500000000003,
+   -583
+  ],
+  "bbox": [
+   1345.000001,
+   356.000001,
+   -649.999998,
+   1434.999999,
+   421.929999,
+   -516.000002
+  ],
+  "triangles": 642,
+  "pieces": 1,
+  "path": "Fit/137_poperechina_dna_10_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_dna_10_prav": {
+  "key": "poperechina_dna_10_prav",
+  "title": "Боковая консоль поперечины № 10 · правая",
+  "category": "Поперечины",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tfloor",
+  "num": 138,
+  "global_num": 138,
+  "origin_mm": [
+   1390,
+   388.96500000000003,
+   583
+  ],
+  "bbox": [
+   1345.000001,
+   356.000001,
+   516.000002,
+   1434.999999,
+   421.929999,
+   649.999998
+  ],
+  "triangles": 640,
+  "pieces": 1,
+  "path": "Fit/138_poperechina_dna_10_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "shit_motor": {
+  "key": "shit_motor",
+  "title": "Рельефный щит моторного отсека",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 139,
+  "global_num": 139,
+  "origin_mm": [
+   1590.4,
+   823.71,
+   0
+  ],
+  "bbox": [
+   1515.8,
+   427.000017,
+   -675.000021,
+   1665,
+   1220.419983,
+   675.000021
+  ],
+  "triangles": 5302,
+  "pieces": 1,
+  "path": "Fit/139_shit_motor_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "shit_nad_mot": {
+  "key": "shit_nad_mot",
+  "title": "Переход к рамке ветрового стекла",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 140,
+  "global_num": 140,
+  "origin_mm": [
+   1735.5,
+   1290.5,
+   0
+  ],
+  "bbox": [
+   1661.000001,
+   1216.000001,
+   -787.79446,
+   1814.999998,
+   1365.00004,
+   787.79446
+  ],
+  "triangles": 2060,
+  "pieces": 1,
+  "path": "Fit/140_shit_nad_mot_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_baya": {
+  "key": "poperechina_baya",
+  "title": "Поперечный усилитель под лобовым стеклом",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 141,
+  "global_num": 141,
+  "origin_mm": [
+   1700.9999999999998,
+   1225.5,
+   0
+  ],
+  "bbox": [
+   1643.999999,
+   1193.999999,
+   -735.999978,
+   1758.000001,
+   1257.000001,
+   735.999978
+  ],
+  "triangles": 1126,
+  "pieces": 1,
+  "path": "Fit/141_poperechina_baya_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "shit_zagib_lev": {
+  "key": "shit_zagib_lev",
+  "title": "Торец щита у передней стойки · слева",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 142,
+  "global_num": 142,
+  "origin_mm": [
+   1606,
+   1080.5,
+   -773
+  ],
+  "bbox": [
+   1527,
+   716.578958,
+   -865.200034,
+   1685,
+   1433.415031,
+   -636.228575
+  ],
+  "triangles": 796,
+  "pieces": 1,
+  "path": "Fit/142_shit_zagib_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "shit_ramka_lev": {
+  "key": "shit_ramka_lev",
+  "title": "Усилитель боковой зоны щита · слева",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 143,
+  "global_num": 143,
+  "origin_mm": [
+   1660.5,
+   964.0000000000001,
+   -580.5
+  ],
+  "bbox": [
+   1652,
+   765.000004,
+   -647,
+   1669,
+   1162.999996,
+   -514
+  ],
+  "triangles": 908,
+  "pieces": 1,
+  "path": "Fit/143_shit_ramka_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "shit_zagib_prav": {
+  "key": "shit_zagib_prav",
+  "title": "Торец щита у передней стойки · справа",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 144,
+  "global_num": 144,
+  "origin_mm": [
+   1606,
+   1080.5,
+   773
+  ],
+  "bbox": [
+   1527,
+   716.578958,
+   636.228575,
+   1685,
+   1433.415031,
+   865.200034
+  ],
+  "triangles": 798,
+  "pieces": 1,
+  "path": "Fit/144_shit_zagib_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "shit_ramka_prav": {
+  "key": "shit_ramka_prav",
+  "title": "Усилитель боковой зоны щита · справа",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 145,
+  "global_num": 145,
+  "origin_mm": [
+   1660.5,
+   964.0000000000001,
+   580.5
+  ],
+  "bbox": [
+   1652,
+   765.000004,
+   514,
+   1669,
+   1162.999996,
+   647
+  ],
+  "triangles": 912,
+  "pieces": 1,
+  "path": "Fit/145_shit_ramka_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "shit_vyshtamp_1": {
+  "key": "shit_vyshtamp_1",
+  "title": "Выштамповка щита моторного отсека 1",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 146,
+  "global_num": 146,
+  "origin_mm": [
+   1624.857142857143,
+   719,
+   -361
+  ],
+  "bbox": [
+   1611.857142,
+   669.080001,
+   -410.919999,
+   1637.857143,
+   768.919999,
+   -311.080001
+  ],
+  "triangles": 712,
+  "pieces": 1,
+  "path": "Fit/146_shit_vyshtamp_1_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "shit_vyshtamp_2": {
+  "key": "shit_vyshtamp_2",
+  "title": "Выштамповка щита моторного отсека 2",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 147,
+  "global_num": 147,
+  "origin_mm": [
+   1659.3934426229507,
+   934,
+   -411.99999999999994
+  ],
+  "bbox": [
+   1646.393442,
+   860.159998,
+   -485.840002,
+   1672.393443,
+   1007.840002,
+   -338.159998
+  ],
+  "triangles": 728,
+  "pieces": 1,
+  "path": "Fit/147_shit_vyshtamp_2_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "shit_vyshtamp_3": {
+  "key": "shit_vyshtamp_3",
+  "title": "Выштамповка щита моторного отсека 3",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 148,
+  "global_num": 148,
+  "origin_mm": [
+   1659.639344262295,
+   979,
+   371
+  ],
+  "bbox": [
+   1646.639344,
+   931.159999,
+   323.159999,
+   1672.639345,
+   1026.840001,
+   418.840001
+  ],
+  "triangles": 772,
+  "pieces": 1,
+  "path": "Fit/148_shit_vyshtamp_3_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "shit_vyshtamp_4": {
+  "key": "shit_vyshtamp_4",
+  "title": "Выштамповка щита моторного отсека 4",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 149,
+  "global_num": 149,
+  "origin_mm": [
+   1659.3934426229507,
+   934,
+   188
+  ],
+  "bbox": [
+   1646.393442,
+   907.999999,
+   161.999999,
+   1672.393443,
+   960.000001,
+   214.000001
+  ],
+  "triangles": 648,
+  "pieces": 1,
+  "path": "Fit/149_shit_vyshtamp_4_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "arka_mot_lev": {
+  "key": "arka_mot_lev",
+  "title": "Брызговик передней колёсной арки · слева",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 150,
+  "global_num": 150,
+  "origin_mm": [
+   1766.5,
+   512,
+   -772.5
+  ],
+  "bbox": [
+   1333.499999,
+   246.999996,
+   -939.999998,
+   2199.500001,
+   777.000004,
+   -604.99999
+  ],
+  "triangles": 4004,
+  "pieces": 1,
+  "path": "Fit/150_arka_mot_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "arka_mot_shcheka_lev": {
+  "key": "arka_mot_shcheka_lev",
+  "title": "Внутренняя стенка передней арки · слева",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 151,
+  "global_num": 151,
+  "origin_mm": [
+   1766.5,
+   482.5,
+   -605
+  ],
+  "bbox": [
+   1381.500005,
+   241.999997,
+   -607,
+   2151.499995,
+   723.000003,
+   -603
+  ],
+  "triangles": 832,
+  "pieces": 1,
+  "path": "Fit/151_arka_mot_shcheka_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "arka_mot_kosynka_lev": {
+  "key": "arka_mot_kosynka_lev",
+  "title": "Усилитель передней арки у порога · слева",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 152,
+  "global_num": 152,
+  "origin_mm": [
+   1459.5,
+   542,
+   -776
+  ],
+  "bbox": [
+   1342.251726,
+   350.999997,
+   -912,
+   1577,
+   733.000003,
+   -640
+  ],
+  "triangles": 1206,
+  "pieces": 1,
+  "path": "Fit/152_arka_mot_kosynka_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "arka_kant_lev": {
+  "key": "arka_kant_lev",
+  "title": "Кромка крепления переднего крыла · слева",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 153,
+  "global_num": 153,
+  "origin_mm": [
+   1766.5,
+   563.3,
+   -925.5
+  ],
+  "bbox": [
+   1315.9,
+   338,
+   -944,
+   2217.1,
+   788.6,
+   -907
+  ],
+  "triangles": 1766,
+  "pieces": 1,
+  "path": "Fit/153_arka_kant_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "arka_svyaz_lev": {
+  "key": "arka_svyaz_lev",
+  "title": "Косынка арки над лонжероном · слева",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 154,
+  "global_num": 154,
+  "origin_mm": [
+   1825.5,
+   496,
+   -566.5
+  ],
+  "bbox": [
+   1524.99999,
+   393.000003,
+   -606.999999,
+   2126.00001,
+   598.999997,
+   -526.000001
+  ],
+  "triangles": 210,
+  "pieces": 1,
+  "path": "Fit/154_arka_svyaz_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "chashka_pered_lev": {
+  "key": "chashka_pered_lev",
+  "title": "Чашка опоры передней стойки · слева",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 155,
+  "global_num": 155,
+  "origin_mm": [
+   1824,
+   871.5000000000001,
+   -642
+  ],
+  "bbox": [
+   1679.405451,
+   739.999994,
+   -787.000002,
+   1968.594549,
+   1003.000006,
+   -496.999998
+  ],
+  "triangles": 2504,
+  "pieces": 1,
+  "path": "Fit/155_chashka_pered_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "chashka_venets_lev": {
+  "key": "chashka_venets_lev",
+  "title": "Опорное кольцо чашки · слева",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 156,
+  "global_num": 156,
+  "origin_mm": [
+   1824,
+   996,
+   -642
+  ],
+  "bbox": [
+   1739.29032,
+   993,
+   -727,
+   1908.70968,
+   999,
+   -557
+  ],
+  "triangles": 772,
+  "pieces": 1,
+  "path": "Fit/156_chashka_venets_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "chashka_bob_1_lev": {
+  "key": "chashka_bob_1_lev",
+  "title": "Усилитель крепления опоры стойки 1 · слева",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 157,
+  "global_num": 157,
+  "origin_mm": [
+   1824,
+   1000.5,
+   -704
+  ],
+  "bbox": [
+   1812.30087,
+   999,
+   -716,
+   1835.69913,
+   1002,
+   -692
+  ],
+  "triangles": 140,
+  "pieces": 1,
+  "path": "Fit/157_chashka_bob_1_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "chashka_bob_2_lev": {
+  "key": "chashka_bob_2_lev",
+  "title": "Усилитель крепления опоры стойки 2 · слева",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 158,
+  "global_num": 158,
+  "origin_mm": [
+   1770.306424965365,
+   1000.5,
+   -611
+  ],
+  "bbox": [
+   1758.607295,
+   999,
+   -623,
+   1782.005555,
+   1002,
+   -599
+  ],
+  "triangles": 140,
+  "pieces": 1,
+  "path": "Fit/158_chashka_bob_2_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "chashka_bob_3_lev": {
+  "key": "chashka_bob_3_lev",
+  "title": "Усилитель крепления опоры стойки 3 · слева",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 159,
+  "global_num": 159,
+  "origin_mm": [
+   1877.6935750346352,
+   1000.5,
+   -611
+  ],
+  "bbox": [
+   1865.994445,
+   999,
+   -623,
+   1889.392705,
+   1002,
+   -599
+  ],
+  "triangles": 140,
+  "pieces": 1,
+  "path": "Fit/159_chashka_bob_3_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "chashka_raskos_lev": {
+  "key": "chashka_raskos_lev",
+  "title": "Раскос чашки стойки · слева",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 160,
+  "global_num": 160,
+  "origin_mm": [
+   1767,
+   802.5000000000001,
+   -584
+  ],
+  "bbox": [
+   1629.929123,
+   684.758616,
+   -658.000001,
+   1949.999998,
+   963.999998,
+   -509.999999
+  ],
+  "triangles": 806,
+  "pieces": 1,
+  "path": "Fit/160_chashka_raskos_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "panel_kryla_vnutr_lev": {
+  "key": "panel_kryla_vnutr_lev",
+  "title": "Внутренняя панель переднего крыла · слева",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 161,
+  "global_num": 161,
+  "origin_mm": [
+   1901.5,
+   854,
+   -755.5
+  ],
+  "bbox": [
+   1589.373138,
+   648.000007,
+   -791.3209,
+   2254.999997,
+   1054.347447,
+   -715.000001
+  ],
+  "triangles": 3012,
+  "pieces": 1,
+  "path": "Fit/161_panel_kryla_vnutr_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "opora_kryla_verh_lev": {
+  "key": "opora_kryla_verh_lev",
+  "title": "Верхний усилитель переднего крыла · слева",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 162,
+  "global_num": 162,
+  "origin_mm": [
+   1891.5000000000002,
+   937,
+   -756.5
+  ],
+  "bbox": [
+   1573.000011,
+   801.999996,
+   -815.555556,
+   2209.999989,
+   1072.000004,
+   -685.000001
+  ],
+  "triangles": 514,
+  "pieces": 1,
+  "path": "Fit/162_opora_kryla_verh_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "opora_kryla_bort_lev": {
+  "key": "opora_kryla_bort_lev",
+  "title": "Отбортовка верхней опоры крыла · слева",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 163,
+  "global_num": 163,
+  "origin_mm": [
+   1723.0000000000002,
+   1080.5,
+   -810
+  ],
+  "bbox": [
+   1602.999998,
+   1055.999999,
+   -814,
+   1843.000002,
+   1105.000001,
+   -806
+  ],
+  "triangles": 1028,
+  "pieces": 1,
+  "path": "Fit/163_opora_kryla_bort_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "lonzheron_pered_lev": {
+  "key": "lonzheron_pered_lev",
+  "title": "Передний лонжерон · слева",
+  "category": "Лонжероны",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 164,
+  "global_num": 164,
+  "origin_mm": [
+   1951.5,
+   444,
+   -495.49999999999994
+  ],
+  "bbox": [
+   1520.000017,
+   316.000004,
+   -566.000002,
+   2382.999983,
+   571.999996,
+   -424.999998
+  ],
+  "triangles": 348,
+  "pieces": 1,
+  "path": "Fit/164_lonzheron_pered_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "lonzheron_pered_verh_lev": {
+  "key": "lonzheron_pered_verh_lev",
+  "title": "Верхняя отбортовка лонжерона · слева",
+  "category": "Лонжероны",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 165,
+  "global_num": 165,
+  "origin_mm": [
+   1951.5,
+   484.5,
+   -495.49999999999994
+  ],
+  "bbox": [
+   1520.000017,
+   402.5,
+   -582,
+   2382.999983,
+   566.5,
+   -409
+  ],
+  "triangles": 212,
+  "pieces": 1,
+  "path": "Fit/165_lonzheron_pered_verh_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "lonzheron_pered_niz_lev": {
+  "key": "lonzheron_pered_niz_lev",
+  "title": "Нижняя отбортовка лонжерона · слева",
+  "category": "Лонжероны",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 166,
+  "global_num": 166,
+  "origin_mm": [
+   1951.5,
+   391,
+   -495.49999999999994
+  ],
+  "bbox": [
+   1520.000017,
+   321.5,
+   -582,
+   2382.999983,
+   460.5,
+   -409
+  ],
+  "triangles": 212,
+  "pieces": 1,
+  "path": "Fit/166_lonzheron_pered_niz_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "lonzheron_pered_bok_lev": {
+  "key": "lonzheron_pered_bok_lev",
+  "title": "Боковая накладка переднего лонжерона · слева",
+  "category": "Лонжероны",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 167,
+  "global_num": 167,
+  "origin_mm": [
+   1959.4999999999998,
+   455,
+   -436.16666666666663
+  ],
+  "bbox": [
+   1612.000004,
+   355.000004,
+   -452.999996,
+   2306.999996,
+   554.999996,
+   -419.333336
+  ],
+  "triangles": 2264,
+  "pieces": 1,
+  "path": "Fit/167_lonzheron_pered_bok_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "lonzheron_pered_torec_lev": {
+  "key": "lonzheron_pered_torec_lev",
+  "title": "Фланец крепления переднего энергопоглотителя · слева",
+  "category": "Лонжероны",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 168,
+  "global_num": 168,
+  "origin_mm": [
+   2385.5,
+   510.5,
+   -510
+  ],
+  "bbox": [
+   2381,
+   411.000002,
+   -585.999999,
+   2390,
+   609.999998,
+   -434.000001
+  ],
+  "triangles": 1614,
+  "pieces": 1,
+  "path": "Fit/168_lonzheron_pered_torec_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "opora_ramki_radiatora_lev": {
+  "key": "opora_ramki_radiatora_lev",
+  "title": "Боковая стойка рамки радиатора · слева",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 169,
+  "global_num": 169,
+  "origin_mm": [
+   2326,
+   633.5,
+   -498.99999999999994
+  ],
+  "bbox": [
+   2276.999998,
+   329.000005,
+   -543,
+   2375.000002,
+   937.999995,
+   -455
+  ],
+  "triangles": 194,
+  "pieces": 1,
+  "path": "Fit/169_opora_ramki_radiatora_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "shit_pod_faroy_lev": {
+  "key": "shit_pod_faroy_lev",
+  "title": "Щиток под блок-фарой · слева",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 170,
+  "global_num": 170,
+  "origin_mm": [
+   2227,
+   726.5,
+   -664
+  ],
+  "bbox": [
+   2103.000001,
+   647.000002,
+   -828.999996,
+   2350.999999,
+   805.999998,
+   -504.673861
+  ],
+  "triangles": 236,
+  "pieces": 1,
+  "path": "Fit/170_shit_pod_faroy_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "balka_opory_fary_lev": {
+  "key": "balka_opory_fary_lev",
+  "title": "Усилитель опоры блок-фары · слева",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 171,
+  "global_num": 171,
+  "origin_mm": [
+   2233.5,
+   787,
+   -636
+  ],
+  "bbox": [
+   2125.000001,
+   752.000001,
+   -788.999995,
+   2341.999999,
+   821.999999,
+   -483.000005
+  ],
+  "triangles": 116,
+  "pieces": 1,
+  "path": "Fit/171_balka_opory_fary_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "krepl_fary_1_lev": {
+  "key": "krepl_fary_1_lev",
+  "title": "Приварной кронштейн фары 1 · слева",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 172,
+  "global_num": 172,
+  "origin_mm": [
+   2314.5,
+   827.9999999999999,
+   -535
+  ],
+  "bbox": [
+   2311,
+   802.212767,
+   -561.000001,
+   2318,
+   873.999999,
+   -518.627118
+  ],
+  "triangles": 388,
+  "pieces": 1,
+  "path": "Fit/172_krepl_fary_1_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "krepl_fary_2_lev": {
+  "key": "krepl_fary_2_lev",
+  "title": "Приварной кронштейн фары 2 · слева",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 173,
+  "global_num": 173,
+  "origin_mm": [
+   2159.5,
+   847,
+   -762
+  ],
+  "bbox": [
+   2156,
+   801.000001,
+   -788.000001,
+   2163,
+   892.999999,
+   -735.999999
+  ],
+  "triangles": 542,
+  "pieces": 1,
+  "path": "Fit/173_krepl_fary_2_lev_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "arka_mot_prav": {
+  "key": "arka_mot_prav",
+  "title": "Брызговик передней колёсной арки · справа",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 174,
+  "global_num": 174,
+  "origin_mm": [
+   1766.5,
+   512,
+   772.5
+  ],
+  "bbox": [
+   1333.499999,
+   246.999996,
+   604.999978,
+   2199.500001,
+   777.000004,
+   939.999998
+  ],
+  "triangles": 3992,
+  "pieces": 1,
+  "path": "Fit/174_arka_mot_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "arka_mot_shcheka_prav": {
+  "key": "arka_mot_shcheka_prav",
+  "title": "Внутренняя стенка передней арки · справа",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 175,
+  "global_num": 175,
+  "origin_mm": [
+   1766.5,
+   482.5,
+   605
+  ],
+  "bbox": [
+   1381.500005,
+   241.999997,
+   603,
+   2151.499995,
+   723.000003,
+   607
+  ],
+  "triangles": 832,
+  "pieces": 1,
+  "path": "Fit/175_arka_mot_shcheka_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "arka_mot_kosynka_prav": {
+  "key": "arka_mot_kosynka_prav",
+  "title": "Усилитель передней арки у порога · справа",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 176,
+  "global_num": 176,
+  "origin_mm": [
+   1459.5,
+   542,
+   776
+  ],
+  "bbox": [
+   1342.251726,
+   350.999997,
+   640,
+   1577,
+   733.000003,
+   912
+  ],
+  "triangles": 1204,
+  "pieces": 1,
+  "path": "Fit/176_arka_mot_kosynka_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "arka_kant_prav": {
+  "key": "arka_kant_prav",
+  "title": "Кромка крепления переднего крыла · справа",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 177,
+  "global_num": 177,
+  "origin_mm": [
+   1766.5,
+   563.3,
+   925.5
+  ],
+  "bbox": [
+   1315.9,
+   338,
+   907,
+   2217.1,
+   788.6,
+   944
+  ],
+  "triangles": 1766,
+  "pieces": 1,
+  "path": "Fit/177_arka_kant_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "arka_svyaz_prav": {
+  "key": "arka_svyaz_prav",
+  "title": "Косынка арки над лонжероном · справа",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 178,
+  "global_num": 178,
+  "origin_mm": [
+   1825.5,
+   496,
+   566.5
+  ],
+  "bbox": [
+   1524.99999,
+   393.000003,
+   526.000001,
+   2126.00001,
+   598.999997,
+   606.999999
+  ],
+  "triangles": 206,
+  "pieces": 1,
+  "path": "Fit/178_arka_svyaz_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "chashka_pered_prav": {
+  "key": "chashka_pered_prav",
+  "title": "Чашка опоры передней стойки · справа",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 179,
+  "global_num": 179,
+  "origin_mm": [
+   1824,
+   871.5000000000001,
+   642
+  ],
+  "bbox": [
+   1679.405451,
+   739.999994,
+   496.999998,
+   1968.594549,
+   1003.000006,
+   787.000002
+  ],
+  "triangles": 2504,
+  "pieces": 1,
+  "path": "Fit/179_chashka_pered_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "chashka_venets_prav": {
+  "key": "chashka_venets_prav",
+  "title": "Опорное кольцо чашки · справа",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 180,
+  "global_num": 180,
+  "origin_mm": [
+   1824,
+   996,
+   642
+  ],
+  "bbox": [
+   1739.29032,
+   993,
+   557,
+   1908.70968,
+   999,
+   727
+  ],
+  "triangles": 772,
+  "pieces": 1,
+  "path": "Fit/180_chashka_venets_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "chashka_bob_1_prav": {
+  "key": "chashka_bob_1_prav",
+  "title": "Усилитель крепления опоры стойки 1 · справа",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 181,
+  "global_num": 181,
+  "origin_mm": [
+   1824,
+   1000.5,
+   704
+  ],
+  "bbox": [
+   1812.30087,
+   999,
+   692,
+   1835.69913,
+   1002,
+   716
+  ],
+  "triangles": 140,
+  "pieces": 1,
+  "path": "Fit/181_chashka_bob_1_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "chashka_bob_2_prav": {
+  "key": "chashka_bob_2_prav",
+  "title": "Усилитель крепления опоры стойки 2 · справа",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 182,
+  "global_num": 182,
+  "origin_mm": [
+   1770.306424965365,
+   1000.5,
+   611
+  ],
+  "bbox": [
+   1758.607295,
+   999,
+   599,
+   1782.005555,
+   1002,
+   623
+  ],
+  "triangles": 140,
+  "pieces": 1,
+  "path": "Fit/182_chashka_bob_2_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "chashka_bob_3_prav": {
+  "key": "chashka_bob_3_prav",
+  "title": "Усилитель крепления опоры стойки 3 · справа",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 183,
+  "global_num": 183,
+  "origin_mm": [
+   1877.6935750346352,
+   1000.5,
+   611
+  ],
+  "bbox": [
+   1865.994445,
+   999,
+   599,
+   1889.392705,
+   1002,
+   623
+  ],
+  "triangles": 140,
+  "pieces": 1,
+  "path": "Fit/183_chashka_bob_3_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "chashka_raskos_prav": {
+  "key": "chashka_raskos_prav",
+  "title": "Раскос чашки стойки · справа",
+  "category": "Арки",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 184,
+  "global_num": 184,
+  "origin_mm": [
+   1767,
+   802.5000000000001,
+   584
+  ],
+  "bbox": [
+   1629.929123,
+   684.758616,
+   509.999999,
+   1949.999998,
+   963.999998,
+   658.000001
+  ],
+  "triangles": 800,
+  "pieces": 1,
+  "path": "Fit/184_chashka_raskos_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "panel_kryla_vnutr_prav": {
+  "key": "panel_kryla_vnutr_prav",
+  "title": "Внутренняя панель переднего крыла · справа",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 185,
+  "global_num": 185,
+  "origin_mm": [
+   1901.5,
+   854,
+   755.5
+  ],
+  "bbox": [
+   1589.373138,
+   648.000007,
+   715.000001,
+   2254.999997,
+   1054.347447,
+   791.3209
+  ],
+  "triangles": 3020,
+  "pieces": 1,
+  "path": "Fit/185_panel_kryla_vnutr_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "opora_kryla_verh_prav": {
+  "key": "opora_kryla_verh_prav",
+  "title": "Верхний усилитель переднего крыла · справа",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 186,
+  "global_num": 186,
+  "origin_mm": [
+   1891.5000000000002,
+   937,
+   756.5
+  ],
+  "bbox": [
+   1573.000011,
+   801.999996,
+   685.000001,
+   2209.999989,
+   1072.000004,
+   815.555556
+  ],
+  "triangles": 544,
+  "pieces": 1,
+  "path": "Fit/186_opora_kryla_verh_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "opora_kryla_bort_prav": {
+  "key": "opora_kryla_bort_prav",
+  "title": "Отбортовка верхней опоры крыла · справа",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 187,
+  "global_num": 187,
+  "origin_mm": [
+   1723.0000000000002,
+   1080.5,
+   810
+  ],
+  "bbox": [
+   1602.999998,
+   1055.999999,
+   806,
+   1843.000002,
+   1105.000001,
+   814
+  ],
+  "triangles": 1028,
+  "pieces": 1,
+  "path": "Fit/187_opora_kryla_bort_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "lonzheron_pered_prav": {
+  "key": "lonzheron_pered_prav",
+  "title": "Передний лонжерон · справа",
+  "category": "Лонжероны",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 188,
+  "global_num": 188,
+  "origin_mm": [
+   1951.5,
+   444,
+   495.49999999999994
+  ],
+  "bbox": [
+   1520.000017,
+   316.000004,
+   424.999998,
+   2382.999983,
+   571.999996,
+   566.000002
+  ],
+  "triangles": 342,
+  "pieces": 1,
+  "path": "Fit/188_lonzheron_pered_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "lonzheron_pered_verh_prav": {
+  "key": "lonzheron_pered_verh_prav",
+  "title": "Верхняя отбортовка лонжерона · справа",
+  "category": "Лонжероны",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 189,
+  "global_num": 189,
+  "origin_mm": [
+   1951.5,
+   484.5,
+   495.49999999999994
+  ],
+  "bbox": [
+   1520.000017,
+   402.5,
+   409,
+   2382.999983,
+   566.5,
+   582
+  ],
+  "triangles": 212,
+  "pieces": 1,
+  "path": "Fit/189_lonzheron_pered_verh_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "lonzheron_pered_niz_prav": {
+  "key": "lonzheron_pered_niz_prav",
+  "title": "Нижняя отбортовка лонжерона · справа",
+  "category": "Лонжероны",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 190,
+  "global_num": 190,
+  "origin_mm": [
+   1951.5,
+   391,
+   495.49999999999994
+  ],
+  "bbox": [
+   1520.000017,
+   321.5,
+   409,
+   2382.999983,
+   460.5,
+   582
+  ],
+  "triangles": 212,
+  "pieces": 1,
+  "path": "Fit/190_lonzheron_pered_niz_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "lonzheron_pered_bok_prav": {
+  "key": "lonzheron_pered_bok_prav",
+  "title": "Боковая накладка переднего лонжерона · справа",
+  "category": "Лонжероны",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 191,
+  "global_num": 191,
+  "origin_mm": [
+   1959.4999999999998,
+   455,
+   436.16666666666663
+  ],
+  "bbox": [
+   1612.000004,
+   355.000004,
+   419.333336,
+   2306.999996,
+   554.999996,
+   452.999996
+  ],
+  "triangles": 2264,
+  "pieces": 1,
+  "path": "Fit/191_lonzheron_pered_bok_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "lonzheron_pered_torec_prav": {
+  "key": "lonzheron_pered_torec_prav",
+  "title": "Фланец крепления переднего энергопоглотителя · справа",
+  "category": "Лонжероны",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 192,
+  "global_num": 192,
+  "origin_mm": [
+   2385.5,
+   510.5,
+   510
+  ],
+  "bbox": [
+   2381,
+   411.000002,
+   434.000001,
+   2390,
+   609.999998,
+   585.999999
+  ],
+  "triangles": 1614,
+  "pieces": 1,
+  "path": "Fit/192_lonzheron_pered_torec_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "opora_ramki_radiatora_prav": {
+  "key": "opora_ramki_radiatora_prav",
+  "title": "Боковая стойка рамки радиатора · справа",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 193,
+  "global_num": 193,
+  "origin_mm": [
+   2326,
+   633.5,
+   498.99999999999994
+  ],
+  "bbox": [
+   2276.999998,
+   329.000005,
+   455,
+   2375.000002,
+   937.999995,
+   543
+  ],
+  "triangles": 192,
+  "pieces": 1,
+  "path": "Fit/193_opora_ramki_radiatora_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "shit_pod_faroy_prav": {
+  "key": "shit_pod_faroy_prav",
+  "title": "Щиток под блок-фарой · справа",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 194,
+  "global_num": 194,
+  "origin_mm": [
+   2227,
+   726.5,
+   664
+  ],
+  "bbox": [
+   2103.000001,
+   647.000002,
+   504.673861,
+   2350.999999,
+   805.999998,
+   828.999996
+  ],
+  "triangles": 236,
+  "pieces": 1,
+  "path": "Fit/194_shit_pod_faroy_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "balka_opory_fary_prav": {
+  "key": "balka_opory_fary_prav",
+  "title": "Усилитель опоры блок-фары · справа",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 195,
+  "global_num": 195,
+  "origin_mm": [
+   2233.5,
+   787,
+   636
+  ],
+  "bbox": [
+   2125.000001,
+   752.000001,
+   483.000005,
+   2341.999999,
+   821.999999,
+   788.999995
+  ],
+  "triangles": 116,
+  "pieces": 1,
+  "path": "Fit/195_balka_opory_fary_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "krepl_fary_1_prav": {
+  "key": "krepl_fary_1_prav",
+  "title": "Приварной кронштейн фары 1 · справа",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 196,
+  "global_num": 196,
+  "origin_mm": [
+   2314.5,
+   827.9999999999999,
+   535
+  ],
+  "bbox": [
+   2311,
+   802.212767,
+   518.627118,
+   2318,
+   873.999999,
+   561.000001
+  ],
+  "triangles": 392,
+  "pieces": 1,
+  "path": "Fit/196_krepl_fary_1_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "krepl_fary_2_prav": {
+  "key": "krepl_fary_2_prav",
+  "title": "Приварной кронштейн фары 2 · справа",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 197,
+  "global_num": 197,
+  "origin_mm": [
+   2159.5,
+   847,
+   762
+  ],
+  "bbox": [
+   2156,
+   801.000001,
+   735.999999,
+   2163,
+   892.999999,
+   788.000001
+  ],
+  "triangles": 542,
+  "pieces": 1,
+  "path": "Fit/197_krepl_fary_2_prav_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_pod_rad": {
+  "key": "poperechina_pod_rad",
+  "title": "Нижняя поперечина рамки радиатора",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 198,
+  "global_num": 198,
+  "origin_mm": [
+   2345,
+   319,
+   0
+  ],
+  "bbox": [
+   2294,
+   268,
+   -562.999977,
+   2396,
+   370,
+   562.999977
+  ],
+  "triangles": 526,
+  "pieces": 1,
+  "path": "Fit/198_poperechina_pod_rad_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_verh_rad": {
+  "key": "poperechina_verh_rad",
+  "title": "Верхняя поперечина передка",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 199,
+  "global_num": 199,
+  "origin_mm": [
+   2321.5,
+   941.5,
+   0
+  ],
+  "bbox": [
+   2264.999997,
+   909,
+   -519.999999,
+   2378.000003,
+   974,
+   519.999999
+  ],
+  "triangles": 568,
+  "pieces": 1,
+  "path": "Fit/199_poperechina_verh_rad_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "poperechina_rad_nakladka": {
+  "key": "poperechina_rad_nakladka",
+  "title": "Перфорированная накладка нижней поперечины",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 200,
+  "global_num": 200,
+  "origin_mm": [
+   2395.5,
+   318,
+   0
+  ],
+  "bbox": [
+   2392,
+   303,
+   -489.000023,
+   2399,
+   333,
+   489.000023
+  ],
+  "triangles": 2928,
+  "pieces": 1,
+  "path": "Fit/200_poperechina_rad_nakladka_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "krepl_zamka_kapota": {
+  "key": "krepl_zamka_kapota",
+  "title": "Основание замка капота",
+  "category": "Передок",
+  "locked": true,
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "module": "tunder",
+  "num": 201,
+  "global_num": 201,
+  "origin_mm": [
+   2377,
+   940.4999999999999,
+   0
+  ],
+  "bbox": [
+   2372,
+   884.999999,
+   -83.999998,
+   2382,
+   996.000001,
+   83.999998
+  ],
+  "triangles": 1028,
+  "pieces": 1,
+  "path": "Fit/201_krepl_zamka_kapota_meshopt.glb",
+  "unit": "kuzov",
+  "variant": "Van L2H1",
+  "renault": "по VIN"
+ },
+ "polka_poroga_lev": {
+  "key": "polka_poroga_lev",
+  "num": 503,
+  "global_num": 503,
+  "origin_mm": [
+   -450,
+   359.81694173824155,
+   -823.4419417382417
+  ],
+  "title": "Верхняя полка короба грузового порога, слева",
+  "locked": true,
+  "variant": "Van L2H1",
+  "renault": "по VIN",
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "unit": "kuzov",
+  "category": "Пороги",
+  "module": "tunder",
+  "triangles": 124,
+  "pieces": 1,
+  "bbox": [
+   -1304.999996,
+   355.75,
+   -841.535356,
+   314.000012,
+   362.25,
+   -805
+  ],
+  "path": "Parts/503_polka_poroga_lev_meshopt.glb"
+ },
+ "zakat_poroga_lev": {
+  "key": "zakat_poroga_lev",
+  "num": 504,
+  "global_num": 504,
+  "origin_mm": [
+   20,
+   253.5171680624164,
+   -855.1394579843958
+  ],
+  "title": "Замыкающая панель нижнего шва порога, слева",
+  "locked": true,
+  "variant": "Van L2H1",
+  "renault": "по VIN",
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "unit": "kuzov",
+  "category": "Пороги",
+  "module": "tunder",
+  "triangles": 296,
+  "pieces": 1,
+  "bbox": [
+   -1304.999997,
+   243.884336,
+   -891.060587,
+   1344.999997,
+   263.15,
+   -819.000001
+  ],
+  "path": "Parts/504_zakat_poroga_lev_meshopt.glb"
+ },
+ "torec_poroga_lev": {
+  "key": "torec_poroga_lev",
+  "num": 505,
+  "global_num": 505,
+  "origin_mm": [
+   1343.5,
+   304,
+   -842.5
+  ],
+  "title": "Торец переднего порога у колёсной арки, слева",
+  "locked": true,
+  "variant": "Van L2H1",
+  "renault": "по VIN",
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "unit": "kuzov",
+  "category": "Пороги",
+  "module": "tunder",
+  "triangles": 76,
+  "pieces": 1,
+  "bbox": [
+   1342,
+   246.000003,
+   -889.999999,
+   1345,
+   361.999997,
+   -795.000001
+  ],
+  "path": "Parts/505_torec_poroga_lev_meshopt.glb"
+ },
+ "perehod_poroga_lev": {
+  "key": "perehod_poroga_lev",
+  "num": 506,
+  "global_num": 506,
+  "origin_mm": [
+   403.49999999999994,
+   287.5,
+   -851.5
+  ],
+  "title": "Переход наружных профилей порога под стойкой B, слева",
+  "locked": true,
+  "variant": "Van L2H1",
+  "renault": "по VIN",
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "unit": "kuzov",
+  "category": "Пороги",
+  "module": "tunder",
+  "triangles": 52,
+  "pieces": 1,
+  "bbox": [
+   402,
+   245,
+   -890.000001,
+   405,
+   330,
+   -812.999999
+  ],
+  "path": "Parts/506_perehod_poroga_lev_meshopt.glb"
+ },
+ "hvost_poroga_lev": {
+  "key": "hvost_poroga_lev",
+  "num": 507,
+  "global_num": 507,
+  "origin_mm": [
+   -2305,
+   396.49999999999994,
+   -872.9999999999999
+  ],
+  "title": "Наружная отбортовка за задней аркой, слева",
+  "locked": true,
+  "variant": "Van L2H1",
+  "renault": "по VIN",
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "unit": "kuzov",
+  "category": "Пороги",
+  "module": "tunder",
+  "triangles": 672,
+  "pieces": 1,
+  "bbox": [
+   -2454.999994,
+   356.849999,
+   -904,
+   -2155.399997,
+   436.150001,
+   -842
+  ],
+  "path": "Parts/507_hvost_poroga_lev_meshopt.glb"
+ },
+ "stupen_styk_lev": {
+  "key": "stupen_styk_lev",
+  "num": 508,
+  "global_num": 508,
+  "origin_mm": [
+   960.0000000000001,
+   391.50000000000006,
+   -668
+  ],
+  "title": "Соединительная полка пола и ступени, слева",
+  "locked": true,
+  "variant": "Van L2H1",
+  "renault": "по VIN",
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "unit": "kuzov",
+  "category": "Пол",
+  "module": "tunder",
+  "triangles": 268,
+  "pieces": 1,
+  "bbox": [
+   575.000005,
+   359.649999,
+   -699.999999,
+   1344.999995,
+   423.350001,
+   -636.000001
+  ],
+  "path": "Parts/508_stupen_styk_lev_meshopt.glb"
+ },
+ "polka_poroga_prav": {
+  "key": "polka_poroga_prav",
+  "num": 509,
+  "global_num": 509,
+  "origin_mm": [
+   -450,
+   359.81694173824155,
+   823.4419417382417
+  ],
+  "title": "Верхняя полка короба грузового порога, справа",
+  "locked": true,
+  "variant": "Van L2H1",
+  "renault": "по VIN",
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "unit": "kuzov",
+  "category": "Пороги",
+  "module": "tunder",
+  "triangles": 250,
+  "pieces": 1,
+  "bbox": [
+   -1304.999996,
+   355.75,
+   805,
+   314.000012,
+   362.25,
+   841.535356
+  ],
+  "path": "Parts/509_polka_poroga_prav_meshopt.glb"
+ },
+ "zakat_poroga_prav": {
+  "key": "zakat_poroga_prav",
+  "num": 510,
+  "global_num": 510,
+  "origin_mm": [
+   20,
+   253.5171680624164,
+   855.1394579843958
+  ],
+  "title": "Замыкающая панель нижнего шва порога, справа",
+  "locked": true,
+  "variant": "Van L2H1",
+  "renault": "по VIN",
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "unit": "kuzov",
+  "category": "Пороги",
+  "module": "tunder",
+  "triangles": 294,
+  "pieces": 1,
+  "bbox": [
+   -1304.999997,
+   243.884336,
+   819.000001,
+   1344.999997,
+   263.15,
+   891.060587
+  ],
+  "path": "Parts/510_zakat_poroga_prav_meshopt.glb"
+ },
+ "torec_poroga_prav": {
+  "key": "torec_poroga_prav",
+  "num": 511,
+  "global_num": 511,
+  "origin_mm": [
+   1343.5,
+   304,
+   842.5
+  ],
+  "title": "Торец переднего порога у колёсной арки, справа",
+  "locked": true,
+  "variant": "Van L2H1",
+  "renault": "по VIN",
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "unit": "kuzov",
+  "category": "Пороги",
+  "module": "tunder",
+  "triangles": 76,
+  "pieces": 1,
+  "bbox": [
+   1342,
+   246.000003,
+   795.000001,
+   1345,
+   361.999997,
+   889.999999
+  ],
+  "path": "Parts/511_torec_poroga_prav_meshopt.glb"
+ },
+ "perehod_poroga_prav": {
+  "key": "perehod_poroga_prav",
+  "num": 512,
+  "global_num": 512,
+  "origin_mm": [
+   403.49999999999994,
+   287.5,
+   851.5
+  ],
+  "title": "Переход наружных профилей порога под стойкой B, справа",
+  "locked": true,
+  "variant": "Van L2H1",
+  "renault": "по VIN",
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "unit": "kuzov",
+  "category": "Пороги",
+  "module": "tunder",
+  "triangles": 52,
+  "pieces": 1,
+  "bbox": [
+   402,
+   245,
+   812.999999,
+   405,
+   330,
+   890.000001
+  ],
+  "path": "Parts/512_perehod_poroga_prav_meshopt.glb"
+ },
+ "hvost_poroga_prav": {
+  "key": "hvost_poroga_prav",
+  "num": 513,
+  "global_num": 513,
+  "origin_mm": [
+   -2305,
+   396.49999999999994,
+   872.9999999999999
+  ],
+  "title": "Наружная отбортовка за задней аркой, справа",
+  "locked": true,
+  "variant": "Van L2H1",
+  "renault": "по VIN",
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "unit": "kuzov",
+  "category": "Пороги",
+  "module": "tunder",
+  "triangles": 672,
+  "pieces": 1,
+  "bbox": [
+   -2454.999994,
+   356.849999,
+   842,
+   -2155.399997,
+   436.150001,
+   904
+  ],
+  "path": "Parts/513_hvost_poroga_prav_meshopt.glb"
+ },
+ "stupen_styk_prav": {
+  "key": "stupen_styk_prav",
+  "num": 514,
+  "global_num": 514,
+  "origin_mm": [
+   960.0000000000001,
+   391.50000000000006,
+   668
+  ],
+  "title": "Соединительная полка пола и ступени, справа",
+  "locked": true,
+  "variant": "Van L2H1",
+  "renault": "по VIN",
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "unit": "kuzov",
+  "category": "Пол",
+  "module": "tunder",
+  "triangles": 268,
+  "pieces": 1,
+  "bbox": [
+   575.000005,
+   359.649999,
+   636.000001,
+   1344.999995,
+   423.350001,
+   699.999999
+  ],
+  "path": "Parts/514_stupen_styk_prav_meshopt.glb"
+ },
+ "styk_sd_zad": {
+  "key": "styk_sd_zad",
+  "num": 515,
+  "global_num": 515,
+  "origin_mm": [
+   -900.9411764705882,
+   1133,
+   865.3999999999999
+  ],
+  "title": "Загиб боковины к задней кромке сдвижного проёма",
+  "locked": true,
+  "variant": "Van L2H1",
+  "renault": "по VIN",
+  "offset_mm": [
+   0,
+   0,
+   0
+  ],
+  "unit": "kuzov",
+  "category": "Боковины",
+  "module": "tunder",
+  "triangles": 770,
+  "pieces": 1,
+  "bbox": [
+   -931.882352,
+   357.999982,
+   782.800001,
+   -883.199999,
+   1908.000018,
+   947.999999
+  ],
+  "path": "Parts/515_styk_sd_zad_meshopt.glb"
+ }
+}

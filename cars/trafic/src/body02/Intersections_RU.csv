@@ -1,0 +1,1504 @@
+﻿Вариант;Проверка;Объект A;Объект Б;Объём пересечения, мм³
+01;Внутри кузова;ramka_sd;karkas_vnutr_prav;6865177,5233085
+01;Внутри кузова;bok_portala_lev;stoika_d_lev;4033095,5479547
+01;Внутри кузова;bok_portala_prav;stoika_d_prav;4032856,1013820
+01;Внутри кузова;riel_kr_lev;karkas_vnutr_lev;3983313,8069510
+01;Внутри кузова;riel_kr_prav;karkas_vnutr_prav;3975092,9503711
+01;Внутри кузова;ramka_sd;stoika_c_prav;3594633,5972261
+01;Внутри кузова;usil_b_prav;ramka_sd;2698033,0378103
+01;Внутри кузова;bok_portala_prav;karkas_vnutr_prav;2377282,7251646
+01;Внутри кузова;bok_portala_lev;karkas_vnutr_lev;2377261,3361705
+01;Внутри кузова;usil_b_lev;karkas_vnutr_lev;2278706,7266510
+01;Внутри кузова;zadniy_portal;bok_portala_lev;2070914,3409932
+01;Внутри кузова;zadniy_portal;bok_portala_prav;2070911,7087772
+01;Внутри кузова;usil_b_prav;karkas_vnutr_prav;1941482,1250152
+01;Внутри кузова;stoika_d_prav;karkas_vnutr_prav;1918035,7368203
+01;Внутри кузова;stoika_d_lev;karkas_vnutr_lev;1918028,1680600
+01;Внутри кузова;ramka_pered_lev;usil_b_lev;1864636,4246739
+01;Внутри кузова;ramka_pered_prav;usil_b_prav;1864636,4246739
+01;Внутри кузова;porog_bok_lev;bokovina_lev;1677232,7435570
+01;Внутри кузова;stoika_a_prav;ramka_pered_prav;1667001,0795842
+01;Внутри кузова;stoika_a_lev;ramka_pered_lev;1667001,0795841
+01;Внутри кузова;stoika_c_prav;karkas_vnutr_prav;1467079,1422838
+01;Внутри кузова;stoika_c_lev;karkas_vnutr_lev;1389682,3041052
+01;Внутри кузова;stoika_a_lev;stoika_b_lev;1187774,5807426
+01;Внутри кузова;stoika_a_prav;stoika_b_prav;1187774,5807426
+01;Внутри кузова;riel_kr_prav;stoika_a_prav;1027434,6562816
+01;Внутри кузова;riel_kr_lev;stoika_a_lev;1027434,6562816
+01;Внутри кузова;riel_kr_lev;bokovina_lev;969914,9337019
+01;Внутри кузова;riel_kr_lev;krysha;864555,5228873
+01;Внутри кузова;riel_kr_prav;krysha;864552,4975815
+01;Внутри кузова;stoika_b_prav;ramka_sd;770922,4135424
+01;Внутри кузова;opora_kryla_verh_prav;bok_schita_prav;707235,8468410
+01;Внутри кузова;opora_kryla_verh_lev;bok_schita_lev;707235,8468410
+01;Внутри кузова;riel_kr_prav;bokovina_prav;705766,2451789
+01;Внутри кузова;ramka_pered_lev;stoika_b_lev;657556,1631448
+01;Внутри кузова;ramka_pered_prav;stoika_b_prav;657556,1631448
+01;Внутри кузова;lonzheron_pered_verh_prav;lonzheron_pered_prav;656533,2609215
+01;Внутри кузова;lonzheron_pered_verh_lev;lonzheron_pered_lev;656533,2609215
+01;Внутри кузова;lonzheron_pered_niz_prav;lonzheron_pered_prav;656533,2092780
+01;Внутри кузова;lonzheron_pered_niz_lev;lonzheron_pered_lev;656533,2092780
+01;Внутри кузова;porog_usil_lev;porog_bok_lev;639071,8492190
+01;Внутри кузова;porog_usil_prav;porog_bok_prav;639071,8492190
+01;Внутри кузова;porog_gruz_prav;ramka_sd;611223,3284155
+01;Внутри кузова;opora_ramki_radiatora_prav;lonzheron_pered_prav;593827,2470707
+01;Внутри кузова;opora_ramki_radiatora_lev;lonzheron_pered_lev;593827,2470707
+01;Внутри кузова;riel_kr_lev;stoika_b_lev;544651,6329641
+01;Внутри кузова;riel_kr_prav;stoika_b_prav;544651,6329641
+01;Внутри кузова;porog_bok_prav;bokovina_prav;393554,5571676
+01;Внутри кузова;porog_zad;bok_portala_prav;386644,5725374
+01;Внутри кузова;porog_zad;bok_portala_lev;386592,1560042
+01;Внутри кузова;usil_b_prav;stoika_b_prav;379757,9348696
+01;Внутри кузова;usil_b_lev;stoika_b_lev;379757,9348696
+01;Внутри кузова;riel_kr_prav;ramka_sd;375745,9497937
+01;Внутри кузова;porog_vnutr_lev;ramka_pered_lev;345241,6121586
+01;Внутри кузова;porog_vnutr_prav;ramka_pered_prav;345241,6121586
+01;Внутри кузова;zadniy_portal;stoika_d_prav;327082,0789193
+01;Внутри кузова;zadniy_portal;stoika_d_lev;327063,1747834
+01;Внутри кузова;stoika_b_lev;karkas_vnutr_lev;294420,4337531
+01;Внутри кузова;panel_kryla_vnutr_prav;bok_schita_prav;283519,9871526
+01;Внутри кузова;panel_kryla_vnutr_lev;bok_schita_lev;283519,9871526
+01;Внутри кузова;porog_usil_lev;porog_kabiny_lev;276665,3724895
+01;Внутри кузова;porog_usil_prav;porog_kabiny_prav;276665,3724895
+01;Внутри кузова;riel_kr_lev;stoika_c_lev;260306,8651500
+01;Внутри кузова;riel_kr_prav;stoika_c_prav;260144,9401448
+01;Внутри кузова;porog_usil_lev;bokovina_lev;252816,0885530
+01;Внутри кузова;opora_kryla_verh_prav;panel_kryla_vnutr_prav;235458,7420219
+01;Внутри кузова;opora_kryla_verh_lev;panel_kryla_vnutr_lev;235458,7420219
+01;Внутри кузова;ugolok_kr_prav;verh_stekla;232395,8551092
+01;Внутри кузова;ugolok_kr_lev;verh_stekla;232389,8487206
+01;Внутри кузова;stoika_b_prav;karkas_vnutr_prav;212576,2015038
+01;Внутри кузова;porog_gruz_prav;karkas_vnutr_prav;193197,2680269
+01;Внутри кузова;poperechina_pod_rad;opora_ramki_radiatora_prav;174589,1169120
+01;Внутри кузова;poperechina_pod_rad;opora_ramki_radiatora_lev;174589,1168266
+01;Внутри кузова;stoika_b_lev;bokovina_lev;171101,4640855
+01;Внутри кузова;stoika_a_lev;verh_stekla;169200,2463728
+01;Внутри кузова;stoika_a_prav;verh_stekla;169170,6896451
+01;Внутри кузова;porog_gruz_lev;karkas_vnutr_lev;168249,5504179
+01;Внутри кузова;ugolok_kr_prav;stoika_a_prav;160014,6299713
+01;Внутри кузова;ugolok_kr_lev;stoika_a_lev;160014,6299711
+01;Внутри кузова;riel_kr_prav;stoika_d_prav;147695,3189994
+01;Внутри кузова;riel_kr_lev;stoika_d_lev;147695,3189994
+01;Внутри кузова;porog_vnutr_prav;ramka_sd;146337,3874330
+01;Внутри кузова;pol_gruz_zad;porog_zad;139968,7889948
+01;Внутри кузова;zadniy_portal;riel_kr_prav;137869,6841761
+01;Внутри кузова;zadniy_portal;riel_kr_lev;137806,2960199
+01;Внутри кузова;porog_bok_prav;stoika_b_prav;131932,2338418
+01;Внутри кузова;porog_bok_lev;stoika_b_lev;131932,2338418
+01;Внутри кузова;stoika_a_prav;krysha;129886,2883091
+01;Внутри кузова;stoika_a_lev;krysha;129881,0285513
+01;Внутри кузова;verh_stekla;krysha;120833,0281666
+01;Внутри кузова;stupen_kab_lev;ramka_pered_lev;119932,4567350
+01;Внутри кузова;stupen_kab_prav;ramka_pered_prav;119932,4567350
+01;Внутри кузова;kant_kr_prav;riel_kr_prav;118815,3914635
+01;Внутри кузова;kant_kr_lev;riel_kr_lev;118518,8517127
+01;Внутри кузова;porog_kabiny_prav;stoika_b_prav;118431,0273174
+01;Внутри кузова;porog_kabiny_lev;stoika_b_lev;118431,0273174
+01;Внутри кузова;porog_zad;stoika_d_prav;115503,0580733
+01;Внутри кузова;porog_zad;stoika_d_lev;115499,5400982
+01;Внутри кузова;balka_opory_fary_lev;opora_ramki_radiatora_lev;110467,2729031
+01;Внутри кузова;balka_opory_fary_prav;opora_ramki_radiatora_prav;110467,2729031
+01;Внутри кузова;porog_sdvizhnoy_nastil;ramka_sd;107104,7793852
+01;Внутри кузова;bok_schita_lev;stoika_a_lev;98716,7158951
+01;Внутри кузова;bok_schita_prav;stoika_a_prav;98716,7158951
+01;Внутри кузова;shit_zagib_lev;ramka_pered_lev;97884,1887143
+01;Внутри кузова;shit_zagib_prav;ramka_pered_prav;97884,1887143
+01;Внутри кузова;krysha;bokovina_prav;94265,4691728
+01;Внутри кузова;poperechina_verh_rad;opora_ramki_radiatora_prav;94072,6835449
+01;Внутри кузова;poperechina_verh_rad;opora_ramki_radiatora_lev;94072,6835417
+01;Внутри кузова;krysha;bokovina_lev;94044,9462942
+01;Внутри кузова;poperechina_baya;shit_nad_mot;91778,2852652
+01;Внутри кузова;zadniy_portal;karkas_vnutr_prav;90324,1323573
+01;Внутри кузова;zadniy_portal;karkas_vnutr_lev;90261,7244024
+01;Внутри кузова;arka_mot_prav;ramka_pered_prav;88412,1652734
+01;Внутри кузова;arka_mot_lev;ramka_pered_lev;88412,1652734
+01;Внутри кузова;bok_portala_lev;riel_kr_lev;88275,7776694
+01;Внутри кузова;bok_portala_prav;riel_kr_prav;88269,0251054
+01;Внутри кузова;opora_kryla_bort_lev;bok_schita_lev;84262,6765044
+01;Внутри кузова;opora_kryla_bort_prav;bok_schita_prav;84262,6765044
+01;Внутри кузова;arka_mot_kosynka_prav;ramka_pered_prav;82980,6670801
+01;Внутри кузова;arka_mot_kosynka_lev;ramka_pered_lev;82980,6670801
+01;Внутри кузова;stupen_kab_prav;porog_kabiny_prav;81174,3012817
+01;Внутри кузова;stupen_kab_lev;porog_kabiny_lev;81174,3012817
+01;Внутри кузова;opora_petli_prav_1550;bok_portala_prav;77432,8082190
+01;Внутри кузова;opora_petli_lev_1550;bok_portala_lev;77432,8082190
+01;Внутри кузова;opora_petli_lev_839;bok_portala_lev;77432,8082183
+01;Внутри кузова;opora_petli_prav_839;bok_portala_prav;77432,8082183
+01;Внутри кузова;balka_opory_fary_prav;shit_pod_faroy_prav;77299,1778851
+01;Внутри кузова;balka_opory_fary_lev;shit_pod_faroy_lev;77299,1778851
+01;Внутри кузова;arka_mot_kosynka_prav;arka_mot_prav;77039,2970097
+01;Внутри кузова;arka_mot_kosynka_lev;arka_mot_lev;77039,2970097
+01;Внутри кузова;porog_bok_prav;porog_kabiny_prav;77001,2751429
+01;Внутри кузова;porog_bok_lev;porog_kabiny_lev;77001,2751429
+01;Внутри кузова;kant_kr_prav;krysha;68680,0121584
+01;Внутри кузова;kant_kr_lev;krysha;68333,2652208
+01;Внутри кузова;kozhuh_kolesa_zad_lev;karkas_vnutr_lev;67448,2268959
+01;Внутри кузова;kozhuh_kolesa_zad_prav;karkas_vnutr_prav;67448,1876670
+01;Внутри кузова;shit_ramka_lev;shit_motor;67400,4688608
+01;Внутри кузова;shit_ramka_prav;shit_motor;67282,1630063
+01;Внутри кузова;pol_bok_pered_lev;karkas_vnutr_lev;60689,8823917
+01;Внутри кузова;pol_bok_pered_prav;karkas_vnutr_prav;59334,7002456
+01;Внутри кузова;verh_stekla;ramka_pered_lev;53931,2078381
+01;Внутри кузова;verh_stekla;ramka_pered_prav;53900,6683831
+01;Внутри кузова;porog_usil_prav;bokovina_prav;52797,4620561
+01;Внутри кузова;porog_zad;karkas_vnutr_prav;49992,1255332
+01;Внутри кузова;porog_zad;karkas_vnutr_lev;49951,7349159
+01;Внутри кузова;poperechina_dna_07_lev;usil_b_lev;46931,1856123
+01;Внутри кузова;poperechina_dna_07_prav;usil_b_prav;46921,5761963
+01;Внутри кузова;ramka_pered_prav;porog_kabiny_prav;42188,7484976
+01;Внутри кузова;ramka_pered_lev;porog_kabiny_lev;42188,7484976
+01;Внутри кузова;bok_schita_lev;ramka_pered_lev;40544,3404913
+01;Внутри кузова;bok_schita_prav;ramka_pered_prav;40544,3404913
+01;Внутри кузова;duga_kr_3;krysha;40178,0690960
+01;Внутри кузова;duga_kr_2;krysha;40178,0690960
+01;Внутри кузова;duga_kr_1;krysha;40178,0690960
+01;Внутри кузова;duga_kr_4;krysha;40178,0690960
+01;Внутри кузова;lonzheron_pol_lev;porog_zad;39813,3293432
+01;Внутри кузова;lonzheron_pol_prav;porog_zad;39780,3488246
+01;Внутри кузова;ugolok_kr_lev;ramka_pered_lev;35882,6983486
+01;Внутри кузова;ugolok_kr_prav;ramka_pered_prav;35882,6983486
+01;Внутри кузова;stoika_a_lev;karkas_vnutr_lev;33705,4747583
+01;Внутри кузова;opora_ramki_radiatora_prav;lonzheron_pered_niz_prav;33530,2931230
+01;Внутри кузова;opora_ramki_radiatora_lev;lonzheron_pered_niz_lev;33530,2931230
+01;Внутри кузова;opora_ramki_radiatora_prav;lonzheron_pered_verh_prav;33530,2925930
+01;Внутри кузова;opora_ramki_radiatora_lev;lonzheron_pered_verh_lev;33530,2925930
+01;Внутри кузова;krepl_zamka_kapota;poperechina_verh_rad;33341,8766828
+01;Внутри кузова;porog_usil_zad_prav;bokovina_prav;32783,1598098
+01;Внутри кузова;porog_usil_zad_lev;bokovina_lev;32783,1138492
+01;Внутри кузова;opora_lev_1;krysha;29854,3072576
+01;Внутри кузова;opora_prav_1;krysha;29854,3072576
+01;Внутри кузова;opora_lev_3;krysha;29853,0740495
+01;Внутри кузова;opora_prav_3;krysha;29853,0740495
+01;Внутри кузова;opora_lev_2;krysha;29853,0740495
+01;Внутри кузова;opora_prav_2;krysha;29853,0740495
+01;Внутри кузова;porog_zad_prav;karkas_vnutr_prav;29737,8408055
+01;Внутри кузова;porog_zad_lev;karkas_vnutr_lev;29737,8408013
+01;Внутри кузова;lonzheron_pered_torec_prav;lonzheron_pered_prav;27441,6888749
+01;Внутри кузова;lonzheron_pered_torec_lev;lonzheron_pered_lev;27441,6888749
+01;Внутри кузова;porog_usil_prav;stoika_b_prav;25740,3583845
+01;Внутри кузова;porog_usil_lev;stoika_b_lev;25740,3583845
+01;Внутри кузова;stoika_a_prav;karkas_vnutr_prav;25731,0429970
+01;Внутри кузова;shit_vyshtamp_2;shit_motor;24886,6725366
+01;Внутри кузова;stupen_stenka_prav;usil_b_prav;24841,2614873
+01;Внутри кузова;stupen_stenka_lev;usil_b_lev;24841,2614873
+01;Внутри кузова;poperechina_rad_nakladka;poperechina_pod_rad;24771,3520031
+01;Внутри кузова;porog_vnutr_lev;stupen_kab_lev;24167,5252831
+01;Внутри кузова;porog_vnutr_prav;stupen_kab_prav;24167,5252831
+01;Внутри кузова;porog_vnutr_prav;porog_gruz_prav;24081,9879564
+01;Внутри кузова;porog_vnutr_lev;porog_gruz_lev;24081,9381409
+01;Внутри кузова;porog_sdvizhnoy_nastil;karkas_vnutr_prav;24014,2001452
+01;Внутри кузова;porog_gruz_prav;ramka_pered_prav;23626,3732309
+01;Внутри кузова;porog_zad_prav;porog_zad;23348,5588675
+01;Внутри кузова;porog_zad_lev;porog_zad;23344,8167275
+01;Внутри кузова;porog_gruz_lev;ramka_pered_lev;23121,9732174
+01;Внутри кузова;chashka_raskos_prav;chashka_pered_prav;22744,6537667
+01;Внутри кузова;chashka_raskos_lev;chashka_pered_lev;22744,6537667
+01;Внутри кузова;pol_bok_zad_lev;porog_zad;22644,5156982
+01;Внутри кузова;pol_bok_zad_prav;porog_zad;22636,7144235
+01;Внутри кузова;porog_gruz_prav;pol_bok_pered_prav;22431,2187352
+01;Внутри кузова;porog_vnutr_lev;usil_b_lev;21579,4114817
+01;Внутри кузова;porog_vnutr_prav;usil_b_prav;21579,2905582
+01;Внутри кузова;pol_bok_pered_lev;usil_b_lev;20014,3643288
+01;Внутри кузова;pol_bok_pered_prav;usil_b_prav;19992,0836189
+01;Внутри кузова;kant_kr_lev;stoika_a_lev;17749,2680963
+01;Внутри кузова;kant_kr_prav;stoika_a_prav;17749,2667589
+01;Внутри кузова;pol_gruz_zad;bok_portala_prav;17082,1992338
+01;Внутри кузова;pol_gruz_zad;bok_portala_lev;17058,4803123
+01;Внутри кузова;panel_kryla_vnutr_prav;chashka_pered_prav;16202,6397897
+01;Внутри кузова;panel_kryla_vnutr_lev;chashka_pered_lev;16202,6397897
+01;Внутри кузова;shit_nad_mot;shit_motor;15221,0473210
+01;Внутри кузова;porog_vnutr_prav;stoika_b_prav;15195,0913664
+01;Внутри кузова;porog_vnutr_lev;stoika_b_lev;15195,0913664
+01;Внутри кузова;porog_diafragma_1339_prav;ramka_pered_prav;15081,0849232
+01;Внутри кузова;porog_diafragma_1339_lev;ramka_pered_lev;15081,0849232
+01;Внутри кузова;opora_kryla_bort_lev;opora_kryla_verh_lev;14926,8580103
+01;Внутри кузова;opora_kryla_bort_prav;opora_kryla_verh_prav;14926,8580103
+01;Внутри кузова;riel_kr_prav;duga_kr_2;14613,9797088
+01;Внутри кузова;riel_kr_lev;duga_kr_2;14611,6298015
+01;Внутри кузова;balka_opory_fary_lev;panel_kryla_vnutr_lev;14551,4270404
+01;Внутри кузова;balka_opory_fary_prav;panel_kryla_vnutr_prav;14551,4270404
+01;Внутри кузова;riel_kr_lev;duga_kr_1;14538,2267807
+01;Внутри кузова;riel_kr_prav;duga_kr_1;14535,9559713
+01;Внутри кузова;riel_kr_prav;duga_kr_4;14528,8979525
+01;Внутри кузова;riel_kr_lev;duga_kr_4;14527,9853016
+01;Внутри кузова;riel_kr_lev;duga_kr_3;14527,2929328
+01;Внутри кузова;riel_kr_prav;duga_kr_3;14526,4473563
+01;Внутри кузова;kozhuh_kolesa_zad_prav;bokovina_prav;14520,3504390
+01;Внутри кузова;kozhuh_kolesa_zad_lev;bokovina_lev;14520,3504390
+01;Внутри кузова;shit_nad_mot;bok_schita_lev;14512,8479116
+01;Внутри кузова;riel_kr_lev;duga_kr_5;14036,9729295
+01;Внутри кузова;riel_kr_prav;duga_kr_5;14036,9729295
+01;Внутри кузова;porog_diafragma_1130_lev;ramka_pered_lev;13890,3696830
+01;Внутри кузова;porog_diafragma_1130_prav;ramka_pered_prav;13890,3696830
+01;Внутри кузова;porog_diafragma_544_lev;ramka_pered_lev;13881,0146886
+01;Внутри кузова;porog_diafragma_544_prav;ramka_pered_prav;13881,0146886
+01;Внутри кузова;porog_usil_prav;porog_vnutr_prav;13780,0267240
+01;Внутри кузова;porog_usil_lev;porog_vnutr_lev;13780,0267240
+01;Внутри кузова;porog_zad;bokovina_prav;12934,7938341
+01;Внутри кузова;porog_zad;bokovina_lev;12892,7889281
+01;Внутри кузова;arka_mot_kosynka_lev;stupen_zagib_lev;12549,3042499
+01;Внутри кузова;arka_mot_kosynka_prav;stupen_zagib_prav;12549,3042499
+01;Внутри кузова;porog_gruz_prav;usil_b_prav;12328,8947674
+01;Внутри кузова;arka_zad_opora_pered_prav;porog_bok_prav;12039,2301338
+01;Внутри кузова;arka_zad_opora_pered_lev;porog_bok_lev;12039,2301338
+01;Внутри кузова;porog_gruz_lev;stoika_b_lev;11995,4136060
+01;Внутри кузова;porog_gruz_prav;stoika_b_prav;11804,0873467
+01;Внутри кузова;opora_kryla_verh_prav;shit_zagib_prav;11388,0334293
+01;Внутри кузова;opora_kryla_verh_lev;shit_zagib_lev;11388,0334293
+01;Внутри кузова;stoika_a_prav;duga_kr_5;11188,6946465
+01;Внутри кузова;stoika_a_lev;duga_kr_5;11188,6946465
+01;Внутри кузова;porog_kabiny_lev;bokovina_lev;11185,7549435
+01;Внутри кузова;stupen_usilitel_lev;stupen_kab_lev;11051,8381094
+01;Внутри кузова;stupen_usilitel_prav;stupen_kab_prav;11051,8381094
+01;Внутри кузова;shit_vyshtamp_3;shit_motor;10999,6199611
+01;Внутри кузова;porog_gruz_lev;usil_b_lev;10998,4512998
+01;Внутри кузова;shit_pod_faroy_lev;panel_kryla_vnutr_lev;10943,1042208
+01;Внутри кузова;shit_pod_faroy_prav;panel_kryla_vnutr_prav;10943,1042208
+01;Внутри кузова;pol_bok_zad_prav;karkas_vnutr_prav;10761,8556565
+01;Внутри кузова;pol_bok_zad_lev;karkas_vnutr_lev;10761,8556518
+01;Внутри кузова;riel_kr_prav;usil_b_prav;10280,4616874
+01;Внутри кузова;shit_nad_mot;bok_schita_prav;10278,0493317
+01;Внутри кузова;pol_kab_perehod;pol_gruz_pered;10255,9770079
+01;Внутри кузова;riel_kr_lev;usil_b_lev;10254,0756906
+01;Внутри кузова;poperechina_baya;shit_motor;10013,2883273
+01;Внутри кузова;panel_kryla_vnutr_prav;arka_mot_prav;9877,0968839
+01;Внутри кузова;panel_kryla_vnutr_lev;arka_mot_lev;9877,0968839
+01;Внутри кузова;porog_sdvizhnoy_nastil;stoika_c_prav;9448,2319210
+01;Внутри кузова;arka_svyaz_lev;arka_mot_shcheka_lev;9200,0966170
+01;Внутри кузова;arka_svyaz_prav;arka_mot_shcheka_prav;9200,0966170
+01;Внутри кузова;porog_usil_lev;ramka_pered_lev;9144,0201128
+01;Внутри кузова;porog_usil_prav;ramka_pered_prav;9144,0201128
+01;Внутри кузова;poperechina_dna_07_prav;ramka_sd;9104,0965668
+01;Внутри кузова;panel_kryla_vnutr_lev;shit_zagib_lev;8708,3785242
+01;Внутри кузова;panel_kryla_vnutr_prav;shit_zagib_prav;8708,3785242
+01;Внутри кузова;poperechina_dna_05_prav;ramka_sd;8482,8290418
+01;Внутри кузова;arka_zad_bort_lev;kozhuh_kolesa_zad_lev;8357,4357204
+01;Внутри кузова;arka_zad_bort_prav;kozhuh_kolesa_zad_prav;8357,4357204
+01;Внутри кузова;krepl_fary_1_lev;balka_opory_fary_lev;8322,4290259
+01;Внутри кузова;krepl_fary_1_prav;balka_opory_fary_prav;8322,4290259
+01;Внутри кузова;poperechina_dna_06_prav;ramka_sd;8022,7438326
+01;Внутри кузова;porog_usil_prav;stupen_kab_prav;7354,6597001
+01;Внутри кузова;porog_usil_lev;stupen_kab_lev;7354,6597001
+01;Внутри кузова;kozhuh_kolesa_zad_lev;arka_zad_opora_pered_lev;7294,7087311
+01;Внутри кузова;kozhuh_kolesa_zad_prav;arka_zad_opora_pered_prav;7294,7087311
+01;Внутри кузова;kozhuh_kolesa_zad_prav;arka_zad_opora_zad_prav;7294,4721263
+01;Внутри кузова;kozhuh_kolesa_zad_lev;arka_zad_opora_zad_lev;7294,4721263
+01;Внутри кузова;krysha;stoika_b_prav;7098,2577627
+01;Внутри кузова;krysha;stoika_b_lev;7098,2539774
+01;Внутри кузова;porog_gruz_lev;pol_bok_pered_lev;6971,3046635
+01;Внутри кузова;arka_mot_lev;porog_diafragma_1339_lev;6844,1212251
+01;Внутри кузова;arka_mot_prav;porog_diafragma_1339_prav;6844,1212251
+01;Внутри кузова;porog_zad_lev;stoika_d_lev;6811,4054056
+01;Внутри кузова;porog_zad_prav;stoika_d_prav;6811,4054056
+01;Внутри кузова;krepl_fary_1_lev;opora_ramki_radiatora_lev;6635,0562789
+01;Внутри кузова;krepl_fary_1_prav;opora_ramki_radiatora_prav;6635,0562789
+01;Внутри кузова;arka_zad_bort_prav;pol_gruz_zad;6428,3556899
+01;Внутри кузова;arka_zad_bort_lev;pol_gruz_zad;6428,3556899
+01;Внутри кузова;krepl_fary_2_lev;opora_kryla_verh_lev;6067,3120176
+01;Внутри кузова;krepl_fary_2_prav;opora_kryla_verh_prav;6067,3120176
+01;Внутри кузова;stupen_zagib_prav;ramka_pered_prav;5926,7675777
+01;Внутри кузова;stupen_zagib_lev;ramka_pered_lev;5926,7675777
+01;Внутри кузова;lonzheron_pered_bok_prav;lonzheron_pered_verh_prav;5770,3028743
+01;Внутри кузова;lonzheron_pered_bok_lev;lonzheron_pered_verh_lev;5770,3028743
+01;Внутри кузова;porog_diafragma_m420_prav;porog_bok_prav;5760,8057429
+01;Внутри кузова;porog_diafragma_m420_lev;porog_bok_lev;5760,8057429
+01;Внутри кузова;porog_diafragma_m987_lev;porog_bok_lev;5756,0545831
+01;Внутри кузова;porog_diafragma_m987_prav;porog_bok_prav;5756,0545831
+01;Внутри кузова;porog_diafragma_325_lev;porog_bok_lev;5754,5501169
+01;Внутри кузова;porog_diafragma_325_prav;porog_bok_prav;5754,5501169
+01;Внутри кузова;porog_diafragma_m1302_prav;porog_bok_prav;5753,2513103
+01;Внутри кузова;porog_diafragma_m1302_lev;porog_bok_lev;5753,2513103
+01;Внутри кузова;shit_vyshtamp_1;shit_motor;5749,2510004
+01;Внутри кузова;arka_mot_lev;stupen_zagib_lev;5652,7526006
+01;Внутри кузова;arka_mot_prav;stupen_zagib_prav;5652,7526006
+01;Внутри кузова;stoika_a_lev;bokovina_lev;5068,0999155
+01;Внутри кузова;styk_boka_lev;bokovina_lev;4589,8930158
+01;Внутри кузова;porog_vnutr_zad_prav;porog_zad_prav;4078,2847311
+01;Внутри кузова;porog_vnutr_zad_lev;porog_zad_lev;4078,2847311
+01;Внутри кузова;kozhuh_kolesa_zad_prav;pol_gruz_zad;3931,2721856
+01;Внутри кузова;kozhuh_kolesa_zad_lev;pol_gruz_zad;3931,2721856
+01;Внутри кузова;poperechina_dna_09;pol_kab_prav;3786,4583180
+01;Внутри кузова;poperechina_dna_09;pol_kab_lev;3786,4583180
+01;Внутри кузова;shit_zagib_lev;shit_motor;3784,4887016
+01;Внутри кузова;shit_zagib_prav;shit_motor;3784,4887009
+01;Внутри кузова;stupen_kab_prav;usil_b_prav;3756,7754574
+01;Внутри кузова;stupen_kab_lev;usil_b_lev;3756,7754574
+01;Внутри кузова;opora_petli_prav_1550;stoika_d_prav;3632,1765306
+01;Внутри кузова;opora_petli_lev_1550;stoika_d_lev;3632,1765306
+01;Внутри кузова;shit_motor;pol_kab_lev;3551,4319340
+01;Внутри кузова;shit_motor;pol_kab_prav;3551,4319340
+01;Внутри кузова;chashka_pered_lev;arka_mot_lev;3537,7438864
+01;Внутри кузова;chashka_pered_prav;arka_mot_prav;3537,7438864
+01;Внутри кузова;arka_mot_shcheka_prav;shit_motor;3494,3217722
+01;Внутри кузова;stupen_usilitel_prav;ramka_pered_prav;3447,1416263
+01;Внутри кузова;stupen_usilitel_lev;ramka_pered_lev;3447,1416263
+01;Внутри кузова;stupen_zagib_lev;stupen_kab_lev;3385,4983029
+01;Внутри кузова;stupen_zagib_prav;stupen_kab_prav;3385,4983029
+01;Внутри кузова;arka_mot_shcheka_lev;shit_motor;3381,7209387
+01;Внутри кузова;arka_zad_opora_zad_lev;karkas_vnutr_lev;3181,2749526
+01;Внутри кузова;arka_zad_opora_zad_prav;karkas_vnutr_prav;3181,2749526
+01;Внутри кузова;stupen_stenka_lev;stupen_kab_lev;3168,1154696
+01;Внутри кузова;stupen_stenka_prav;stupen_kab_prav;3168,1154696
+01;Внутри кузова;shit_vyshtamp_4;shit_motor;3109,5277915
+01;Внутри кузова;arka_zad_opora_pered_lev;karkas_vnutr_lev;3091,2103641
+01;Внутри кузова;arka_zad_opora_pered_prav;karkas_vnutr_prav;3090,1049294
+01;Внутри кузова;lonzheron_kosynka_prav;lonzheron_pol_prav;3081,4764589
+01;Внутри кузова;lonzheron_kosynka_lev;lonzheron_pol_lev;3081,4764589
+01;Внутри кузова;krepl_fary_2_prav;balka_opory_fary_prav;2983,7937962
+01;Внутри кузова;krepl_fary_2_lev;balka_opory_fary_lev;2983,7937962
+01;Внутри кузова;porog_diafragma_544_prav;porog_kabiny_prav;2867,4123217
+01;Внутри кузова;porog_diafragma_544_lev;porog_kabiny_lev;2867,4123217
+01;Внутри кузова;porog_diafragma_1130_lev;porog_kabiny_lev;2855,0708980
+01;Внутри кузова;porog_diafragma_1130_prav;porog_kabiny_prav;2855,0708980
+01;Внутри кузова;porog_diafragma_1339_prav;stupen_zagib_prav;2812,9590942
+01;Внутри кузова;porog_diafragma_1339_lev;stupen_zagib_lev;2812,9590942
+01;Внутри кузова;lonzheron_pered_verh_lev;arka_svyaz_lev;2732,4610325
+01;Внутри кузова;lonzheron_pered_verh_prav;arka_svyaz_prav;2732,4610325
+01;Внутри кузова;pol_bok_pered_prav;ramka_sd;2713,5452344
+01;Внутри кузова;arka_mot_lev;shit_zagib_lev;2430,6490812
+01;Внутри кузова;arka_mot_prav;shit_zagib_prav;2430,6490812
+01;Внутри кузова;pol_bok_pered_lev;pol_gruz_pered;2405,7229875
+01;Внутри кузова;pol_bok_pered_prav;pol_gruz_pered;2405,7229871
+01;Внутри кузова;poperechina_dna_05_lev;lonzheron_pol_lev;2227,5393321
+01;Внутри кузова;poperechina_dna_05_prav;lonzheron_pol_prav;2227,5393321
+01;Внутри кузова;arka_mot_kosynka_prav;shit_zagib_prav;2208,4052323
+01;Внутри кузова;arka_mot_kosynka_lev;shit_zagib_lev;2208,4052323
+01;Внутри кузова;poperechina_dna_06_prav;lonzheron_pol_prav;2124,7645774
+01;Внутри кузова;poperechina_dna_06_lev;lonzheron_pol_lev;2124,7645774
+01;Внутри кузова;poperechina_dna_05;lonzheron_pol_lev;2096,2425915
+01;Внутри кузова;poperechina_dna_05;lonzheron_pol_prav;2096,2425915
+01;Внутри кузова;arka_kant_lev;arka_mot_lev;2088,2165818
+01;Внутри кузова;arka_kant_prav;arka_mot_prav;2088,2165818
+01;Внутри кузова;poperechina_dna_05_lev;karkas_vnutr_lev;2063,7129005
+01;Внутри кузова;poperechina_dna_07_prav;karkas_vnutr_prav;2042,0002952
+01;Внутри кузова;poperechina_dna_07_lev;karkas_vnutr_lev;2037,1368099
+01;Внутри кузова;poperechina_dna_06_lev;karkas_vnutr_lev;2029,2359428
+01;Внутри кузова;kozhuh_kolesa_zad_lev;porog_bok_lev;2024,9388950
+01;Внутри кузова;kozhuh_kolesa_zad_prav;porog_bok_prav;2024,9388950
+01;Внутри кузова;poperechina_dna_04_lev;karkas_vnutr_lev;2021,6213864
+01;Внутри кузова;poperechina_dna_04_prav;karkas_vnutr_prav;2020,4730756
+01;Внутри кузова;poperechina_dna_06_prav;karkas_vnutr_prav;2020,2140211
+01;Внутри кузова;poperechina_dna_05_prav;karkas_vnutr_prav;2019,3906331
+01;Внутри кузова;poperechina_dna_06;lonzheron_pol_prav;2018,2209612
+01;Внутри кузова;poperechina_dna_06;lonzheron_pol_lev;2018,2209612
+01;Внутри кузова;lonzheron_pered_torec_prav;lonzheron_pered_verh_prav;2005,7501350
+01;Внутри кузова;lonzheron_pered_torec_lev;lonzheron_pered_verh_lev;2005,7501350
+01;Внутри кузова;lonzheron_pered_torec_lev;lonzheron_pered_niz_lev;2005,7024377
+01;Внутри кузова;lonzheron_pered_torec_prav;lonzheron_pered_niz_prav;2005,7024377
+01;Внутри кузова;porog_gruz_lev;arka_zad_opora_pered_lev;1947,2012750
+01;Внутри кузова;porog_zad_lev;arka_zad_opora_zad_lev;1947,1807425
+01;Внутри кузова;porog_zad_prav;arka_zad_opora_zad_prav;1947,1807425
+01;Внутри кузова;porog_gruz_prav;arka_zad_opora_pered_prav;1939,6816185
+01;Внутри кузова;poperechina_dna_01;lonzheron_pol_prav;1924,3623413
+01;Внутри кузова;poperechina_dna_01;lonzheron_pol_lev;1924,3623413
+01;Внутри кузова;poperechina_dna_01_lev;karkas_vnutr_lev;1906,0359860
+01;Внутри кузова;poperechina_dna_01_prav;karkas_vnutr_prav;1906,0359823
+01;Внутри кузова;arka_mot_lev;stupen_kab_lev;1898,2652314
+01;Внутри кузова;arka_mot_prav;stupen_kab_prav;1898,2652314
+01;Внутри кузова;poperechina_dna_08_prav;lonzheron_pol_prav;1881,8074524
+01;Внутри кузова;poperechina_dna_08_lev;lonzheron_pol_lev;1881,8074524
+01;Внутри кузова;poperechina_dna_07_prav;lonzheron_pol_prav;1858,0364582
+01;Внутри кузова;poperechina_dna_07_lev;lonzheron_pol_lev;1858,0364582
+01;Внутри кузова;poperechina_dna_01_lev;lonzheron_pol_lev;1818,0936349
+01;Внутри кузова;poperechina_dna_01_prav;lonzheron_pol_prav;1818,0936349
+01;Внутри кузова;poperechina_dna_08;lonzheron_pol_prav;1810,4155033
+01;Внутри кузова;poperechina_dna_08;lonzheron_pol_lev;1810,4155033
+01;Внутри кузова;poperechina_dna_10_prav;lonzheron_pol_prav;1784,3739357
+01;Внутри кузова;poperechina_dna_10_lev;lonzheron_pol_lev;1784,3739357
+01;Внутри кузова;arka_mot_prav;porog_vnutr_prav;1764,9955922
+01;Внутри кузова;arka_mot_lev;porog_vnutr_lev;1764,9955922
+01;Внутри кузова;shit_motor;pol_tonnel;1741,9571040
+01;Внутри кузова;balka_opory_fary_lev;opora_kryla_verh_lev;1736,5496149
+01;Внутри кузова;balka_opory_fary_prav;opora_kryla_verh_prav;1736,5496149
+01;Внутри кузова;poperechina_dna_10;lonzheron_pol_prav;1732,6711923
+01;Внутри кузова;poperechina_dna_10;lonzheron_pol_lev;1732,6711923
+01;Внутри кузова;pol_kab_perehod;pol_bok_pered_prav;1673,7381339
+01;Внутри кузова;pol_kab_perehod;pol_bok_pered_lev;1673,7381339
+01;Внутри кузова;arka_zad_opora_pered_prav;bokovina_prav;1630,4519104
+01;Внутри кузова;arka_zad_opora_pered_lev;bokovina_lev;1630,4519104
+01;Внутри кузова;arka_zad_opora_zad_prav;bokovina_prav;1615,3258023
+01;Внутри кузова;arka_zad_opora_zad_lev;bokovina_lev;1615,3258023
+01;Внутри кузова;porog_usil_zad_prav;porog_vnutr_zad_prav;1586,0030444
+01;Внутри кузова;porog_usil_zad_lev;porog_vnutr_zad_lev;1586,0030444
+01;Внутри кузова;poperechina_dna_03;lonzheron_pol_lev;1572,2543016
+01;Внутри кузова;poperechina_dna_03;lonzheron_pol_prav;1572,2543016
+01;Внутри кузова;poperechina_dna_04_prav;lonzheron_pol_prav;1564,0514882
+01;Внутри кузова;poperechina_dna_04_lev;lonzheron_pol_lev;1564,0514882
+01;Внутри кузова;poperechina_dna_07;lonzheron_pol_lev;1499,9206891
+01;Внутри кузова;poperechina_dna_07;lonzheron_pol_prav;1499,9206891
+01;Внутри кузова;poperechina_dna_04;lonzheron_pol_prav;1497,8439947
+01;Внутри кузова;poperechina_dna_04;lonzheron_pol_lev;1497,8439947
+01;Внутри кузова;poperechina_dna_09_lev;lonzheron_pol_lev;1485,8332838
+01;Внутри кузова;poperechina_dna_09_prav;lonzheron_pol_prav;1485,8332838
+01;Внутри кузова;poperechina_dna_09_prav;pol_kab_prav;1416,3799047
+01;Внутри кузова;poperechina_dna_09_lev;pol_kab_lev;1416,3799047
+01;Внутри кузова;poperechina_dna_05;pol_gruz_pered;1389,6388797
+01;Внутри кузова;poperechina_dna_06;pol_gruz_pered;1389,6300468
+01;Внутри кузова;poperechina_dna_07;pol_gruz_pered;1389,6144444
+01;Внутри кузова;poperechina_dna_09;lonzheron_pol_lev;1351,1071959
+01;Внутри кузова;poperechina_dna_09;lonzheron_pol_prav;1351,1071959
+01;Внутри кузова;poperechina_dna_02;lonzheron_pol_lev;1314,4246998
+01;Внутри кузова;poperechina_dna_02;lonzheron_pol_prav;1314,4246998
+01;Внутри кузова;pol_bok_pered_lev;ramka_pered_lev;1313,2969848
+01;Внутри кузова;poperechina_dna_09;pol_tonnel;1313,1399896
+01;Внутри кузова;arka_zad_bort_prav;pol_bok_pered_prav;1292,7665191
+01;Внутри кузова;arka_zad_bort_lev;pol_bok_pered_lev;1292,7665191
+01;Внутри кузова;stoika_a_prav;bokovina_prav;1290,3778534
+01;Внутри кузова;pol_bok_pered_prav;ramka_pered_prav;1288,8463298
+01;Внутри кузова;arka_zad_bort_lev;pol_bok_zad_lev;1280,0163046
+01;Внутри кузова;arka_zad_bort_prav;pol_bok_zad_prav;1280,0163046
+01;Внутри кузова;poperechina_dna_01;pol_gruz_zad;1272,7755340
+01;Внутри кузова;arka_mot_prav;porog_usil_prav;1268,4597119
+01;Внутри кузова;arka_mot_lev;porog_usil_lev;1268,4597119
+01;Внутри кузова;poperechina_dna_02;pol_gruz_zad;1238,1944841
+01;Внутри кузова;poperechina_dna_03;pol_gruz_zad;1238,1897060
+01;Внутри кузова;porog_zad_lev;pol_bok_zad_lev;1238,0639008
+01;Внутри кузова;porog_zad_prav;pol_bok_zad_prav;1238,0639008
+01;Внутри кузова;pol_kab_perehod;usil_b_prav;1228,2082167
+01;Внутри кузова;pol_kab_perehod;usil_b_lev;1228,2082167
+01;Внутри кузова;arka_mot_kosynka_lev;bok_schita_lev;1177,8151057
+01;Внутри кузова;arka_mot_kosynka_prav;bok_schita_prav;1177,8151057
+01;Внутри кузова;porog_vnutr_lev;stupen_zagib_lev;1142,8759733
+01;Внутри кузова;porog_vnutr_prav;stupen_zagib_prav;1142,8759733
+01;Внутри кузова;arka_mot_shcheka_lev;pol_kab_lev;1120,3710462
+01;Внутри кузова;arka_mot_shcheka_prav;pol_kab_prav;1120,3710462
+01;Внутри кузова;poperechina_dna_04_prav;porog_gruz_prav;1090,4198018
+01;Внутри кузова;porog_usil_prav;porog_gruz_prav;1080,6015745
+01;Внутри кузова;porog_usil_lev;porog_gruz_lev;1080,5978286
+01;Внутри кузова;chashka_raskos_lev;shit_ramka_lev;1050,5497227
+01;Внутри кузова;chashka_raskos_prav;shit_ramka_prav;1050,5497227
+01;Внутри кузова;arka_mot_shcheka_prav;poperechina_dna_10_prav;1039,4271182
+01;Внутри кузова;arka_mot_shcheka_lev;poperechina_dna_10_lev;1039,4271182
+01;Внутри кузова;poperechina_dna_04_lev;porog_gruz_lev;1026,8291470
+01;Внутри кузова;poperechina_dna_05_lev;porog_gruz_lev;1026,8291169
+01;Внутри кузова;poperechina_dna_07_lev;porog_gruz_lev;1026,8291058
+01;Внутри кузова;poperechina_dna_06_lev;porog_gruz_lev;1026,8289604
+01;Внутри кузова;zadniy_portal;krysha;997,3741640
+01;Внутри кузова;poperechina_dna_01_prav;porog_zad_prav;969,7826594
+01;Внутри кузова;poperechina_dna_01_lev;porog_zad_lev;969,7826594
+01;Внутри кузова;arka_mot_kosynka_lev;stupen_kab_lev;963,2583518
+01;Внутри кузова;arka_mot_kosynka_prav;stupen_kab_prav;963,2583518
+01;Внутри кузова;arka_zad_opora_zad_lev;pol_bok_zad_lev;938,4192848
+01;Внутри кузова;arka_zad_opora_zad_prav;pol_bok_zad_prav;938,4192848
+01;Внутри кузова;arka_zad_opora_pered_prav;pol_bok_pered_prav;933,0077901
+01;Внутри кузова;arka_zad_opora_pered_lev;pol_bok_pered_lev;933,0077901
+01;Внутри кузова;stoika_b_prav;bokovina_prav;892,4869891
+01;Внутри кузова;porog_usil_zad_prav;arka_zad_opora_zad_prav;855,8926419
+01;Внутри кузова;porog_usil_zad_lev;arka_zad_opora_zad_lev;855,8926419
+01;Внутри кузова;kozhuh_kolesa_zad_lev;pol_bok_zad_lev;803,8512471
+01;Внутри кузова;kozhuh_kolesa_zad_prav;pol_bok_zad_prav;803,8512471
+01;Внутри кузова;kozhuh_kolesa_zad_lev;pol_bok_pered_lev;803,6204567
+01;Внутри кузова;kozhuh_kolesa_zad_prav;pol_bok_pered_prav;803,6204567
+01;Внутри кузова;lonzheron_pol_prav;pol_kab_prav;782,3428391
+01;Внутри кузова;lonzheron_pol_lev;pol_kab_lev;782,3428391
+01;Внутри кузова;poperechina_dna_07_lev;pol_bok_pered_lev;740,9107783
+01;Внутри кузова;porog_diafragma_m2161_lev;arka_zad_opora_zad_lev;728,9038407
+01;Внутри кузова;porog_diafragma_m2161_prav;arka_zad_opora_zad_prav;728,9038407
+01;Внутри кузова;lonzheron_pol_prav;pol_gruz_zad;713,6873785
+01;Внутри кузова;stupen_stenka_lev;ramka_pered_lev;713,1343558
+01;Внутри кузова;stupen_stenka_prav;ramka_pered_prav;713,1343558
+01;Внутри кузова;lonzheron_pol_lev;pol_gruz_zad;713,0777489
+01;Внутри кузова;porog_diafragma_m1302_lev;arka_zad_opora_pered_lev;697,8604128
+01;Внутри кузова;porog_diafragma_m1302_prav;arka_zad_opora_pered_prav;697,8604128
+01;Внутри кузова;poperechina_dna_04;pol_gruz_zad;697,2196912
+01;Внутри кузова;poperechina_dna_04;pol_gruz_pered;694,8156809
+01;Внутри кузова;stupen_stenka_lev;pol_bok_pered_lev;675,9772200
+01;Внутри кузова;stupen_stenka_prav;pol_bok_pered_prav;675,9772200
+01;Внутри кузова;arka_mot_prav;poperechina_dna_10_prav;625,5215489
+01;Внутри кузова;arka_mot_lev;poperechina_dna_10_lev;625,5215489
+01;Внутри кузова;poperechina_dna_04_prav;pol_bok_pered_prav;624,3929531
+01;Внутри кузова;poperechina_dna_04_lev;pol_bok_pered_lev;624,3929531
+01;Внутри кузова;arka_mot_lev;shit_motor;617,1290600
+01;Внутри кузова;arka_mot_prav;shit_motor;612,3283739
+01;Внутри кузова;porog_diafragma_1130_lev;porog_vnutr_lev;598,8559479
+01;Внутри кузова;porog_diafragma_m2161_prav;porog_vnutr_zad_prav;598,8559479
+01;Внутри кузова;porog_diafragma_m2457_prav;porog_vnutr_zad_prav;598,8559479
+01;Внутри кузова;porog_diafragma_m1302_prav;porog_vnutr_prav;598,8559479
+01;Внутри кузова;porog_diafragma_m987_prav;porog_vnutr_prav;598,8559479
+01;Внутри кузова;porog_diafragma_1339_lev;porog_vnutr_lev;598,8559479
+01;Внутри кузова;porog_diafragma_544_lev;porog_vnutr_lev;598,8559479
+01;Внутри кузова;porog_diafragma_1130_prav;porog_vnutr_prav;598,8559479
+01;Внутри кузова;porog_diafragma_m420_prav;porog_vnutr_prav;598,8559479
+01;Внутри кузова;porog_diafragma_325_lev;porog_vnutr_lev;598,8559479
+01;Внутри кузова;porog_diafragma_544_prav;porog_vnutr_prav;598,8559479
+01;Внутри кузова;porog_diafragma_325_prav;porog_vnutr_prav;598,8559479
+01;Внутри кузова;porog_diafragma_m420_lev;porog_vnutr_lev;598,8559479
+01;Внутри кузова;porog_diafragma_m1302_lev;porog_vnutr_lev;598,8559479
+01;Внутри кузова;porog_diafragma_m987_lev;porog_vnutr_lev;598,8559479
+01;Внутри кузова;porog_diafragma_1339_prav;porog_vnutr_prav;598,8559479
+01;Внутри кузова;porog_diafragma_m2457_lev;porog_vnutr_zad_lev;598,8559479
+01;Внутри кузова;porog_diafragma_m2161_lev;porog_vnutr_zad_lev;598,8559479
+01;Внутри кузова;stupen_stenka_prav;porog_gruz_prav;592,8331897
+01;Внутри кузова;poperechina_dna_01_lev;pol_bok_zad_lev;591,0625796
+01;Внутри кузова;poperechina_dna_01_prav;pol_bok_zad_prav;591,0625796
+01;Внутри кузова;poperechina_dna_05_lev;pol_bok_pered_lev;582,2746447
+01;Внутри кузова;poperechina_dna_06_lev;pol_bok_pered_lev;582,2746295
+01;Внутри кузова;porog_vnutr_zad_prav;arka_zad_opora_zad_prav;516,8380001
+01;Внутри кузова;porog_vnutr_zad_lev;arka_zad_opora_zad_lev;516,8380001
+01;Внутри кузова;porog_diafragma_325_lev;usil_b_lev;515,2826545
+01;Внутри кузова;porog_diafragma_325_prav;usil_b_prav;515,2826545
+01;Внутри кузова;pol_bok_zad_lev;pol_gruz_zad;482,8563545
+01;Внутри кузова;pol_bok_zad_prav;pol_gruz_zad;482,8563545
+01;Внутри кузова;chashka_raskos_prav;arka_mot_shcheka_prav;476,6675825
+01;Внутри кузова;chashka_raskos_lev;arka_mot_shcheka_lev;476,6675825
+01;Внутри кузова;porog_diafragma_m987_lev;bokovina_lev;472,9412646
+01;Внутри кузова;porog_diafragma_m987_prav;bokovina_prav;472,9412646
+01;Внутри кузова;porog_diafragma_m420_lev;bokovina_lev;472,9158434
+01;Внутри кузова;porog_diafragma_325_lev;bokovina_lev;472,9158434
+01;Внутри кузова;porog_sdvizhnoy_nastil;usil_b_prav;466,2763883
+01;Внутри кузова;stupen_kab_lev;pol_kab_lev;445,3215890
+01;Внутри кузова;stupen_kab_prav;pol_kab_prav;445,3215890
+01;Внутри кузова;pol_bok_pered_lev;pol_gruz_zad;440,8972341
+01;Внутри кузова;pol_bok_pered_prav;pol_gruz_zad;440,8972340
+01;Внутри кузова;poperechina_dna_05_prav;pol_bok_pered_prav;395,7101319
+01;Внутри кузова;poperechina_dna_07_prav;pol_bok_pered_prav;394,7295142
+01;Внутри кузова;lonzheron_pered_prav;arka_svyaz_prav;386,8691284
+01;Внутри кузова;lonzheron_pered_lev;arka_svyaz_lev;386,8691284
+01;Внутри кузова;porog_diafragma_m420_prav;ramka_sd;386,0788126
+01;Внутри кузова;porog_diafragma_325_prav;ramka_sd;379,4366382
+01;Внутри кузова;pol_bok_zad_prav;stoika_d_prav;374,9374171
+01;Внутри кузова;pol_bok_zad_lev;stoika_d_lev;374,9374171
+01;Внутри кузова;porog_usil_prav;stupen_zagib_prav;372,0998447
+01;Внутри кузова;porog_usil_lev;stupen_zagib_lev;372,0998447
+01;Внутри кузова;poperechina_dna_06_prav;pol_bok_pered_prav;354,8008476
+01;Внутри кузова;stupen_kab_prav;porog_gruz_prav;346,8359088
+01;Внутри кузова;stupen_kab_lev;porog_gruz_lev;346,8355435
+01;Внутри кузова;arka_mot_lev;pol_kab_lev;341,4138342
+01;Внутри кузова;arka_mot_prav;pol_kab_prav;341,4138342
+01;Внутри кузова;porog_kabiny_prav;bokovina_prav;309,8050280
+01;Внутри кузова;poperechina_dna_08;pol_kab_prav;308,9687305
+01;Внутри кузова;poperechina_dna_08;pol_kab_lev;308,9687305
+01;Внутри кузова;poperechina_dna_10;pol_kab_prav;308,9660929
+01;Внутри кузова;poperechina_dna_10;pol_kab_lev;308,9660929
+01;Внутри кузова;poperechina_dna_07_prav;pol_gruz_pered;286,4442437
+01;Внутри кузова;poperechina_dna_07_lev;pol_gruz_pered;286,4442401
+01;Внутри кузова;lonzheron_pol_prav;pol_gruz_pered;274,6891095
+01;Внутри кузова;lonzheron_pol_lev;pol_gruz_pered;273,8890794
+01;Внутри кузова;poperechina_dna_01_prav;pol_gruz_zad;259,0937282
+01;Внутри кузова;poperechina_dna_01_lev;pol_gruz_zad;259,0937282
+01;Внутри кузова;porog_vnutr_prav;arka_zad_opora_pered_prav;254,1834040
+01;Внутри кузова;porog_vnutr_lev;arka_zad_opora_pered_lev;254,1834040
+01;Внутри кузова;porog_usil_prav;arka_zad_opora_pered_prav;250,3061918
+01;Внутри кузова;porog_usil_lev;arka_zad_opora_pered_lev;250,3061918
+01;Внутри кузова;arka_mot_kosynka_prav;porog_vnutr_prav;240,9071584
+01;Внутри кузова;arka_mot_kosynka_lev;porog_vnutr_lev;240,9071584
+01;Внутри кузова;shit_zagib_lev;shit_nad_mot;231,6828809
+01;Внутри кузова;poperechina_dna_05_lev;pol_gruz_pered;226,5618565
+01;Внутри кузова;poperechina_dna_05_prav;pol_gruz_pered;226,5618565
+01;Внутри кузова;poperechina_dna_06_lev;pol_gruz_pered;226,5618526
+01;Внутри кузова;poperechina_dna_06_prav;pol_gruz_pered;226,5618526
+01;Внутри кузова;porog_bok_lev;styk_boka_lev;213,2131150
+01;Внутри кузова;shit_zagib_prav;shit_nad_mot;190,3580613
+01;Внутри кузова;porog_usil_zad_lev;porog_zad_lev;182,9996240
+01;Внутри кузова;porog_usil_zad_prav;porog_zad_prav;182,9996240
+01;Внутри кузова;poperechina_dna_04_prav;pol_gruz_zad;179,2407699
+01;Внутри кузова;poperechina_dna_04_lev;pol_gruz_zad;179,2407699
+01;Внутри кузова;porog_diafragma_m987_lev;porog_usil_lev;153,2728952
+01;Внутри кузова;porog_diafragma_m420_prav;porog_usil_prav;153,2728952
+01;Внутри кузова;porog_diafragma_m2161_lev;porog_usil_zad_lev;153,2728952
+01;Внутри кузова;porog_diafragma_m420_lev;porog_usil_lev;153,2728952
+01;Внутри кузова;porog_diafragma_544_prav;porog_usil_prav;153,2728952
+01;Внутри кузова;porog_diafragma_1339_prav;porog_usil_prav;153,2728952
+01;Внутри кузова;porog_diafragma_m2161_prav;porog_usil_zad_prav;153,2728952
+01;Внутри кузова;porog_diafragma_m1302_lev;porog_usil_lev;153,2728952
+01;Внутри кузова;porog_diafragma_m1302_prav;porog_usil_prav;153,2728952
+01;Внутри кузова;porog_diafragma_m987_prav;porog_usil_prav;153,2728952
+01;Внутри кузова;porog_diafragma_325_prav;porog_usil_prav;153,2728952
+01;Внутри кузова;porog_diafragma_1130_prav;porog_usil_prav;153,2728952
+01;Внутри кузова;porog_diafragma_544_lev;porog_usil_lev;153,2728952
+01;Внутри кузова;porog_diafragma_1130_lev;porog_usil_lev;153,2728952
+01;Внутри кузова;porog_diafragma_m2457_lev;porog_usil_zad_lev;153,2728952
+01;Внутри кузова;porog_diafragma_m2457_prav;porog_usil_zad_prav;153,2728952
+01;Внутри кузова;porog_diafragma_1339_lev;porog_usil_lev;153,2728952
+01;Внутри кузова;porog_diafragma_325_lev;porog_usil_lev;153,2728952
+01;Внутри кузова;kozhuh_kolesa_zad_prav;porog_gruz_prav;131,3762433
+01;Внутри кузова;kozhuh_kolesa_zad_prav;porog_zad_prav;125,8047625
+01;Внутри кузова;kozhuh_kolesa_zad_lev;porog_zad_lev;125,8047625
+01;Внутри кузова;kozhuh_kolesa_zad_lev;porog_gruz_lev;123,8929145
+01;Внутри кузова;arka_mot_kosynka_lev;porog_usil_lev;120,5765745
+01;Внутри кузова;arka_mot_kosynka_prav;porog_usil_prav;120,5765745
+01;Внутри кузова;poperechina_dna_04_lev;pol_gruz_pered;113,2809283
+01;Внутри кузова;poperechina_dna_04_prav;pol_gruz_pered;113,2809283
+01;Внутри кузова;porog_vnutr_prav;stupen_stenka_prav;90,2759166
+01;Внутри кузова;porog_vnutr_lev;stupen_stenka_lev;90,2759166
+01;Внутри кузова;porog_sdvizhnoy_nastil;pol_bok_pered_prav;86,0400324
+01;Внутри кузова;poperechina_dna_08_prav;pol_kab_prav;78,9849167
+01;Внутри кузова;poperechina_dna_08_lev;pol_kab_lev;78,9849167
+01;Внутри кузова;duga_kr_5;krysha;75,7955932
+01;Внутри кузова;poperechina_dna_10_lev;pol_kab_lev;67,0730905
+01;Внутри кузова;poperechina_dna_10_prav;pol_kab_prav;67,0730905
+01;Внутри кузова;poperechina_dna_08;pol_tonnel;64,2289102
+01;Внутри кузова;poperechina_dna_10;pol_tonnel;64,2283565
+01;Внутри кузова;stupen_kab_lev;pol_kab_perehod;62,4799758
+01;Внутри кузова;stupen_kab_prav;pol_kab_perehod;62,4799758
+01;Внутри кузова;arka_svyaz_lev;arka_mot_lev;45,0695603
+01;Внутри кузова;arka_svyaz_prav;arka_mot_prav;45,0695603
+01;Внутри кузова;krepl_fary_2_prav;shit_pod_faroy_prav;44,6290103
+01;Внутри кузова;krepl_fary_2_lev;shit_pod_faroy_lev;44,6290103
+01;Внутри кузова;pol_kab_perehod;porog_gruz_prav;33,2802828
+01;Внутри кузова;lonzheron_pol_prav;pol_kab_perehod;22,2067682
+01;Внутри кузова;lonzheron_pol_lev;pol_kab_perehod;22,2067682
+01;Внутри кузова;porog_usil_zad_lev;kozhuh_kolesa_zad_lev;18,6545785
+01;Внутри кузова;porog_usil_zad_prav;kozhuh_kolesa_zad_prav;18,6545785
+01;Внутри кузова;opora_kryla_verh_prav;chashka_pered_prav;12,1915654
+01;Внутри кузова;opora_kryla_verh_lev;chashka_pered_lev;12,1915654
+01;Внутри кузова;poperechina_dna_09_lev;stupen_kab_lev;9,1250490
+01;Внутри кузова;poperechina_dna_09_prav;stupen_kab_prav;9,1250490
+01;Внутри кузова;porog_vnutr_zad_prav;kozhuh_kolesa_zad_prav;7,5207328
+01;Внутри кузова;porog_vnutr_zad_lev;kozhuh_kolesa_zad_lev;7,5207328
+01;Внутри кузова;arka_zad_opora_zad_lev;pol_gruz_zad;7,2459412
+01;Внутри кузова;arka_zad_opora_zad_prav;pol_gruz_zad;7,2459412
+01;Внутри кузова;arka_zad_opora_pered_lev;pol_gruz_zad;7,2459412
+01;Внутри кузова;arka_zad_opora_pered_prav;pol_gruz_zad;7,2459412
+01;Внутри кузова;poperechina_dna_01_prav;porog_vnutr_zad_prav;4,8534065
+01;Внутри кузова;poperechina_dna_01_lev;porog_vnutr_zad_lev;4,8534065
+01;Внутри кузова;poperechina_dna_04_lev;porog_vnutr_lev;4,8533997
+01;Внутри кузова;poperechina_dna_04_prav;porog_vnutr_prav;4,8533997
+01;Внутри кузова;poperechina_dna_06_prav;porog_vnutr_prav;4,8533984
+01;Внутри кузова;poperechina_dna_06_lev;porog_vnutr_lev;4,8533984
+01;Внутри кузова;poperechina_dna_05_lev;porog_vnutr_lev;4,8533984
+01;Внутри кузова;poperechina_dna_05_prav;porog_vnutr_prav;4,8533984
+01;Внутри кузова;poperechina_dna_07_lev;porog_vnutr_lev;4,8533946
+01;Внутри кузова;poperechina_dna_07_prav;porog_vnutr_prav;4,8533946
+01;Внутри кузова;arka_mot_kosynka_lev;pol_kab_lev;2,5342224
+01;Внутри кузова;arka_mot_kosynka_prav;pol_kab_prav;2,5342224
+01;Внутри кузова;shit_nad_mot;stoika_a_lev;0,6455328
+01;Внутри кузова;shit_nad_mot;stoika_a_prav;0,6213230
+01;Внутри кузова;chashka_venets_lev;chashka_pered_lev;0,4393411
+01;Внутри кузова;chashka_venets_prav;chashka_pered_prav;0,4393411
+01;Внутри кузова;arka_mot_shcheka_lev;arka_mot_lev;0,2605870
+01;Внутри кузова;arka_mot_shcheka_prav;arka_mot_prav;0,2605870
+01;Внутри кузова;pol_gruz_pered;pol_gruz_zad;0,0359477
+01;Внутри кузова;pol_tonnel;pol_kab_prav;0,0313513
+01;Внутри кузова;pol_tonnel;pol_kab_lev;0,0313513
+01;Внутри кузова;lonzheron_pered_prav;lonzheron_pol_prav;0,0254521
+01;Внутри кузова;lonzheron_pered_lev;lonzheron_pol_lev;0,0254521
+01;Внутри кузова;pol_kab_lev;pol_kab_perehod;0,0183634
+01;Внутри кузова;pol_kab_prav;pol_kab_perehod;0,0183634
+01;Внутри кузова;pol_tonnel;pol_kab_perehod;0,0090071
+01;Внутри кузова;lonzheron_pered_verh_prav;lonzheron_pol_prav;0,0014527
+01;Внутри кузова;lonzheron_pered_verh_lev;lonzheron_pol_lev;0,0014527
+01;Внутри кузова;lonzheron_pered_niz_lev;lonzheron_pol_lev;0,0013794
+01;Внутри кузова;lonzheron_pered_niz_prav;lonzheron_pol_prav;0,0013794
+01;С внешними деталями;karkas_vnutr_lev;panel_otsek_lev;3738466,5727996
+01;С внешними деталями;karkas_vnutr_prav;panel_otsek_prav;3263116,8680391
+01;С внешними деталями;ramka_pered_lev;karta_dveri_lev;1580191,0294111
+01;С внешними деталями;ramka_pered_prav;karta_dveri_prav;1580191,0294111
+01;С внешними деталями;bokovina_lev;molding_bok_lev;1548635,7994661
+01;С внешними деталями;bokovina_lev;ugol_bamper_zad_lev;1295944,0070148
+01;С внешними деталями;bokovina_prav;ugol_bamper_zad_prav;1295944,0051109
+01;С внешними деталями;porog_bok_prav;dver_sdvizhnaya_prav;1286910,6022269
+01;С внешними деталями;bokovina_prav;napravl_sdvizh;1232616,8083433
+01;С внешними деталями;stoika_c_prav;vnutr_dver_sdvizh;1158254,6700690
+01;С внешними деталями;karkas_vnutr_prav;vnutr_dver_sdvizh;1149229,1405500
+01;С внешними деталями;porog_kabiny_prav;dver_pered_prav;1013604,2075730
+01;С внешними деталями;porog_kabiny_lev;dver_pered_lev;1013604,2075730
+01;С внешними деталями;ramka_sd;obshivka_sdvizh;859237,6327118
+01;С внешними деталями;porog_zad;usilitel_zad;854578,7665438
+01;С внешними деталями;zadniy_portal;karkas_zad_lev;746187,0183578
+01;С внешними деталями;zadniy_portal;karkas_zad_prav;745953,5927580
+01;С внешними деталями;riel_kr_prav;vnutr_dver_sdvizh;741786,5597750
+01;С внешними деталями;porog_kabiny_lev;panel_dveri_lev;662230,9951991
+01;С внешними деталями;porog_kabiny_prav;panel_dveri_prav;662230,9951991
+01;С внешними деталями;karkas_vnutr_prav;obshivka_sdvizh;635436,9626213
+01;С внешними деталями;bokovina_lev;molding_arka_lev;567705,3809643
+01;С внешними деталями;bokovina_prav;molding_arka_prav;552429,8821505
+01;С внешними деталями;porog_zad;bamper_zad;548887,6323613
+01;С внешними деталями;porog_kabiny_lev;molding_kab_lev;536201,6871151
+01;С внешними деталями;porog_kabiny_prav;molding_kab_prav;536201,6871151
+01;С внешними деталями;ramka_sd;vnutr_dver_sdvizh;459987,4937927
+01;С внешними деталями;usil_b_lev;karta_dveri_lev;403740,9488906
+01;С внешними деталями;usil_b_prav;karta_dveri_prav;403740,9488906
+01;С внешними деталями;porog_zad;ugol_bamper_zad_prav;402989,4219138
+01;С внешними деталями;porog_zad;ugol_bamper_zad_lev;402602,3009655
+01;С внешними деталями;porog_bok_lev;molding_bok_lev;378530,7334050
+01;С внешними деталями;porog_bok_prav;molding_bok_prav;378530,7334050
+01;С внешними деталями;ramka_sd;uplotnitel_sd;309390,5764264
+01;С внешними деталями;usil_b_lev;peregorodka;300280,3899769
+01;С внешними деталями;usil_b_prav;peregorodka;300278,8059894
+01;С внешними деталями;bok_portala_lev;nakladka_zad_lev;293027,9564594
+01;С внешними деталями;bok_portala_prav;nakladka_zad_prav;292927,0194219
+01;С внешними деталями;bokovina_prav;nakladka_zad_prav;286015,6876305
+01;С внешними деталями;bokovina_lev;nakladka_zad_lev;286015,6876305
+01;С внешними деталями;karkas_vnutr_prav;uplotnitel_sd;225591,0687517
+01;С внешними деталями;bok_portala_lev;karkas_zad_lev;218107,1793132
+01;С внешними деталями;bok_portala_prav;karkas_zad_prav;218042,1463553
+01;С внешними деталями;porog_usil_prav;dver_sdvizhnaya_prav;214045,7257822
+01;С внешними деталями;bok_portala_prav;ugol_bamper_zad_prav;198299,0134859
+01;С внешними деталями;bok_portala_lev;ugol_bamper_zad_lev;198295,8507875
+01;С внешними деталями;stoika_c_prav;obshivka_sdvizh;193661,9447607
+01;С внешними деталями;porog_zad;rezina_zad;185929,5809110
+01;С внешними деталями;porog_zad;nakladka_zad_prav;179302,1579026
+01;С внешними деталями;porog_zad;nakladka_zad_lev;178896,2438464
+01;С внешними деталями;ramka_pered_lev;rezina_proema_lev;176132,7020861
+01;С внешними деталями;ramka_pered_prav;rezina_proema_prav;176032,5657300
+01;С внешними деталями;stoika_a_prav;panel_dveri_prav;160895,6120429
+01;С внешними деталями;stoika_a_lev;panel_dveri_lev;160895,6120429
+01;С внешними деталями;riel_kr_prav;dver_sdvizhnaya_prav;158957,2925219
+01;С внешними деталями;stoika_a_prav;rezina_proema_prav;156136,0772523
+01;С внешними деталями;stoika_a_lev;rezina_proema_lev;156105,2051749
+01;С внешними деталями;usil_b_lev;panel_otsek_lev;148740,8575830
+01;С внешними деталями;porog_usil_prav;panel_dveri_prav;140705,6669532
+01;С внешними деталями;porog_usil_lev;panel_dveri_lev;140705,6669532
+01;С внешними деталями;stoika_c_prav;uplotnitel_sd;128859,6736364
+01;С внешними деталями;riel_kr_lev;nakladka_zad_lev;122067,9663128
+01;С внешними деталями;riel_kr_prav;nakladka_zad_prav;122067,9663128
+01;С внешними деталями;porog_usil_lev;dver_pered_lev;120449,7990092
+01;С внешними деталями;porog_usil_prav;dver_pered_prav;120449,7990092
+01;С внешними деталями;zadniy_portal;rezina_zad;120371,8365643
+01;С внешними деталями;bok_schita_lev;zhabo;118122,0745692
+01;С внешними деталями;bok_schita_prav;zhabo;118078,5053220
+01;С внешними деталями;porog_vnutr_lev;karta_dveri_lev;109829,4651012
+01;С внешними деталями;porog_vnutr_prav;karta_dveri_prav;109829,4651012
+01;С внешними деталями;porog_bok_prav;molding_arka_prav;109094,8192167
+01;С внешними деталями;porog_bok_lev;molding_arka_lev;109094,8192167
+01;С внешними деталями;bokovina_lev;luchok_baka;102003,0327520
+01;С внешними деталями;porog_usil_lev;molding_bok_lev;97348,7033557
+01;С внешними деталями;porog_usil_prav;molding_bok_prav;97348,7033557
+01;С внешними деталями;porog_usil_zad_prav;ugol_bamper_zad_prav;94576,9900997
+01;С внешними деталями;porog_usil_zad_lev;ugol_bamper_zad_lev;94576,9900997
+01;С внешними деталями;stoika_b_prav;dver_sdvizhnaya_prav;93875,5862625
+01;С внешними деталями;stupen_kab_lev;karta_dveri_lev;83562,0070924
+01;С внешними деталями;stupen_kab_prav;karta_dveri_prav;83562,0070924
+01;С внешними деталями;bokovina_lev;molding_b_lev;76698,0885637
+01;С внешними деталями;stupen_usilitel_lev;karta_dveri_lev;72565,8862053
+01;С внешними деталями;stupen_usilitel_prav;karta_dveri_prav;72565,8862053
+01;С внешними деталями;ramka_sd;panel_otsek_prav;69493,3372152
+01;С внешними деталями;porog_vnutr_prav;vnutr_dver_sdvizh;69073,3125912
+01;С внешними деталями;krysha;kant_lobovogo;65441,5161409
+01;С внешними деталями;ramka_pered_lev;panel_dveri_lev;63959,5779037
+01;С внешними деталями;ramka_pered_prav;panel_dveri_prav;63959,5779037
+01;С внешними деталями;stupen_kab_prav;panel_dveri_prav;63891,1180511
+01;С внешними деталями;stupen_kab_lev;panel_dveri_lev;63891,1180511
+01;С внешними деталями;ramka_pered_prav;lobovoe;63836,2826480
+01;С внешними деталями;ramka_pered_lev;lobovoe;63835,2582651
+01;С внешними деталями;porog_usil_prav;molding_kab_prav;60803,7112687
+01;С внешними деталями;porog_usil_lev;molding_kab_lev;60803,7112687
+01;С внешними деталями;porog_sdvizhnoy_nastil;vnutr_dver_sdvizh;59140,8333247
+01;С внешними деталями;porog_kabiny_lev;molding_b_lev;58968,8990364
+01;С внешними деталями;porog_kabiny_prav;molding_b_prav;58968,8990364
+01;С внешними деталями;porog_gruz_prav;vnutr_dver_sdvizh;58774,4473963
+01;С внешними деталями;stoika_b_lev;molding_b_lev;51114,8695637
+01;С внешними деталями;stoika_b_prav;molding_b_prav;51114,8695637
+01;С внешними деталями;bok_portala_lev;rezina_zad;50364,5015469
+01;С внешними деталями;zadniy_portal;nakladka_zad_prav;49197,7916113
+01;С внешними деталями;zadniy_portal;nakladka_zad_lev;49067,3735309
+01;С внешними деталями;bok_portala_prav;rezina_zad;47525,8814101
+01;С внешними деталями;porog_bok_prav;kant_sdvizh;42988,8830762
+01;С внешними деталями;porog_sdvizhnoy_nastil;uplotnitel_sd;41857,4262582
+01;С внешними деталями;stoika_d_lev;nakladka_zad_lev;35176,2786030
+01;С внешними деталями;stoika_d_prav;nakladka_zad_prav;35176,2786030
+01;С внешними деталями;bok_schita_lev;lobovoe;33838,4215260
+01;С внешними деталями;bok_schita_prav;lobovoe;33766,9855897
+01;С внешними деталями;porog_bok_prav;vnutr_dver_sdvizh;32680,2136076
+01;С внешними деталями;ramka_pered_prav;kant_lobovogo;31832,9195672
+01;С внешними деталями;ramka_pered_lev;kant_lobovogo;31832,3146092
+01;С внешними деталями;stoika_b_prav;kant_dveri_prav;30869,9379454
+01;С внешними деталями;stoika_b_lev;kant_dveri_lev;30868,4208911
+01;С внешними деталями;riel_kr_prav;uplotnitel_sd;30854,7485345
+01;С внешними деталями;stupen_kab_lev;rezina_proema_lev;30836,9646835
+01;С внешними деталями;stupen_kab_prav;rezina_proema_prav;30810,8483309
+01;С внешними деталями;porog_kabiny_prav;kant_dveri_prav;30052,8742028
+01;С внешними деталями;porog_kabiny_lev;kant_dveri_lev;30048,4751739
+01;С внешними деталями;porog_usil_prav;molding_arka_prav;27884,3016083
+01;С внешними деталями;porog_usil_lev;molding_arka_lev;27884,3016083
+01;С внешними деталями;porog_vnutr_prav;panel_dveri_prav;27040,9452020
+01;С внешними деталями;porog_vnutr_lev;panel_dveri_lev;27040,9452020
+01;С внешними деталями;porog_usil_prav;vnutr_dver_sdvizh;27034,4798709
+01;С внешними деталями;porog_bok_prav;molding_b_prav;26660,7521326
+01;С внешними деталями;porog_bok_lev;molding_b_lev;26660,7521326
+01;С внешними деталями;stupen_kab_prav;dver_pered_prav;26533,9482761
+01;С внешними деталями;stupen_kab_lev;dver_pered_lev;26533,9482761
+01;С внешними деталями;stupen_usilitel_prav;rezina_proema_prav;25541,0185240
+01;С внешними деталями;stupen_usilitel_lev;rezina_proema_lev;25540,7605341
+01;С внешними деталями;porog_vnutr_lev;rezina_proema_lev;24716,4947532
+01;С внешними деталями;porog_vnutr_prav;rezina_proema_prav;24703,6169241
+01;С внешними деталями;porog_zad;karkas_zad_lev;17659,4071374
+01;С внешними деталями;porog_zad;karkas_zad_prav;17642,1468706
+01;С внешними деталями;porog_usil_prav;rezina_proema_prav;17170,1084874
+01;С внешними деталями;porog_usil_lev;rezina_proema_lev;17158,6730330
+01;С внешними деталями;stupen_usilitel_prav;panel_dveri_prav;16994,3927192
+01;С внешними деталями;stupen_usilitel_lev;panel_dveri_lev;16994,3927192
+01;С внешними деталями;bok_schita_lev;kant_lobovogo;16654,6178871
+01;С внешними деталями;bok_schita_prav;kant_lobovogo;16645,8023108
+01;С внешними деталями;riel_kr_prav;kant_sdvizh;15570,2841653
+01;С внешними деталями;pol_tonnel;osnovanie_pass;15161,1647997
+01;С внешними деталями;stoika_b_lev;luchok_baka;14161,8328376
+01;С внешними деталями;stoika_b_prav;dver_pered_prav;13849,7272439
+01;С внешними деталями;stoika_b_lev;dver_pered_lev;13849,7272439
+01;С внешними деталями;porog_gruz_prav;karta_dveri_prav;13522,9685062
+01;С внешними деталями;pol_gruz_pered;lyuk_peregorodki;13410,4085546
+01;С внешними деталями;porog_gruz_lev;karta_dveri_lev;13260,8542181
+01;С внешними деталями;shit_nad_mot;zhabo;13082,4720065
+01;С внешними деталями;karkas_vnutr_prav;nakladka_zad_prav;13028,4979625
+01;С внешними деталями;karkas_vnutr_lev;nakladka_zad_lev;13019,7938475
+01;С внешними деталями;stoika_a_lev;dver_pered_lev;12267,5916047
+01;С внешними деталями;stoika_a_prav;dver_pered_prav;12267,5916047
+01;С внешними деталями;panel_kryla_vnutr_prav;podkrylok_pered_prav;11271,8705251
+01;С внешними деталями;panel_kryla_vnutr_lev;podkrylok_pered_lev;11271,8705251
+01;С внешними деталями;kozhuh_kolesa_zad_prav;ugol_bamper_zad_prav;11053,5931367
+01;С внешними деталями;kozhuh_kolesa_zad_lev;ugol_bamper_zad_lev;11053,5931367
+01;С внешними деталями;porog_usil_lev;molding_b_lev;10845,5293361
+01;С внешними деталями;porog_usil_prav;molding_b_prav;10845,5293361
+01;С внешними деталями;stupen_stenka_prav;karta_dveri_prav;9071,3426181
+01;С внешними деталями;stupen_stenka_lev;karta_dveri_lev;9071,3426181
+01;С внешними деталями;kozhuh_kolesa_zad_prav;panel_otsek_prav;8984,8385017
+01;С внешними деталями;kozhuh_kolesa_zad_lev;panel_otsek_lev;8984,8376822
+01;С внешними деталями;porog_usil_zad_lev;nakladka_zad_lev;8964,2623466
+01;С внешними деталями;porog_usil_zad_prav;nakladka_zad_prav;8964,2623466
+01;С внешними деталями;krysha;lobovoe;8604,3831722
+01;С внешними деталями;porog_kabiny_lev;rezina_proema_lev;8592,5450955
+01;С внешними деталями;porog_kabiny_prav;rezina_proema_prav;8504,1058345
+01;С внешними деталями;porog_diafragma_1130_lev;panel_dveri_lev;8118,7225411
+01;С внешними деталями;porog_diafragma_1130_prav;panel_dveri_prav;8118,7225411
+01;С внешними деталями;porog_diafragma_m2457_prav;ugol_bamper_zad_prav;7829,4972170
+01;С внешними деталями;porog_diafragma_m2457_lev;ugol_bamper_zad_lev;7829,4972170
+01;С внешними деталями;porog_diafragma_544_lev;panel_dveri_lev;7756,6797720
+01;С внешними деталями;porog_diafragma_544_prav;panel_dveri_prav;7756,6797720
+01;С внешними деталями;chashka_pered_prav;podkrylok_pered_prav;6109,4752950
+01;С внешними деталями;chashka_pered_lev;podkrylok_pered_lev;6109,4752950
+01;С внешними деталями;arka_zad_opora_zad_lev;ugol_bamper_zad_lev;5540,8554931
+01;С внешними деталями;arka_zad_opora_zad_prav;ugol_bamper_zad_prav;5540,8554931
+01;С внешними деталями;bokovina_lev;bamper_zad;5148,2248598
+01;С внешними деталями;bokovina_prav;bamper_zad;5139,1534988
+01;С внешними деталями;porog_diafragma_325_prav;vnutr_dver_sdvizh;4826,1895940
+01;С внешними деталями;porog_diafragma_m420_prav;vnutr_dver_sdvizh;4728,3516763
+01;С внешними деталями;stoika_b_prav;kant_sdvizh;4231,3841263
+01;С внешними деталями;ramka_sd;peregorodka;3785,6093088
+01;С внешними деталями;krysha;nakladka_zad_lev;3459,4816122
+01;С внешними деталями;krysha;nakladka_zad_prav;3458,4803960
+01;С внешними деталями;porog_diafragma_544_prav;karta_dveri_prav;3396,8320578
+01;С внешними деталями;porog_diafragma_544_lev;karta_dveri_lev;3396,8320578
+01;С внешними деталями;porog_diafragma_1130_lev;karta_dveri_lev;3365,4245527
+01;С внешними деталями;porog_diafragma_1130_prav;karta_dveri_prav;3365,4245527
+01;С внешними деталями;porog_kabiny_prav;dver_sdvizhnaya_prav;3350,6122486
+01;С внешними деталями;porog_diafragma_m2457_lev;nakladka_zad_lev;2693,7635151
+01;С внешними деталями;porog_diafragma_m2457_prav;nakladka_zad_prav;2693,7635151
+01;С внешними деталями;porog_vnutr_zad_prav;ugol_bamper_zad_prav;2450,3550837
+01;С внешними деталями;porog_vnutr_zad_lev;ugol_bamper_zad_lev;2450,3550837
+01;С внешними деталями;shit_motor;podkrylok_pered_prav;2371,3287577
+01;С внешними деталями;shit_motor;podkrylok_pered_lev;2371,3287442
+01;С внешними деталями;poperechina_dna_10_lev;podkrylok_pered_lev;2300,2978421
+01;С внешними деталями;poperechina_dna_10_prav;podkrylok_pered_prav;2300,2978421
+01;С внешними деталями;porog_kabiny_prav;kant_sdvizh;2231,3872800
+01;С внешними деталями;porog_diafragma_m2457_prav;bamper_zad;2182,8162834
+01;С внешними деталями;porog_diafragma_m2457_lev;bamper_zad;2179,8507839
+01;С внешними деталями;porog_usil_lev;karta_dveri_lev;2124,3482703
+01;С внешними деталями;porog_usil_prav;karta_dveri_prav;2124,3482703
+01;С внешними деталями;stoika_a_prav;kant_dveri_prav;2072,1790793
+01;С внешними деталями;stoika_a_lev;kant_dveri_lev;2071,2066743
+01;С внешними деталями;pol_kab_lev;podkrylok_pered_lev;1880,6643180
+01;С внешними деталями;pol_kab_prav;podkrylok_pered_prav;1880,6643180
+01;С внешними деталями;shit_nad_mot;kant_lobovogo;1754,0366162
+01;С внешними деталями;bokovina_lev;kant_luchka;1508,0181051
+01;С внешними деталями;pol_kab_prav;osnovanie_pass;1415,4017792
+01;С внешними деталями;pol_bok_pered_prav;lyuk_peregorodki;1360,8081473
+01;С внешними деталями;opora_petli_lev_839;karkas_zad_lev;1051,1174462
+01;С внешними деталями;opora_petli_prav_839;karkas_zad_prav;1040,5271343
+01;С внешними деталями;shit_zagib_lev;podkrylok_pered_lev;1032,6887802
+01;С внешними деталями;shit_zagib_prav;podkrylok_pered_prav;1032,6887802
+01;С внешними деталями;porog_usil_zad_lev;bamper_zad;1012,7432516
+01;С внешними деталями;porog_usil_zad_prav;bamper_zad;1011,5228390
+01;С внешними деталями;styk_boka_lev;molding_arka_lev;932,1422405
+01;С внешними деталями;stupen_stenka_prav;lyuk_peregorodki;832,2221713
+01;С внешними деталями;pol_kab_lev;osnovanie_vod;793,4418796
+01;С внешними деталями;stoika_b_lev;kant_luchka;754,6699888
+01;С внешними деталями;porog_gruz_lev;rezina_proema_lev;647,7400215
+01;С внешними деталями;porog_gruz_prav;rezina_proema_prav;638,3252955
+01;С внешними деталями;stoika_a_prav;dver_sdvizhnaya_prav;614,8766094
+01;С внешними деталями;porog_diafragma_m420_prav;dver_sdvizhnaya_prav;585,4451265
+01;С внешними деталями;porog_diafragma_325_prav;dver_sdvizhnaya_prav;585,4448201
+01;С внешними деталями;opora_lev_1;kr_zagl_lev_1;520,2126282
+01;С внешними деталями;opora_prav_1;kr_zagl_prav_1;520,2126282
+01;С внешними деталями;opora_prav_3;kr_zagl_prav_3;520,2126282
+01;С внешними деталями;opora_prav_2;kr_zagl_prav_2;520,2126282
+01;С внешними деталями;opora_lev_3;kr_zagl_lev_3;520,2126282
+01;С внешними деталями;opora_lev_2;kr_zagl_lev_2;520,2126282
+01;С внешними деталями;stoika_a_prav;kant_sdvizh;508,1159299
+01;С внешними деталями;porog_diafragma_1130_prav;dver_pered_prav;458,2551242
+01;С внешними деталями;porog_diafragma_1130_lev;dver_pered_lev;458,2551242
+01;С внешними деталями;porog_diafragma_544_lev;dver_pered_lev;458,0164188
+01;С внешними деталями;porog_diafragma_544_prav;dver_pered_prav;458,0164188
+01;С внешними деталями;ramka_pered_lev;podkrylok_pered_lev;380,1275284
+01;С внешними деталями;ramka_pered_prav;podkrylok_pered_prav;380,1275284
+01;С внешними деталями;porog_gruz_prav;panel_dveri_prav;340,7075601
+01;С внешними деталями;porog_gruz_lev;panel_dveri_lev;340,7066786
+01;С внешними деталями;ugolok_kr_lev;panel_dveri_lev;259,5580735
+01;С внешними деталями;ugolok_kr_prav;panel_dveri_prav;259,5580735
+01;С внешними деталями;stoika_a_prav;krylo_pered_prav;222,8234156
+01;С внешними деталями;stoika_a_lev;krylo_pered_lev;222,8234156
+01;С внешними деталями;porog_usil_prav;kant_sdvizh;207,4038617
+01;С внешними деталями;porog_diafragma_544_prav;rezina_proema_prav;193,0302282
+01;С внешними деталями;porog_diafragma_544_lev;rezina_proema_lev;193,0302282
+01;С внешними деталями;porog_diafragma_1130_prav;rezina_proema_prav;193,0301272
+01;С внешними деталями;porog_diafragma_1130_lev;rezina_proema_lev;193,0301106
+01;С внешними деталями;porog_usil_lev;kant_dveri_lev;129,8885241
+01;С внешними деталями;porog_usil_prav;kant_dveri_prav;129,8883260
+01;С внешними деталями;porog_diafragma_1130_prav;molding_kab_prav;64,0944039
+01;С внешними деталями;porog_diafragma_1130_lev;molding_kab_lev;64,0944039
+01;С внешними деталями;porog_diafragma_m987_lev;molding_arka_lev;63,5368969
+01;С внешними деталями;porog_diafragma_m987_prav;molding_arka_prav;63,5368969
+01;С внешними деталями;porog_diafragma_544_lev;molding_kab_lev;62,9716674
+01;С внешними деталями;porog_diafragma_544_prav;molding_kab_prav;62,9716674
+01;С внешними деталями;porog_diafragma_325_prav;molding_bok_prav;62,6951776
+01;С внешними деталями;porog_diafragma_325_lev;molding_bok_lev;62,6951776
+01;С внешними деталями;porog_diafragma_m420_prav;molding_bok_prav;56,6282234
+01;С внешними деталями;porog_diafragma_m420_lev;molding_bok_lev;56,6282234
+01;С внешними деталями;porog_kabiny_lev;karta_dveri_lev;15,4721919
+01;С внешними деталями;porog_kabiny_prav;karta_dveri_prav;15,4721919
+01;С внешними деталями;pol_bok_pered_lev;karta_dveri_lev;14,1490184
+01;С внешними деталями;pol_bok_pered_prav;karta_dveri_prav;14,1478304
+01;С внешними деталями;pol_kab_perehod;karta_dveri_prav;6,3791663
+01;С внешними деталями;pol_kab_perehod;karta_dveri_lev;6,3791663
+01;С внешними деталями;pol_gruz_pered;peregorodka;0,1217540
+01;С внешними деталями;ugolok_kr_prav;rezina_proema_prav;0,0238612
+01;С внешними деталями;ugolok_kr_lev;rezina_proema_lev;0,0238392
+01;С внешними деталями;pol_bok_pered_prav;peregorodka;0,0211457
+01;С внешними деталями;pol_bok_pered_lev;peregorodka;0,0211457
+01;С внешними деталями;stoika_a_lev;kant_lobovogo;0,0014615
+01;С внешними деталями;stoika_a_prav;kant_lobovogo;0,0014562
+02 GLB;Внутри кузова;bok_portala_lev;stoika_d_lev;0,5423543
+02 GLB;Внутри кузова;bok_portala_prav;stoika_d_prav;0,5407918
+02 GLB;Внутри кузова;bok_portala_prav;karkas_vnutr_prav;0,5170404
+02 GLB;Внутри кузова;porog_sdvizhnoy_nastil;ramka_sd;0,4524802
+02 GLB;Внутри кузова;riel_kr_prav;krysha;0,4477992
+02 GLB;Внутри кузова;pol_bok_pered_lev;karkas_vnutr_lev;0,4387148
+02 GLB;Внутри кузова;ramka_sd;stoika_c_prav;0,4228683
+02 GLB;Внутри кузова;porog_usil_prav;ramka_pered_prav;0,3587642
+02 GLB;Внутри кузова;porog_usil_lev;ramka_pered_lev;0,3575032
+02 GLB;Внутри кузова;stoika_d_prav;karkas_vnutr_prav;0,3126604
+02 GLB;Внутри кузова;pol_bok_pered_prav;karkas_vnutr_prav;0,2927545
+02 GLB;Внутри кузова;kozhuh_kolesa_zad_lev;karkas_vnutr_lev;0,2897354
+02 GLB;Внутри кузова;porog_zad_lev;porog_zad;0,2772789
+02 GLB;Внутри кузова;stoika_d_lev;karkas_vnutr_lev;0,2625562
+02 GLB;Внутри кузова;kozhuh_kolesa_zad_prav;karkas_vnutr_prav;0,2552820
+02 GLB;Внутри кузова;ramka_sd;karkas_vnutr_prav;0,2498231
+02 GLB;Внутри кузова;riel_kr_lev;krysha;0,2432171
+02 GLB;Внутри кузова;stoika_a_lev;ramka_pered_lev;0,2302108
+02 GLB;Внутри кузова;porog_bok_prav;ramka_sd;0,2274571
+02 GLB;Внутри кузова;porog_zad_prav;porog_zad;0,2140268
+02 GLB;Внутри кузова;porog_gruz_prav;ramka_sd;0,2120481
+02 GLB;Внутри кузова;arka_mot_prav;ramka_pered_prav;0,2104430
+02 GLB;Внутри кузова;arka_mot_lev;ramka_pered_lev;0,2084511
+02 GLB;Внутри кузова;stoika_a_prav;ramka_pered_prav;0,1993810
+02 GLB;Внутри кузова;lonzheron_pol_prav;porog_zad;0,1969068
+02 GLB;Внутри кузова;usil_b_prav;ramka_sd;0,1888656
+02 GLB;Внутри кузова;ramka_pered_prav;usil_b_prav;0,1750516
+02 GLB;Внутри кузова;ramka_pered_prav;stoika_b_prav;0,1723488
+02 GLB;Внутри кузова;stoika_b_prav;ramka_sd;0,1645292
+02 GLB;Внутри кузова;ramka_pered_lev;stoika_b_lev;0,1582887
+02 GLB;Внутри кузова;ramka_pered_lev;usil_b_lev;0,1424157
+02 GLB;Внутри кузова;bok_portala_lev;karkas_vnutr_lev;0,1398521
+02 GLB;Внутри кузова;krysha;bokovina_lev;0,1375241
+02 GLB;Внутри кузова;lonzheron_pol_lev;porog_zad;0,1342016
+02 GLB;Внутри кузова;ramka_pered_lev;porog_kabiny_lev;0,1119622
+02 GLB;Внутри кузова;porog_gruz_prav;karkas_vnutr_prav;0,1054361
+02 GLB;Внутри кузова;zadniy_portal;bok_portala_prav;0,1053810
+02 GLB;Внутри кузова;zadniy_portal;bok_portala_lev;0,1053060
+02 GLB;Внутри кузова;krysha;bokovina_prav;0,1040118
+02 GLB;Внутри кузова;ramka_pered_prav;porog_kabiny_prav;0,1036010
+02 GLB;Внутри кузова;stoika_a_lev;stoika_b_lev;0,0983380
+02 GLB;Внутри кузова;verh_stekla;krysha;0,0945225
+02 GLB;Внутри кузова;pol_gruz_zad;porog_zad;0,0921273
+02 GLB;Внутри кузова;stoika_a_prav;stoika_b_prav;0,0920421
+02 GLB;Внутри кузова;riel_kr_lev;bokovina_lev;0,0908846
+02 GLB;Внутри кузова;lonzheron_pered_verh_prav;lonzheron_pered_prav;0,0823931
+02 GLB;Внутри кузова;kant_kr_prav;krysha;0,0811579
+02 GLB;Внутри кузова;kant_kr_lev;krysha;0,0789158
+02 GLB;Внутри кузова;stoika_c_lev;karkas_vnutr_lev;0,0785686
+02 GLB;Внутри кузова;lonzheron_pered_verh_lev;lonzheron_pered_lev;0,0782121
+02 GLB;Внутри кузова;kozhuh_kolesa_zad_prav;bokovina_prav;0,0778711
+02 GLB;Внутри кузова;usil_b_lev;karkas_vnutr_lev;0,0739419
+02 GLB;Внутри кузова;pol_gruz_zad;bok_portala_lev;0,0723142
+02 GLB;Внутри кузова;kozhuh_kolesa_zad_lev;bokovina_lev;0,0722908
+02 GLB;Внутри кузова;pol_gruz_zad;bok_portala_prav;0,0719887
+02 GLB;Внутри кузова;porog_sdvizhnoy_nastil;karkas_vnutr_prav;0,0660767
+02 GLB;Внутри кузова;stoika_b_lev;karkas_vnutr_lev;0,0651794
+02 GLB;Внутри кузова;porog_gruz_prav;usil_b_prav;0,0641967
+02 GLB;Внутри кузова;riel_kr_prav;bokovina_prav;0,0624646
+02 GLB;Внутри кузова;porog_kabiny_lev;stoika_b_lev;0,0610193
+02 GLB;Внутри кузова;porog_kabiny_prav;stoika_b_prav;0,0609835
+02 GLB;Внутри кузова;poperechina_pod_rad;opora_ramki_radiatora_lev;0,0517858
+02 GLB;Внутри кузова;poperechina_pod_rad;opora_ramki_radiatora_prav;0,0501397
+02 GLB;Внутри кузова;porog_gruz_lev;pol_bok_pered_lev;0,0493799
+02 GLB;Внутри кузова;opora_kryla_verh_lev;panel_kryla_vnutr_lev;0,0466295
+02 GLB;Внутри кузова;bok_schita_lev;stoika_a_lev;0,0414687
+02 GLB;Внутри кузова;bok_schita_prav;stoika_a_prav;0,0413727
+02 GLB;Внутри кузова;riel_kr_prav;stoika_a_prav;0,0393696
+02 GLB;Внутри кузова;porog_usil_prav;stoika_b_prav;0,0392512
+02 GLB;Внутри кузова;porog_usil_lev;stoika_b_lev;0,0386936
+02 GLB;Внутри кузова;opora_kryla_verh_prav;panel_kryla_vnutr_prav;0,0375787
+02 GLB;Внутри кузова;porog_gruz_lev;usil_b_lev;0,0375580
+02 GLB;Внутри кузова;riel_kr_lev;stoika_a_lev;0,0374487
+02 GLB;Внутри кузова;lonzheron_pered_niz_prav;lonzheron_pered_prav;0,0370497
+02 GLB;Внутри кузова;lonzheron_pered_niz_lev;lonzheron_pered_lev;0,0370466
+02 GLB;Внутри кузова;arka_mot_kosynka_lev;arka_mot_lev;0,0353612
+02 GLB;Внутри кузова;pol_gruz_pered;pol_gruz_zad;0,0352728
+02 GLB;Внутри кузова;arka_mot_kosynka_prav;arka_mot_prav;0,0344975
+02 GLB;Внутри кузова;stoika_b_lev;bokovina_lev;0,0327273
+02 GLB;Внутри кузова;porog_gruz_prav;ramka_pered_prav;0,0315114
+02 GLB;Внутри кузова;usil_b_lev;stoika_b_lev;0,0303325
+02 GLB;Внутри кузова;usil_b_prav;stoika_b_prav;0,0296392
+02 GLB;Внутри кузова;opora_prav_3;krysha;0,0295318
+02 GLB;Внутри кузова;stoika_a_lev;krysha;0,0290309
+02 GLB;Внутри кузова;opora_lev_3;krysha;0,0281572
+02 GLB;Внутри кузова;pol_bok_pered_prav;usil_b_prav;0,0265869
+02 GLB;Внутри кузова;pol_bok_pered_prav;ramka_sd;0,0262254
+02 GLB;Внутри кузова;porog_zad;bok_portala_lev;0,0253474
+02 GLB;Внутри кузова;porog_sdvizhnoy_nastil;stoika_c_prav;0,0251755
+02 GLB;Внутри кузова;porog_zad;stoika_d_prav;0,0250081
+02 GLB;Внутри кузова;porog_zad;stoika_d_lev;0,0250006
+02 GLB;Внутри кузова;stoika_c_prav;karkas_vnutr_prav;0,0237402
+02 GLB;Внутри кузова;stoika_a_prav;krysha;0,0232379
+02 GLB;Внутри кузова;arka_zad_opora_pered_prav;pol_bok_pered_prav;0,0217843
+02 GLB;Внутри кузова;arka_kant_prav;arka_mot_prav;0,0210817
+02 GLB;Внутри кузова;arka_kant_lev;arka_mot_lev;0,0210684
+02 GLB;Внутри кузова;opora_lev_1;krysha;0,0208639
+02 GLB;Внутри кузова;poperechina_baya;shit_nad_mot;0,0203258
+02 GLB;Внутри кузова;usil_b_prav;karkas_vnutr_prav;0,0202753
+02 GLB;Внутри кузова;opora_prav_1;krysha;0,0199995
+02 GLB;Внутри кузова;zadniy_portal;stoika_d_prav;0,0196761
+02 GLB;Внутри кузова;polka_poroga_lev;porog_bok_lev;0,0192199
+02 GLB;Внутри кузова;opora_lev_2;krysha;0,0184662
+02 GLB;Внутри кузова;pol_kab_lev;pol_kab_perehod;0,0183634
+02 GLB;Внутри кузова;pol_kab_prav;pol_kab_perehod;0,0183634
+02 GLB;Внутри кузова;opora_prav_2;krysha;0,0183363
+02 GLB;Внутри кузова;pol_bok_zad_prav;porog_zad;0,0179918
+02 GLB;Внутри кузова;pol_bok_zad_lev;porog_zad;0,0174446
+02 GLB;Внутри кузова;lonzheron_pol_lev;pol_gruz_zad;0,0169216
+02 GLB;Внутри кузова;lonzheron_pol_prav;pol_gruz_zad;0,0169024
+02 GLB;Внутри кузова;stupen_styk_prav;stupen_kab_prav;0,0168775
+02 GLB;Внутри кузова;lonzheron_pered_prav;lonzheron_pol_prav;0,0167645
+02 GLB;Внутри кузова;lonzheron_pered_lev;lonzheron_pol_lev;0,0158037
+02 GLB;Внутри кузова;stupen_styk_lev;stupen_kab_lev;0,0155526
+02 GLB;Внутри кузова;pol_kab_perehod;pol_gruz_pered;0,0154036
+02 GLB;Внутри кузова;duga_kr_4;krysha;0,0153884
+02 GLB;Внутри кузова;zadniy_portal;stoika_d_lev;0,0149831
+02 GLB;Внутри кузова;kant_kr_lev;stoika_a_lev;0,0146456
+02 GLB;Внутри кузова;porog_vnutr_zad_prav;bokovina_prav;0,0142881
+02 GLB;Внутри кузова;riel_kr_prav;ramka_sd;0,0138444
+02 GLB;Внутри кузова;kant_kr_prav;stoika_a_prav;0,0138095
+02 GLB;Внутри кузова;stupen_kab_lev;ramka_pered_lev;0,0137970
+02 GLB;Внутри кузова;stoika_a_prav;verh_stekla;0,0133702
+02 GLB;Внутри кузова;shit_nad_mot;shit_motor;0,0132082
+02 GLB;Внутри кузова;stoika_a_lev;verh_stekla;0,0130113
+02 GLB;Внутри кузова;stupen_kab_prav;ramka_pered_prav;0,0128414
+02 GLB;Внутри кузова;arka_mot_shcheka_prav;shit_motor;0,0127971
+02 GLB;Внутри кузова;porog_bok_lev;stoika_b_lev;0,0125704
+02 GLB;Внутри кузова;arka_mot_shcheka_lev;shit_motor;0,0124919
+02 GLB;Внутри кузова;porog_bok_prav;stoika_b_prav;0,0124909
+02 GLB;Внутри кузова;pol_bok_pered_lev;pol_gruz_pered;0,0122422
+02 GLB;Внутри кузова;pol_bok_pered_prav;pol_gruz_pered;0,0120270
+02 GLB;Внутри кузова;porog_zad_lev;pol_bok_zad_lev;0,0112813
+02 GLB;Внутри кузова;porog_zad_prav;pol_bok_zad_prav;0,0112813
+02 GLB;Внутри кузова;arka_zad_bort_lev;kozhuh_kolesa_zad_lev;0,0111427
+02 GLB;Внутри кузова;poperechina_dna_07;pol_gruz_pered;0,0109625
+02 GLB;Внутри кузова;arka_zad_opora_pered_lev;pol_bok_pered_lev;0,0104435
+02 GLB;Внутри кузова;torec_poroga_prav;ramka_pered_prav;0,0103868
+02 GLB;Внутри кузова;perehod_poroga_lev;stoika_b_lev;0,0103365
+02 GLB;Внутри кузова;perehod_poroga_prav;stoika_b_prav;0,0103365
+02 GLB;Внутри кузова;duga_kr_3;krysha;0,0100739
+02 GLB;Внутри кузова;porog_gruz_prav;pol_bok_pered_prav;0,0096867
+02 GLB;Внутри кузова;zakat_poroga_prav;porog_vnutr_prav;0,0094838
+02 GLB;Внутри кузова;zakat_poroga_lev;porog_vnutr_lev;0,0094838
+02 GLB;Внутри кузова;torec_poroga_lev;ramka_pered_lev;0,0090195
+02 GLB;Внутри кузова;pol_tonnel;pol_kab_perehod;0,0090071
+02 GLB;Внутри кузова;porog_vnutr_zad_lev;bokovina_lev;0,0089284
+02 GLB;Внутри кузова;porog_vnutr_lev;ramka_pered_lev;0,0084752
+02 GLB;Внутри кузова;poperechina_dna_02;pol_gruz_zad;0,0083828
+02 GLB;Внутри кузова;arka_zad_bort_prav;kozhuh_kolesa_zad_prav;0,0083709
+02 GLB;Внутри кузова;pol_bok_pered_lev;ramka_pered_lev;0,0081645
+02 GLB;Внутри кузова;riel_kr_lev;stoika_d_lev;0,0081407
+02 GLB;Внутри кузова;riel_kr_prav;stoika_d_prav;0,0081031
+02 GLB;Внутри кузова;arka_mot_lev;porog_usil_lev;0,0078450
+02 GLB;Внутри кузова;zadniy_portal;riel_kr_prav;0,0076271
+02 GLB;Внутри кузова;arka_mot_prav;porog_usil_prav;0,0076098
+02 GLB;Внутри кузова;porog_zad_prav;karkas_vnutr_prav;0,0075420
+02 GLB;Внутри кузова;poperechina_verh_rad;opora_ramki_radiatora_lev;0,0074356
+02 GLB;Внутри кузова;poperechina_verh_rad;opora_ramki_radiatora_prav;0,0072795
+02 GLB;Внутри кузова;pol_tonnel;pol_kab_prav;0,0072453
+02 GLB;Внутри кузова;pol_tonnel;pol_kab_lev;0,0072453
+02 GLB;Внутри кузова;poperechina_dna_01;lonzheron_pol_prav;0,0072165
+02 GLB;Внутри кузова;zadniy_portal;riel_kr_lev;0,0068577
+02 GLB;Внутри кузова;styk_boka_lev;bokovina_lev;0,0067684
+02 GLB;Внутри кузова;lonzheron_pol_prav;pol_gruz_pered;0,0066710
+02 GLB;Внутри кузова;panel_kryla_vnutr_prav;arka_mot_prav;0,0066662
+02 GLB;Внутри кузова;porog_zad;karkas_vnutr_lev;0,0065300
+02 GLB;Внутри кузова;porog_vnutr_prav;ramka_pered_prav;0,0064180
+02 GLB;Внутри кузова;poperechina_dna_01;lonzheron_pol_lev;0,0063516
+02 GLB;Внутри кузова;chashka_raskos_lev;chashka_pered_lev;0,0063460
+02 GLB;Внутри кузова;lonzheron_pol_lev;pol_gruz_pered;0,0063333
+02 GLB;Внутри кузова;pol_bok_pered_lev;usil_b_lev;0,0063203
+02 GLB;Внутри кузова;panel_kryla_vnutr_lev;arka_mot_lev;0,0062990
+02 GLB;Внутри кузова;poperechina_dna_06;lonzheron_pol_prav;0,0062861
+02 GLB;Внутри кузова;poperechina_dna_06;lonzheron_pol_lev;0,0061943
+02 GLB;Внутри кузова;arka_mot_lev;porog_vnutr_lev;0,0061260
+02 GLB;Внутри кузова;poperechina_dna_06;pol_gruz_pered;0,0060280
+02 GLB;Внутри кузова;poperechina_dna_06_prav;ramka_sd;0,0058254
+02 GLB;Внутри кузова;porog_zad_lev;karkas_vnutr_lev;0,0057658
+02 GLB;Внутри кузова;arka_zad_opora_zad_prav;pol_bok_zad_prav;0,0056565
+02 GLB;Внутри кузова;arka_zad_opora_zad_lev;pol_bok_zad_lev;0,0056565
+02 GLB;Внутри кузова;porog_gruz_lev;ramka_pered_lev;0,0054966
+02 GLB;Внутри кузова;chashka_raskos_prav;chashka_pered_prav;0,0054687
+02 GLB;Внутри кузова;kant_kr_prav;riel_kr_prav;0,0054538
+02 GLB;Внутри кузова;lonzheron_pol_lev;pol_kab_lev;0,0054094
+02 GLB;Внутри кузова;porog_gruz_lev;porog_bok_lev;0,0052306
+02 GLB;Внутри кузова;porog_usil_zad_prav;bokovina_prav;0,0051973
+02 GLB;Внутри кузова;duga_kr_2;krysha;0,0050298
+02 GLB;Внутри кузова;polka_poroga_prav;porog_bok_prav;0,0049594
+02 GLB;Внутри кузова;porog_usil_zad_lev;porog_vnutr_zad_lev;0,0048468
+02 GLB;Внутри кузова;porog_zad;karkas_vnutr_prav;0,0047735
+02 GLB;Внутри кузова;opora_ramki_radiatora_prav;lonzheron_pered_prav;0,0047705
+02 GLB;Внутри кузова;porog_zad;bokovina_prav;0,0047693
+02 GLB;Внутри кузова;porog_usil_zad_prav;porog_vnutr_zad_prav;0,0047661
+02 GLB;Внутри кузова;arka_mot_prav;porog_vnutr_prav;0,0046738
+02 GLB;Внутри кузова;porog_usil_zad_lev;bokovina_lev;0,0044833
+02 GLB;Внутри кузова;ugolok_kr_prav;verh_stekla;0,0044141
+02 GLB;Внутри кузова;opora_kryla_verh_lev;bok_schita_lev;0,0043758
+02 GLB;Внутри кузова;pol_bok_pered_prav;ramka_pered_prav;0,0043567
+02 GLB;Внутри кузова;opora_kryla_verh_lev;shit_zagib_lev;0,0043095
+02 GLB;Внутри кузова;porog_zad;bokovina_lev;0,0042705
+02 GLB;Внутри кузова;balka_opory_fary_lev;opora_ramki_radiatora_lev;0,0042364
+02 GLB;Внутри кузова;panel_kryla_vnutr_prav;chashka_pered_prav;0,0042079
+02 GLB;Внутри кузова;arka_mot_shcheka_prav;arka_mot_prav;0,0041686
+02 GLB;Внутри кузова;shit_zagib_prav;ramka_pered_prav;0,0041558
+02 GLB;Внутри кузова;shit_zagib_lev;ramka_pered_lev;0,0041462
+02 GLB;Внутри кузова;arka_mot_lev;porog_kabiny_lev;0,0041322
+02 GLB;Внутри кузова;stupen_styk_lev;pol_kab_lev;0,0040664
+02 GLB;Внутри кузова;stupen_styk_prav;pol_kab_prav;0,0040549
+02 GLB;Внутри кузова;arka_mot_prav;porog_kabiny_prav;0,0040263
+02 GLB;Внутри кузова;arka_mot_shcheka_lev;arka_mot_lev;0,0039867
+02 GLB;Внутри кузова;poperechina_dna_03;pol_gruz_zad;0,0039754
+02 GLB;Внутри кузова;porog_zad;bok_portala_prav;0,0039225
+02 GLB;Внутри кузова;poperechina_dna_05_prav;ramka_sd;0,0039045
+02 GLB;Внутри кузова;arka_mot_lev;shit_zagib_lev;0,0038666
+02 GLB;Внутри кузова;poperechina_dna_08;lonzheron_pol_prav;0,0038406
+02 GLB;Внутри кузова;poperechina_dna_08;lonzheron_pol_lev;0,0038377
+02 GLB;Внутри кузова;polka_poroga_prav;porog_vnutr_prav;0,0038080
+02 GLB;Внутри кузова;polka_poroga_lev;porog_vnutr_lev;0,0038076
+02 GLB;Внутри кузова;balka_opory_fary_prav;opora_ramki_radiatora_prav;0,0037947
+02 GLB;Внутри кузова;arka_mot_prav;shit_zagib_prav;0,0037905
+02 GLB;Внутри кузова;styk_sd_zad;bokovina_prav;0,0037445
+02 GLB;Внутри кузова;stoika_d_lev;bokovina_lev;0,0037127
+02 GLB;Внутри кузова;poperechina_baya;shit_motor;0,0036894
+02 GLB;Внутри кузова;porog_bok_lev;usil_b_lev;0,0036856
+02 GLB;Внутри кузова;arka_mot_lev;stupen_kab_lev;0,0035424
+02 GLB;Внутри кузова;panel_kryla_vnutr_lev;chashka_pered_lev;0,0035399
+02 GLB;Внутри кузова;poperechina_dna_04;pol_gruz_zad;0,0035250
+02 GLB;Внутри кузова;poperechina_dna_04;pol_gruz_pered;0,0035160
+02 GLB;Внутри кузова;shit_ramka_prav;shit_motor;0,0034941
+02 GLB;Внутри кузова;stoika_d_prav;bokovina_prav;0,0034851
+02 GLB;Внутри кузова;shit_ramka_lev;shit_motor;0,0034668
+02 GLB;Внутри кузова;stoika_a_lev;bokovina_lev;0,0034467
+02 GLB;Внутри кузова;poperechina_dna_05;lonzheron_pol_prav;0,0034396
+02 GLB;Внутри кузова;poperechina_dna_05;lonzheron_pol_lev;0,0034058
+02 GLB;Внутри кузова;stoika_b_prav;bokovina_prav;0,0033880
+02 GLB;Внутри кузова;chashka_pered_lev;arka_mot_lev;0,0033673
+02 GLB;Внутри кузова;chashka_pered_prav;arka_mot_prav;0,0033289
+02 GLB;Внутри кузова;poperechina_dna_03;lonzheron_pol_lev;0,0033024
+02 GLB;Внутри кузова;poperechina_dna_03;lonzheron_pol_prav;0,0033007
+02 GLB;Внутри кузова;riel_kr_prav;stoika_b_prav;0,0032134
+02 GLB;Внутри кузова;ugolok_kr_lev;verh_stekla;0,0031937
+02 GLB;Внутри кузова;bok_portala_lev;bokovina_lev;0,0031397
+02 GLB;Внутри кузова;polka_poroga_prav;ramka_sd;0,0031176
+02 GLB;Внутри кузова;perehod_poroga_prav;porog_usil_prav;0,0031030
+02 GLB;Внутри кузова;perehod_poroga_lev;porog_usil_lev;0,0031030
+02 GLB;Внутри кузова;pol_bok_zad_prav;karkas_vnutr_prav;0,0030931
+02 GLB;Внутри кузова;pol_kab_perehod;usil_b_lev;0,0030312
+02 GLB;Внутри кузова;pol_bok_zad_lev;stoika_d_lev;0,0030306
+02 GLB;Внутри кузова;pol_bok_zad_prav;stoika_d_prav;0,0030306
+02 GLB;Внутри кузова;styk_sd_zad;ramka_sd;0,0030021
+02 GLB;Внутри кузова;pol_kab_perehod;usil_b_prav;0,0029791
+02 GLB;Внутри кузова;stupen_kab_lev;porog_kabiny_lev;0,0027986
+02 GLB;Внутри кузова;stupen_kab_prav;porog_kabiny_prav;0,0027955
+02 GLB;Внутри кузова;opora_kryla_verh_prav;bok_schita_prav;0,0027591
+02 GLB;Внутри кузова;poperechina_dna_07;lonzheron_pol_lev;0,0027581
+02 GLB;Внутри кузова;pol_bok_zad_lev;karkas_vnutr_lev;0,0027448
+02 GLB;Внутри кузова;arka_mot_prav;stupen_kab_prav;0,0026653
+02 GLB;Внутри кузова;bok_portala_prav;bokovina_prav;0,0026402
+02 GLB;Внутри кузова;poperechina_dna_07;lonzheron_pol_prav;0,0026304
+02 GLB;Внутри кузова;poperechina_dna_02;lonzheron_pol_lev;0,0025371
+02 GLB;Внутри кузова;duga_kr_1;krysha;0,0025242
+02 GLB;Внутри кузова;porog_gruz_lev;karkas_vnutr_lev;0,0025109
+02 GLB;Внутри кузова;stupen_kab_prav;pol_kab_prav;0,0025109
+02 GLB;Внутри кузова;poperechina_dna_02;lonzheron_pol_prav;0,0024733
+02 GLB;Внутри кузова;stupen_kab_lev;pol_kab_lev;0,0024455
+02 GLB;Внутри кузова;pol_bok_zad_prav;pol_gruz_zad;0,0024302
+02 GLB;Внутри кузова;pol_bok_zad_lev;pol_gruz_zad;0,0024302
+02 GLB;Внутри кузова;opora_kryla_verh_prav;shit_zagib_prav;0,0024067
+02 GLB;Внутри кузова;poperechina_dna_10;lonzheron_pol_lev;0,0023632
+02 GLB;Внутри кузова;riel_kr_lev;usil_b_lev;0,0023479
+02 GLB;Внутри кузова;arka_mot_kosynka_lev;ramka_pered_lev;0,0022394
+02 GLB;Внутри кузова;pol_bok_pered_prav;pol_gruz_zad;0,0022169
+02 GLB;Внутри кузова;pol_bok_pered_lev;pol_gruz_zad;0,0022139
+02 GLB;Внутри кузова;lonzheron_pol_prav;pol_kab_prav;0,0022056
+02 GLB;Внутри кузова;porog_gruz_lev;arka_zad_opora_pered_lev;0,0021871
+02 GLB;Внутри кузова;arka_mot_kosynka_prav;ramka_pered_prav;0,0021136
+02 GLB;Внутри кузова;poperechina_dna_10;lonzheron_pol_prav;0,0020655
+02 GLB;Внутри кузова;chashka_raskos_lev;shit_ramka_lev;0,0020649
+02 GLB;Внутри кузова;zakat_poroga_lev;porog_kabiny_lev;0,0020584
+02 GLB;Внутри кузова;arka_mot_prav;stupen_zagib_prav;0,0020477
+02 GLB;Внутри кузова;poperechina_dna_09;pol_kab_lev;0,0019744
+02 GLB;Внутри кузова;porog_vnutr_lev;stoika_b_lev;0,0019740
+02 GLB;Внутри кузова;porog_vnutr_prav;stoika_b_prav;0,0019645
+02 GLB;Внутри кузова;chashka_raskos_prav;shit_ramka_prav;0,0019635
+02 GLB;Внутри кузова;kozhuh_kolesa_zad_prav;pol_bok_pered_prav;0,0019620
+02 GLB;Внутри кузова;zakat_poroga_prav;porog_kabiny_prav;0,0019601
+02 GLB;Внутри кузова;shit_pod_faroy_prav;panel_kryla_vnutr_prav;0,0019486
+02 GLB;Внутри кузова;poperechina_dna_09;pol_kab_prav;0,0019397
+02 GLB;Внутри кузова;poperechina_dna_09;lonzheron_pol_lev;0,0019345
+02 GLB;Внутри кузова;poperechina_dna_05_lev;porog_gruz_lev;0,0019285
+02 GLB;Внутри кузова;poperechina_dna_09;lonzheron_pol_prav;0,0019271
+02 GLB;Внутри кузова;shit_pod_faroy_lev;panel_kryla_vnutr_lev;0,0019122
+02 GLB;Внутри кузова;kozhuh_kolesa_zad_lev;pol_bok_pered_lev;0,0019052
+02 GLB;Внутри кузова;lonzheron_pered_torec_prav;lonzheron_pered_prav;0,0018762
+02 GLB;Внутри кузова;lonzheron_pered_torec_lev;lonzheron_pered_lev;0,0018762
+02 GLB;Внутри кузова;perehod_poroga_lev;porog_kabiny_lev;0,0018685
+02 GLB;Внутри кузова;perehod_poroga_prav;porog_kabiny_prav;0,0018685
+02 GLB;Внутри кузова;poperechina_dna_01_prav;lonzheron_pol_prav;0,0018547
+02 GLB;Внутри кузова;porog_vnutr_prav;usil_b_prav;0,0018083
+02 GLB;Внутри кузова;kozhuh_kolesa_zad_lev;arka_zad_opora_pered_lev;0,0017799
+02 GLB;Внутри кузова;balka_opory_fary_lev;panel_kryla_vnutr_lev;0,0017619
+02 GLB;Внутри кузова;poperechina_dna_07_prav;usil_b_prav;0,0017426
+02 GLB;Внутри кузова;porog_vnutr_lev;usil_b_lev;0,0017354
+02 GLB;Внутри кузова;porog_vnutr_lev;porog_kabiny_lev;0,0017325
+02 GLB;Внутри кузова;porog_vnutr_prav;porog_kabiny_prav;0,0017325
+02 GLB;Внутри кузова;panel_kryla_vnutr_lev;bok_schita_lev;0,0017226
+02 GLB;Внутри кузова;arka_mot_lev;stupen_zagib_lev;0,0017127
+02 GLB;Внутри кузова;balka_opory_fary_prav;panel_kryla_vnutr_prav;0,0016993
+02 GLB;Внутри кузова;riel_kr_lev;stoika_c_lev;0,0016826
+02 GLB;Внутри кузова;panel_kryla_vnutr_prav;bok_schita_prav;0,0016797
+02 GLB;Внутри кузова;lonzheron_kosynka_lev;lonzheron_pol_lev;0,0016668
+02 GLB;Внутри кузова;lonzheron_kosynka_prav;lonzheron_pol_prav;0,0016668
+02 GLB;Внутри кузова;poperechina_dna_01_lev;lonzheron_pol_lev;0,0016579
+02 GLB;Внутри кузова;lonzheron_pered_bok_lev;lonzheron_pered_verh_lev;0,0016490
+02 GLB;Внутри кузова;shit_vyshtamp_2;shit_motor;0,0016130
+02 GLB;Внутри кузова;poperechina_dna_04_lev;porog_gruz_lev;0,0016103
+02 GLB;Внутри кузова;pol_kab_perehod;pol_bok_pered_lev;0,0016029
+02 GLB;Внутри кузова;pol_kab_perehod;pol_bok_pered_prav;0,0015879
+02 GLB;Внутри кузова;lonzheron_pered_bok_prav;lonzheron_pered_verh_prav;0,0015826
+02 GLB;Внутри кузова;porog_diafragma_m1302_lev;porog_usil_lev;0,0015694
+02 GLB;Внутри кузова;arka_mot_lev;shit_motor;0,0015385
+02 GLB;Внутри кузова;riel_kr_prav;duga_kr_2;0,0014942
+02 GLB;Внутри кузова;kozhuh_kolesa_zad_prav;arka_zad_opora_pered_prav;0,0014847
+02 GLB;Внутри кузова;poperechina_dna_05_prav;lonzheron_pol_prav;0,0014774
+02 GLB;Внутри кузова;arka_mot_prav;shit_motor;0,0014585
+02 GLB;Внутри кузова;lonzheron_pered_verh_prav;lonzheron_pol_prav;0,0014527
+02 GLB;Внутри кузова;lonzheron_pered_verh_lev;lonzheron_pol_lev;0,0014527
+02 GLB;Внутри кузова;poperechina_dna_07_lev;lonzheron_pol_lev;0,0014366
+02 GLB;Внутри кузова;poperechina_dna_04;lonzheron_pol_lev;0,0014254
+02 GLB;Внутри кузова;poperechina_dna_07_lev;usil_b_lev;0,0014150
+02 GLB;Внутри кузова;riel_kr_lev;duga_kr_1;0,0014097
+02 GLB;Внутри кузова;zakat_poroga_lev;porog_bok_lev;0,0014093
+02 GLB;Внутри кузова;porog_bok_prav;usil_b_prav;0,0014088
+02 GLB;Внутри кузова;poperechina_dna_07_prav;pol_gruz_pered;0,0014016
+02 GLB;Внутри кузова;balka_opory_fary_lev;shit_pod_faroy_lev;0,0013839
+02 GLB;Внутри кузова;lonzheron_pered_niz_lev;lonzheron_pol_lev;0,0013794
+02 GLB;Внутри кузова;lonzheron_pered_niz_prav;lonzheron_pol_prav;0,0013794
+02 GLB;Внутри кузова;balka_opory_fary_prav;shit_pod_faroy_prav;0,0013364
+02 GLB;Внутри кузова;arka_zad_opora_zad_prav;bokovina_prav;0,0013316
+02 GLB;Внутри кузова;zakat_poroga_prav;porog_bok_prav;0,0013175
+02 GLB;Внутри кузова;opora_petli_lev_1550;bok_portala_lev;0,0013122
+02 GLB;Внутри кузова;opora_petli_prav_1550;bok_portala_prav;0,0012932
+02 GLB;Внутри кузова;stoika_a_prav;bokovina_prav;0,0012885
+02 GLB;Внутри кузова;poperechina_dna_05_lev;lonzheron_pol_lev;0,0012814
+02 GLB;Внутри кузова;riel_kr_prav;duga_kr_4;0,0012809
+02 GLB;Внутри кузова;riel_kr_prav;duga_kr_3;0,0012602
+02 GLB;Внутри кузова;riel_kr_prav;duga_kr_1;0,0012524
+02 GLB;Внутри кузова;polka_poroga_lev;usil_b_lev;0,0012306
+02 GLB;Внутри кузова;arka_zad_opora_zad_lev;bokovina_lev;0,0012125
+02 GLB;Внутри кузова;riel_kr_lev;duga_kr_2;0,0012009
+02 GLB;Внутри кузова;opora_petli_lev_839;bok_portala_lev;0,0011969
+02 GLB;Внутри кузова;opora_petli_prav_839;bok_portala_prav;0,0011969
+02 GLB;Внутри кузова;hvost_poroga_prav;porog_usil_zad_prav;0,0011952
+02 GLB;Внутри кузова;riel_kr_lev;duga_kr_4;0,0011907
+02 GLB;Внутри кузова;riel_kr_lev;duga_kr_3;0,0011841
+02 GLB;Внутри кузова;opora_kryla_bort_lev;bok_schita_lev;0,0011679
+02 GLB;Внутри кузова;opora_kryla_bort_prav;bok_schita_prav;0,0011679
+02 GLB;Внутри кузова;hvost_poroga_lev;porog_usil_zad_lev;0,0011606
+02 GLB;Внутри кузова;kozhuh_kolesa_zad_lev;arka_zad_opora_zad_lev;0,0011378
+02 GLB;Внутри кузова;poperechina_dna_06_lev;porog_gruz_lev;0,0011268
+02 GLB;Внутри кузова;riel_kr_prav;stoika_c_prav;0,0011188
+02 GLB;Внутри кузова;porog_kabiny_lev;usil_b_lev;0,0011141
+02 GLB;Внутри кузова;porog_kabiny_prav;usil_b_prav;0,0011141
+02 GLB;Внутри кузова;porog_usil_lev;porog_bok_lev;0,0011139
+02 GLB;Внутри кузова;porog_usil_prav;porog_bok_prav;0,0011139
+02 GLB;Внутри кузова;lonzheron_pered_verh_prav;arka_svyaz_prav;0,0011100
+02 GLB;Внутри кузова;porog_bok_prav;porog_kabiny_prav;0,0010990
+02 GLB;Внутри кузова;porog_bok_lev;porog_kabiny_lev;0,0010990
+02 GLB;Внутри кузова;kant_kr_lev;riel_kr_lev;0,0010522
+02 GLB;Внутри кузова;poperechina_dna_07_prav;lonzheron_pol_prav;0,0010439
+02 GLB;Внутри кузова;stupen_styk_prav;arka_mot_prav;0,0010264
+02 GLB;Внутри кузова;kozhuh_kolesa_zad_prav;arka_zad_opora_zad_prav;0,0010254
+02 GLB;Внутри кузова;hvost_poroga_prav;bokovina_prav;0,0010208
+02 GLB;Внутри кузова;poperechina_dna_10_prav;lonzheron_pol_prav;0,0010151
+02 GLB;Внутри кузова;kozhuh_kolesa_zad_lev;pol_bok_zad_lev;0,0010147
+02 GLB;Внутри кузова;poperechina_dna_04;lonzheron_pol_prav;0,0010113
+02 GLB;Внутри кузова;kozhuh_kolesa_zad_prav;pol_bok_zad_prav;0,0010058
+02 GLB;Внутри кузова;kozhuh_kolesa_zad_lev;pol_gruz_zad;0,0009888
+02 GLB;Внутри кузова;stupen_zagib_lev;stupen_kab_lev;0,0009801
+02 GLB;Внутри кузова;porog_zad_prav;arka_zad_opora_zad_prav;0,0009741
+02 GLB;Внутри кузова;porog_zad_lev;arka_zad_opora_zad_lev;0,0009733
+02 GLB;Внутри кузова;poperechina_dna_10_lev;lonzheron_pol_lev;0,0009712
+02 GLB;Внутри кузова;arka_zad_bort_lev;pol_bok_pered_lev;0,0009671
+02 GLB;Внутри кузова;stupen_styk_lev;arka_mot_lev;0,0009458
+02 GLB;Внутри кузова;riel_kr_lev;stoika_b_lev;0,0009324
+02 GLB;Внутри кузова;torec_poroga_lev;porog_kabiny_lev;0,0009242
+02 GLB;Внутри кузова;torec_poroga_prav;porog_kabiny_prav;0,0009242
+02 GLB;Внутри кузова;poperechina_dna_09_prav;lonzheron_pol_prav;0,0009147
+02 GLB;Внутри кузова;stupen_zagib_prav;stupen_kab_prav;0,0009084
+02 GLB;Внутри кузова;poperechina_dna_04_prav;porog_gruz_prav;0,0009040
+02 GLB;Внутри кузова;bok_schita_lev;ramka_pered_lev;0,0009022
+02 GLB;Внутри кузова;hvost_poroga_lev;bokovina_lev;0,0009007
+02 GLB;Внутри кузова;poperechina_dna_09_lev;lonzheron_pol_lev;0,0008952
+02 GLB;Внутри кузова;stupen_stenka_prav;pol_bok_pered_prav;0,0008801
+02 GLB;Внутри кузова;bok_schita_prav;ramka_pered_prav;0,0008481
+02 GLB;Внутри кузова;porog_zad_lev;bokovina_lev;0,0008465
+02 GLB;Внутри кузова;kozhuh_kolesa_zad_prav;pol_gruz_zad;0,0008415
+02 GLB;Внутри кузова;poperechina_dna_04_lev;lonzheron_pol_lev;0,0008333
+02 GLB;Внутри кузова;polka_poroga_prav;usil_b_prav;0,0008290
+02 GLB;Внутри кузова;porog_usil_lev;stupen_kab_lev;0,0008258
+02 GLB;Внутри кузова;porog_usil_prav;stupen_kab_prav;0,0008258
+02 GLB;Внутри кузова;poperechina_dna_04_prav;lonzheron_pol_prav;0,0008242
+02 GLB;Внутри кузова;porog_diafragma_1130_lev;ramka_pered_lev;0,0008228
+02 GLB;Внутри кузова;porog_diafragma_1130_prav;ramka_pered_prav;0,0008228
+02 GLB;Внутри кузова;poperechina_dna_06_prav;lonzheron_pol_prav;0,0008084
+02 GLB;Внутри кузова;poperechina_dna_06_lev;lonzheron_pol_lev;0,0007325
+02 GLB;Внутри кузова;arka_zad_opora_pered_lev;bokovina_lev;0,0007304
+02 GLB;Внутри кузова;poperechina_dna_08_lev;lonzheron_pol_lev;0,0006916
+02 GLB;Внутри кузова;arka_mot_lev;pol_kab_lev;0,0006863
+02 GLB;Внутри кузова;arka_zad_opora_pered_prav;bokovina_prav;0,0006651
+02 GLB;Внутри кузова;poperechina_dna_06_prav;porog_gruz_prav;0,0006474
+02 GLB;Внутри кузова;lonzheron_pered_verh_lev;arka_svyaz_lev;0,0006438
+02 GLB;Внутри кузова;poperechina_dna_08_prav;lonzheron_pol_prav;0,0006395
+02 GLB;Внутри кузова;stupen_stenka_lev;stupen_kab_lev;0,0006285
+02 GLB;Внутри кузова;stupen_stenka_prav;stupen_kab_prav;0,0006206
+02 GLB;Внутри кузова;arka_mot_prav;pol_kab_prav;0,0006146
+02 GLB;Внутри кузова;shit_zagib_lev;shit_motor;0,0006139
+02 GLB;Внутри кузова;poperechina_dna_05_prav;porog_gruz_prav;0,0006023
+02 GLB;Внутри кузова;zakat_poroga_lev;stoika_b_lev;0,0005926
+02 GLB;Внутри кузова;arka_zad_bort_prav;pol_bok_pered_prav;0,0005901
+02 GLB;Внутри кузова;poperechina_dna_07_lev;pol_bok_pered_lev;0,0005868
+02 GLB;Внутри кузова;arka_mot_kosynka_prav;shit_zagib_prav;0,0005770
+02 GLB;Внутри кузова;shit_vyshtamp_4;shit_motor;0,0005734
+02 GLB;Внутри кузова;riel_kr_prav;duga_kr_5;0,0005635
+02 GLB;Внутри кузова;hvost_poroga_lev;arka_zad_opora_zad_lev;0,0005575
+02 GLB;Внутри кузова;hvost_poroga_prav;arka_zad_opora_zad_prav;0,0005575
+02 GLB;Внутри кузова;poperechina_dna_01_lev;pol_bok_zad_lev;0,0005389
+02 GLB;Внутри кузова;poperechina_dna_01_prav;pol_bok_zad_prav;0,0005384
+02 GLB;Внутри кузова;poperechina_dna_09;pol_tonnel;0,0005373
+02 GLB;Внутри кузова;zakat_poroga_prav;stoika_b_prav;0,0005149
+02 GLB;С внешними деталями;ramka_sd;vnutr_dver_sdvizh;0,2229441
+02 GLB;С внешними деталями;karkas_vnutr_prav;panel_otsek_prav;0,1949157
+02 GLB;С внешними деталями;ramka_sd;uplotnitel_sd;0,1920472
+02 GLB;С внешними деталями;karkas_vnutr_lev;panel_otsek_lev;0,1772790
+02 GLB;С внешними деталями;krysha;kant_lobovogo;0,1593882
+02 GLB;С внешними деталями;ramka_pered_lev;karta_dveri_lev;0,1461530
+02 GLB;С внешними деталями;ramka_pered_prav;karta_dveri_prav;0,1420921
+02 GLB;С внешними деталями;ramka_sd;panel_otsek_prav;0,1124534
+02 GLB;С внешними деталями;bokovina_prav;nakladka_zad_prav;0,1080939
+02 GLB;С внешними деталями;ramka_pered_prav;rezina_proema_prav;0,1055540
+02 GLB;С внешними деталями;bokovina_lev;nakladka_zad_lev;0,1027417
+02 GLB;С внешними деталями;bok_portala_lev;nakladka_zad_lev;0,1013242
+02 GLB;С внешними деталями;bok_portala_prav;nakladka_zad_prav;0,0968804
+02 GLB;С внешними деталями;stoika_c_prav;vnutr_dver_sdvizh;0,0965420
+02 GLB;С внешними деталями;bokovina_prav;napravl_sdvizh;0,0935757
+02 GLB;С внешними деталями;ramka_pered_lev;rezina_proema_lev;0,0888599
+02 GLB;С внешними деталями;riel_kr_lev;nakladka_zad_lev;0,0729456
+02 GLB;С внешними деталями;riel_kr_prav;nakladka_zad_prav;0,0709854
+02 GLB;С внешними деталями;stoika_b_prav;dver_sdvizhnaya_prav;0,0681308
+02 GLB;С внешними деталями;ramka_sd;obshivka_sdvizh;0,0652268
+02 GLB;С внешними деталями;bok_portala_lev;rezina_zad;0,0567538
+02 GLB;С внешними деталями;bok_portala_prav;rezina_zad;0,0557190
+02 GLB;С внешними деталями;porog_zad;ugol_bamper_zad_lev;0,0544033
+02 GLB;С внешними деталями;bok_portala_lev;ugol_bamper_zad_lev;0,0496799
+02 GLB;С внешними деталями;porog_zad;ugol_bamper_zad_prav;0,0485791
+02 GLB;С внешними деталями;bok_portala_prav;ugol_bamper_zad_prav;0,0461864
+02 GLB;С внешними деталями;ramka_pered_lev;kant_lobovogo;0,0351222
+02 GLB;С внешними деталями;pol_gruz_pered;peregorodka;0,0348203
+02 GLB;С внешними деталями;usil_b_lev;karta_dveri_lev;0,0335016
+02 GLB;С внешними деталями;bokovina_lev;luchok_baka;0,0333382
+02 GLB;С внешними деталями;porog_zad;bamper_zad;0,0332297
+02 GLB;С внешними деталями;ramka_pered_prav;kant_lobovogo;0,0327651
+02 GLB;С внешними деталями;usil_b_prav;karta_dveri_prav;0,0327132
+02 GLB;С внешними деталями;stoika_a_prav;panel_dveri_prav;0,0321184
+02 GLB;С внешними деталями;usil_b_lev;peregorodka;0,0318867
+02 GLB;С внешними деталями;usil_b_prav;peregorodka;0,0315279
+02 GLB;С внешними деталями;ramka_pered_prav;podkrylok_pered_prav;0,0313071
+02 GLB;С внешними деталями;ramka_pered_lev;podkrylok_pered_lev;0,0313071
+02 GLB;С внешними деталями;bokovina_prav;ugol_bamper_zad_prav;0,0284366
+02 GLB;С внешними деталями;zadniy_portal;karkas_zad_prav;0,0278854
+02 GLB;С внешними деталями;bokovina_lev;ugol_bamper_zad_lev;0,0277320
+02 GLB;С внешними деталями;porog_zad;rezina_zad;0,0263083
+02 GLB;С внешними деталями;karkas_vnutr_prav;vnutr_dver_sdvizh;0,0246744
+02 GLB;С внешними деталями;stoika_a_prav;rezina_proema_prav;0,0236523
+02 GLB;С внешними деталями;karkas_vnutr_prav;uplotnitel_sd;0,0230492
+02 GLB;С внешними деталями;stoika_c_prav;obshivka_sdvizh;0,0208097
+02 GLB;С внешними деталями;stoika_a_lev;panel_dveri_lev;0,0190740
+02 GLB;С внешними деталями;ramka_pered_prav;lobovoe;0,0176417
+02 GLB;С внешними деталями;porog_zad;nakladka_zad_prav;0,0174960
+02 GLB;С внешними деталями;stoika_a_lev;dver_pered_lev;0,0173392
+02 GLB;С внешними деталями;zadniy_portal;karkas_zad_lev;0,0169381
+02 GLB;С внешними деталями;stoika_a_lev;rezina_proema_lev;0,0164710
+02 GLB;С внешними деталями;bok_schita_prav;zhabo;0,0162254
+02 GLB;С внешними деталями;bok_schita_lev;zhabo;0,0150105
+02 GLB;С внешними деталями;porog_zad;nakladka_zad_lev;0,0148251
+02 GLB;С внешними деталями;stoika_b_prav;kant_sdvizh;0,0137285
+02 GLB;С внешними деталями;pol_bok_pered_lev;peregorodka;0,0137208
+02 GLB;С внешними деталями;stoika_a_prav;dver_pered_prav;0,0129949
+02 GLB;С внешними деталями;ramka_pered_lev;lobovoe;0,0128221
+02 GLB;С внешними деталями;stoika_d_prav;nakladka_zad_prav;0,0109196
+02 GLB;С внешними деталями;stoika_d_lev;nakladka_zad_lev;0,0108427
+02 GLB;С внешними деталями;stoika_b_lev;molding_b_lev;0,0097400
+02 GLB;С внешними деталями;stoika_c_prav;uplotnitel_sd;0,0097367
+02 GLB;С внешними деталями;riel_kr_prav;vnutr_dver_sdvizh;0,0096041
+02 GLB;С внешними деталями;zadniy_portal;nakladka_zad_lev;0,0090311
+02 GLB;С внешними деталями;bok_portala_lev;karkas_zad_lev;0,0080972
+02 GLB;С внешними деталями;pol_bok_pered_prav;peregorodka;0,0080039
+02 GLB;С внешними деталями;krysha;nakladka_zad_prav;0,0074764
+02 GLB;С внешними деталями;bok_portala_prav;karkas_zad_prav;0,0072773
+02 GLB;С внешними деталями;zadniy_portal;nakladka_zad_prav;0,0071311
+02 GLB;С внешними деталями;stoika_b_prav;molding_b_prav;0,0067067
+02 GLB;С внешними деталями;bok_schita_lev;lobovoe;0,0065380
+02 GLB;С внешними деталями;shit_nad_mot;kant_lobovogo;0,0063547
+02 GLB;С внешними деталями;riel_kr_prav;dver_sdvizhnaya_prav;0,0059906
+02 GLB;С внешними деталями;bokovina_prav;molding_arka_prav;0,0054822
+02 GLB;С внешними деталями;bok_schita_lev;kant_lobovogo;0,0054044
+02 GLB;С внешними деталями;riel_kr_prav;kant_sdvizh;0,0052555
+02 GLB;С внешними деталями;bokovina_lev;molding_arka_lev;0,0045580
+02 GLB;С внешними деталями;krysha;nakladka_zad_lev;0,0044780
+02 GLB;С внешними деталями;riel_kr_prav;uplotnitel_sd;0,0043747
+02 GLB;С внешними деталями;zadniy_portal;rezina_zad;0,0042459
+02 GLB;С внешними деталями;bok_schita_prav;lobovoe;0,0041455
+02 GLB;С внешними деталями;stoika_b_prav;dver_pered_prav;0,0041272
+02 GLB;С внешними деталями;stoika_b_lev;dver_pered_lev;0,0038451
+02 GLB;С внешними деталями;stoika_b_lev;luchok_baka;0,0033046
+02 GLB;С внешними деталями;bok_schita_prav;kant_lobovogo;0,0030842
+02 GLB;С внешними деталями;krysha;lobovoe;0,0029780
+02 GLB;С внешними деталями;shit_nad_mot;zhabo;0,0025995
+02 GLB;С внешними деталями;ramka_pered_prav;panel_dveri_prav;0,0025399
+02 GLB;С внешними деталями;stoika_a_prav;kant_dveri_prav;0,0023834
+02 GLB;С внешними деталями;chashka_pered_prav;podkrylok_pered_prav;0,0023107
+02 GLB;С внешними деталями;ramka_pered_lev;panel_dveri_lev;0,0022621
+02 GLB;С внешними деталями;chashka_pered_lev;podkrylok_pered_lev;0,0020675
+02 GLB;С внешними деталями;usil_b_lev;panel_otsek_lev;0,0019676
+02 GLB;С внешними деталями;panel_kryla_vnutr_prav;podkrylok_pered_prav;0,0017203
+02 GLB;С внешними деталями;stoika_a_lev;kant_dveri_lev;0,0016624
+02 GLB;С внешними деталями;panel_kryla_vnutr_lev;podkrylok_pered_lev;0,0016615
+02 GLB;С внешними деталями;porog_gruz_lev;karta_dveri_lev;0,0016411
+02 GLB;С внешними деталями;bokovina_lev;kant_luchka;0,0015402
+02 GLB;С внешними деталями;porog_gruz_prav;karta_dveri_prav;0,0014648
+02 GLB;С внешними деталями;porog_usil_zad_prav;ugol_bamper_zad_prav;0,0013611
+02 GLB;С внешними деталями;shit_zagib_lev;podkrylok_pered_lev;0,0010702
+02 GLB;С внешними деталями;shit_zagib_prav;podkrylok_pered_prav;0,0010094
+02 GLB;С внешними деталями;porog_usil_zad_lev;ugol_bamper_zad_lev;0,0010092
+02 GLB;С внешними деталями;porog_zad;karkas_zad_prav;0,0009100
+02 GLB;С внешними деталями;porog_vnutr_zad_lev;ugol_bamper_zad_lev;0,0008897
+02 GLB;С внешними деталями;pol_kab_prav;podkrylok_pered_prav;0,0008813
+02 GLB;С внешними деталями;pol_kab_lev;podkrylok_pered_lev;0,0008813
+02 GLB;С внешними деталями;stoika_b_lev;kant_luchka;0,0007979
+02 GLB;С внешними деталями;porog_zad;karkas_zad_lev;0,0007564
+02 GLB;С внешними деталями;karkas_vnutr_prav;obshivka_sdvizh;0,0007327
+02 GLB;С внешними деталями;porog_zad;usilitel_zad;0,0006352
+02 GLB;С внешними деталями;ramka_sd;peregorodka;0,0005936
+02 GLB;С внешними деталями;porog_vnutr_zad_prav;ugol_bamper_zad_prav;0,0005822

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Трафик: сборка</title>
+<meta name="claude:search" content="Просмотр 3D-кузова Renault Trafic L2H1: модель вращается пальцем, по нажатию на деталь видны её номер и название, есть виды сбоку, сзади, снизу и рентген. Тёмно-синий фон, крупные кнопки. Рабочая страница сборки Трафика для 3D-гаража.">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;height:100dvh;overflow:hidden;background:radial-gradient(ellipse at 50% 60%,#2a4066,#0a1020 75%);color:#fff;font:600 19px/1.35 system-ui,sans-serif}
+canvas{position:fixed;inset:0;display:block;touch-action:none}
+header{position:fixed;left:16px;right:16px;top:12px;pointer-events:none}
+h1{margin:0;font-size:24px}
+#info{margin-top:4px;color:#ffd35c}
+nav{position:fixed;left:10px;right:10px;bottom:14px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:640px;margin:auto}
+button{font:inherit;font-size:17px;color:#fff;background:#142446;border:2px solid #4d78b8;border-radius:12px;min-height:54px;padding:4px}
+button.on{background:#ffd35c;border-color:#ffd35c;color:#10182a}
+button:focus-visible{outline:3px solid #fff}
+</style>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script></head>
+<body><header><h1>Renault Trafic · кузов</h1><div id="info" role="status">Загружаю модель…</div></header>
+<nav><button data-v="side">Борт</button><button data-v="back">Зад</button><button data-v="bottom">Снизу</button><button id="x">Рентген</button></nav>
+<script type="module">
+import * as T from 'three';
+import {GLTFLoader} from './lib/GLTFLoader.js';
+import {OrbitControls} from './lib/OrbitControls.js';
+import {MeshoptDecoder} from './lib/meshopt_decoder.module.js';
+const info=document.getElementById('info');
+try{
+const r=new T.WebGLRenderer({antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));document.body.prepend(r.domElement);
+const s=new T.Scene(),cam=new T.PerspectiveCamera(35,1,.01,50),o=new OrbitControls(cam,r.domElement);o.enableDamping=true;
+s.add(new T.HemisphereLight(0xffffff,0x59657a,2.2));for(const [x,y,z,i] of [[3,5,4,2.2],[-4,3,-3,1.4],[0,-4,0,1]]){const l=new T.DirectionalLight(0xffffff,i);l.position.set(x,y,z);s.add(l)}
+const parts=await (await fetch('./parts.json')).json();
+const L=new GLTFLoader();L.setMeshoptDecoder(MeshoptDecoder);
+const g=await L.loadAsync('./models/body.glb');const m=g.scene;
+m.traverse(n=>{if(n.name==='kuzov_x')n.visible=false});s.add(m);
+const body=m.getObjectByName('kuzov_a')||m,ms=[];
+body.traverse(n=>{if(n.isMesh){n.material=n.material.clone();n.material.side=T.DoubleSide;ms.push(n)}});
+const box=new T.Box3().setFromObject(body),c=box.getCenter(new T.Vector3());o.target.copy(c);
+const D={main:[1,.45,1],side:[0,.1,1],back:[-1,.35,.45],bottom:[.35,-1,.4]};
+function view(k){const d=new T.Vector3(...D[k]).normalize(),a=innerWidth/innerHeight;cam.position.copy(c).addScaledVector(d,a<1?1.22/a:1.25);o.update()}
+function size(){cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();r.setSize(innerWidth,innerHeight)}size();addEventListener('resize',size);view('main');
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>view(b.dataset.v));
+let xr=false;document.getElementById('x').onclick=e=>{xr=!xr;e.target.classList.toggle('on',xr);for(const n of ms){n.material.transparent=xr;n.material.opacity=xr?.22:1;n.material.depthWrite=!xr;n.material.needsUpdate=true}};
+const hello='Крутите пальцем. Нажмите на деталь';info.textContent=hello;
+let p0,sel=[];r.domElement.addEventListener('pointerdown',e=>p0=[e.clientX,e.clientY]);
+r.domElement.addEventListener('pointerup',e=>{if(!p0||Math.hypot(e.clientX-p0[0],e.clientY-p0[1])>7)return;
+ const rc=new T.Raycaster();rc.setFromCamera(new T.Vector2(e.clientX/innerWidth*2-1,1-e.clientY/innerHeight*2),cam);
+ sel.forEach(n=>n.material.emissive?.setHex(0));sel=[];const h=rc.intersectObjects(ms,false)[0];if(!h){info.textContent=hello;return}
+ let n=h.object,k=null;while(n&&n!==body){const q=n.name.replace(/_[ax]$/,'');if(parts[q]){k=q;break}n=n.parent}
+ const top=k?n:h.object;top.traverse(q=>{if(q.isMesh){sel.push(q);q.material.emissive?.setHex(0xc07800)}});
+ info.textContent=k?`№ ${parts[k][0]} · ${parts[k][1]}`:h.object.name});
+r.setAnimationLoop(()=>{o.update();r.render(s,cam)});
+window.__v={view,ms,names:body.children.map(n=>n.name).slice(0,4),box:box.getSize(new T.Vector3()).toArray().map(x=>Math.round(x*6225)),n:body.children.length,matched:body.children.filter(n=>parts[n.name.replace(/_[ax]$/,'')]).length};
+}catch(e){info.textContent='Не удалось загрузить модель: '+e.message}
+</script></body></html>
