@@ -39,7 +39,7 @@ function up(){var q=Q();if(st.lv===2){var ps=sysParts(st.sys);st.lv=1;st.unit=nu
  else{st.lv=0;st.sys=-1;st.page=0;st.dir=1;try{q.ba()}catch(e){}}draw(true)}
 function pick(p){st.sel=p;Q().t0(p);if(ls)ls.classList.add("on");draw(false)}
 /* ---- раскладка ---- */
-function room(){var H=innerHeight,top=12,bot=H-12;var hd=document.querySelector("header");if(shown(hd))top=Math.max(top,hd.getBoundingClientRect().bottom+8);
+function room(){var H=innerHeight,top=12,bot=H-12;var hd=document.querySelector("header");if(shown(hd))top=Math.max(top,hd.getBoundingClientRect().bottom+8);var lb=document.getElementById("ls");if(shown(lb))top=Math.max(top,lb.getBoundingClientRect().bottom+8);
  ["#info","#bar","#morep"].forEach(function(s){var e=document.querySelector(s);if(shown(e)){var b=e.getBoundingClientRect();if(b.height>2&&b.top>H*0.3)bot=Math.min(bot,b.top-8)}});
  return {top:top,h:Math.max(0,bot-top)}}
 var CH="АБВГДЕЖЗИКЛМНОПРСТУФХЦЧШЭЮЯ0123456789#$%&*<>/=+";

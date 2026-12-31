@@ -64,11 +64,15 @@ function finishBuild(){var B=building;building=null;dropBatch();var grp=new (fr.
 function dropBatch(){if(!batch)return;fr.remove(batch.grp);batch.grp.children.forEach(function(me){me.geometry.dispose();me.material.dispose()});batch=null}
 /* ---------- повторы одинаковых мелких деталей ---------- */
 function gkey(m){var g=m.geometry,p=g.attributes.position;if(!g.index||p.count>4000)return null;var s=[p.count,g.index.count],v0=new V().fromBufferAttribute(p,0),v=new V();
- for(var i=1;i<Math.min(p.count,40);i++){v.fromBufferAttribute(p,i).sub(v0);s.push(Math.round(v.x/mm*20),Math.round(v.y/mm*20),Math.round(v.z/mm*20))}return s.join(',')}
+ /* сверяем форму по всей детали (точки по всей длине + габарит), а не только по первым точкам — иначе разные по длине стержни считались одинаковыми */
+ var n=Math.min(p.count-1,48),st=(p.count-1)/Math.max(n,1);for(var j=1;j<=n;j++){var i=Math.round(j*st);v.fromBufferAttribute(p,i).sub(v0);s.push(Math.round(v.x/mm*20),Math.round(v.y/mm*20),Math.round(v.z/mm*20))}
+ g.computeBoundingBox();var b=g.boundingBox;s.push(Math.round((b.max.x-b.min.x)/mm*20),Math.round((b.max.y-b.min.y)/mm*20),Math.round((b.max.z-b.min.z)/mm*20));return s.join(',')}
 function buildInstances(){var by={};
  meshes.forEach(function(m){var P=m.userData.__p;var k=gkey(m);if(!k)return;k+='|'+mkey(m);(by[k]=by[k]||[]).push(m)});
  Object.keys(by).forEach(function(k){var list=by[k];if(list.length<3)return;var t=list[0],p=t.geometry.attributes.position;var v0=new V().fromBufferAttribute(p,0);
-  var geo=t.geometry.clone();geo.translate(-v0.x,-v0.y,-v0.z);geo.computeBoundingSphere();
+  /* координаты в модели сжаты (Int16, диапазон −1…1): перед сдвигом переводим в обычные числа, иначе концы обрезаются и копия съезжает */
+  var geo=t.geometry.clone(),fp=new Float32Array(p.count*3),tv=new V();for(var i=0;i<p.count;i++){tv.fromBufferAttribute(p,i);fp[i*3]=tv.x-v0.x;fp[i*3+1]=tv.y-v0.y;fp[i*3+2]=tv.z-v0.z}
+  geo.setAttribute('position',new BA(fp,3));geo.computeBoundingSphere();
   var im=new IM(geo,t.material.clone(),list.length);im.frustumCulled=false;im.raycast=function(){};im.renderOrder=t.renderOrder;im.visible=false;
   var mem=list.map(function(m){return {m:m,o:new V().fromBufferAttribute(m.geometry.attributes.position,0),on:false}});
   fr.add(im);inst.push({im:im,mem:mem,key:mkey(t)});stat.instMembers+=list.length});

@@ -27,19 +27,35 @@ G+".on::after{opacity:1;left:4%;right:4%;background:linear-gradient(90deg,transp
 G+".flash{animation:qglow .65s ease-out}"+G+".flash::before{animation:qsweep .65s ease-out}"+G+".flash::after{opacity:1;left:4%;right:4%}"+
 "#bar,#info,#list,#ordp,#stop,#morep,#carsel{background:var(--pan);border:1px solid rgba(150,195,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 10px 30px rgba(0,0,0,.35);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}"+
 /* ---- шапка ---- */
-"header p{display:none!important}header h1{margin:0;font-size:inherit}#modelb{pointer-events:auto;min-height:52px;padding:0 22px;font-size:22px;font-weight:600;border-radius:999px;letter-spacing:.3px}"+
-"#hsel{display:flex;gap:8px;margin-top:8px;pointer-events:auto;flex-wrap:wrap}#hsel button{min-height:34px;padding:0 12px;font-size:13px;border-radius:999px}"+
-"#carsel{position:fixed;top:122px;left:18px;width:min(360px,calc(100% - 36px));max-height:calc(100% - 220px);overflow:auto;border-radius:16px;padding:10px;display:none;z-index:8}"+
+"header{text-align:center}header p{display:none!important}header h1{margin:0;font-size:inherit;display:flex;justify-content:center}"+
+"#modelb{pointer-events:auto;min-height:60px;padding:0 30px;border-radius:999px;display:inline-flex;align-items:center;gap:10px}"+
+"#modelb .tt{font-family:'Avenir Next','Montserrat','Futura','Segoe UI',system-ui,sans-serif;font-size:25px;font-weight:700;letter-spacing:3px;text-transform:uppercase;text-shadow:none;"+
+"background:linear-gradient(100deg,#ffffff 0%,#9feaff 22%,#ffffff 40%,#c9b0ff 62%,#ffffff 80%,#9feaff 100%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;"+
+"filter:drop-shadow(0 0 8px rgba(120,200,255,.55));animation:qshine 6s linear infinite}"+
+"#modelb .ar{font-size:14px;color:#bfe6ff}@keyframes qshine{from{background-position:0% 50%}to{background-position:300% 50%}}"+
+"#hsel{display:flex;justify-content:center;gap:8px;margin-top:10px;pointer-events:auto}#hsel button{min-height:38px;padding:0 16px;font-size:14px;border-radius:999px}"+
+"#carsel{position:fixed;top:122px;left:50%;transform:translateX(-50%);width:min(380px,calc(100% - 24px));max-height:calc(100% - 220px);overflow:auto;border-radius:16px;padding:10px;display:none;z-index:8}"+
 "#carsel.open{display:block}#carsel .g{color:var(--acc);font-size:13px;margin:6px 4px}#carsel button{display:block;width:100%;text-align:left;margin-top:6px;font-size:14px;min-height:44px;padding:6px 12px;line-height:1.3}"+
 "#carsel button small{display:block;color:var(--mut);font-size:12px}"+
 /* ---- три кнопки внизу ---- */
-"#bar{flex-wrap:nowrap;gap:10px;justify-content:center;width:auto!important;padding:10px 12px;border-radius:999px}#bar>label{display:none!important}"+
-"#bar>button{flex:none;min-width:110px;border-radius:999px;font-weight:500}"+
-"#morep{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(max(14px,env(safe-area-inset-bottom)) + 78px);width:min(560px,calc(100% - 24px));border-radius:16px;padding:10px;gap:8px;flex-wrap:wrap;z-index:6;display:none}"+
-"#morep.open{display:flex}#morep button{flex:1 1 40%}#morep #hdchip{position:static;min-height:44px;font-size:14px}"+
+"#bar{display:grid!important;grid-template-columns:repeat(3,1fr);gap:9px;width:min(540px,calc(100% - 24px))!important;padding:10px!important;border-radius:24px}#bar>label{display:none!important}"+
+"#bar>button{min-width:0;padding:0 8px;border-radius:999px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"+
+/* Детали — слева, Ремонты и Заказ — справа, под названием машины */
+".side{position:fixed!important;top:var(--sb,130px);z-index:6;min-height:44px;padding:0 18px;border-radius:999px;font-weight:500}#ls.side{left:14px}#rem.side{right:14px}"+
+"#ordfab{top:calc(var(--sb,130px) + 54px)!important;right:14px!important;border-radius:999px!important}"+
+"#ordp{top:calc(var(--sb,130px) + 108px)!important}#stop{top:calc(var(--sb,130px) + 54px)!important;left:auto!important;right:14px!important}"+
+"#rs.fab{position:fixed;right:14px;bottom:calc(var(--bh,120px) + max(14px,env(safe-area-inset-bottom)) + 10px);width:46px;min-height:46px;padding:0;border-radius:50%;z-index:5;font-size:18px}"+
+/* больше свечения: кнопки «дышат» светом */
+"@keyframes qbreath{0%,100%{box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 0 10px rgba(90,170,255,.30),0 6px 16px rgba(0,0,0,.3)}50%{box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 0 24px rgba(110,200,255,.62),0 0 2px rgba(190,150,255,.6),0 6px 16px rgba(0,0,0,.3)}}"+
+"@keyframes qline{from{background-position:0% 0}to{background-position:200% 0}}"+
+"#bar>button,.side,#modelb,#hsel button,#rs.fab{animation:qbreath 3.6s ease-in-out infinite}"+
+"@keyframes qbreathOn{0%,100%{box-shadow:0 0 16px rgba(56,225,208,.45),inset 0 1px 0 rgba(255,255,255,.4)}50%{box-shadow:0 0 30px rgba(56,225,208,.8),inset 0 1px 0 rgba(255,255,255,.5)}}"+
+"#bar>button.on,.side.on{animation:qbreathOn 2.6s ease-in-out infinite}"+
+"#bar>button.flash,.side.flash,#modelb.flash,#hsel button.flash,#rs.fab.flash{animation:qglow .65s ease-out}"+
+"#bar>button::after,.side::after,#modelb::after,#hsel button::after{background:linear-gradient(90deg,transparent,#5fd0ff,#ffffff,#b48cff,#5fd0ff,transparent);background-size:200% 100%;animation:qline 2.8s linear infinite}"+
 "body.sheet header{display:block!important}body.sheet #bar{display:flex!important}"+
 /* ---- карточка детали внизу ---- */
-"#info{top:auto!important;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 80px)!important;left:50%!important;right:auto!important;transform:translateX(-50%);width:min(600px,calc(100% - 24px))!important;border-radius:16px!important;border-bottom:1px solid rgba(150,195,255,.22)!important;padding:4px 14px 12px!important;max-height:min(62%,calc(100% - 230px))!important}"+
+"#info{top:auto!important;bottom:calc(max(14px,env(safe-area-inset-bottom)) + var(--bh,120px) + 8px)!important;left:50%!important;right:auto!important;transform:translateX(-50%);width:min(600px,calc(100% - 24px))!important;border-radius:16px!important;border-bottom:1px solid rgba(150,195,255,.22)!important;padding:4px 14px 12px!important;max-height:min(62%,calc(100% - 230px))!important}"+
 "#info .hd{display:block!important;width:100%;min-height:26px;padding:0;background:transparent;border:0;position:relative}"+
 "#info .hd::before{content:'';position:absolute;left:50%;top:8px;width:44px;height:5px;margin-left:-22px;border-radius:3px;background:#3a5a8a}#info .hd::after{content:''!important}"+
 "#info{z-index:7}#info .x{top:2px}#info.min{overflow:hidden}"+
@@ -48,7 +64,7 @@ G+".flash{animation:qglow .65s ease-out}"+G+".flash::before{animation:qsweep .65
 "#info .qtop .num{min-height:34px;padding:0 9px;font:13px ui-monospace,SFMono-Regular,Menlo,monospace;border-radius:10px}#info .qtop .num.ok{background:var(--acc);color:#04201d}"+
 "#info .qtop .qr{display:flex;gap:8px;margin-top:8px}#info .qtop .qr button{flex:1 1 0;min-height:40px;margin:0;font-size:14px;border-radius:999px}"+
 "#info .qtop .cm{color:var(--mut);font-size:12px;margin-top:3px}#info:not(.min) .qtop .more{display:none}"+
-"@media (max-width:640px),(max-height:500px){#modelb{min-height:46px;font-size:19px;padding:0 18px}#carsel{top:112px;left:12px}#bar{gap:8px;padding:8px 10px}#bar>button{min-width:0;padding:0 16px}"+
+"@media (max-width:640px),(max-height:500px){#modelb{min-height:52px;padding:0 22px}#modelb .tt{font-size:20px;letter-spacing:2px}.side{padding:0 14px;min-height:40px}#ls.side{left:10px}#rem.side,#ordfab,#stop{right:10px!important}#bar{gap:7px;padding:8px!important}#bar>button{font-size:13px;padding:0 4px;letter-spacing:-.1px}"+
 "#info{width:calc(100% - 24px)!important;max-height:min(60%,calc(100% - 200px))!important}}";
 document.head.append(css);
 /* свечение при нажатии */
@@ -56,7 +72,7 @@ document.addEventListener("pointerdown",function(e){var b=e.target&&e.target.clo
 /* ---------- шапка: машина, годы, комплектация ---------- */
 var CARS=null;
 function head(){if(C.title)document.title=C.title;var h=document.querySelector("header h1");if(!h)return;
- var mb=el("button",null,(C.short||C.name||"")+" ▾"),cb=el("button",null,[C.years,C.config].filter(Boolean).join(" · ")+" ▾");mb.id="modelb";cb.id="cfgb";
+ var mb=el("button");mb.append(el("span","tt",C.short||C.name||""),el("span","ar","▾")),cb=el("button",null,[C.years,C.config].filter(Boolean).join(" · ")+" ▾");mb.id="modelb";cb.id="cfgb";
  h.textContent="";h.append(mb);var row=el("div");row.id="hsel";row.append(cb);h.after(row);
  var pan=el("div");pan.id="carsel";document.body.append(pan);var mode="";
  function all(){return (CARS&&CARS.cars)||[{id:C.id,model:C.short,years:C.years,config:C.config}]}
@@ -73,15 +89,22 @@ function head(){if(C.title)document.title=C.title;var h=document.querySelector("
  document.addEventListener("pointerdown",function(e){if(pan.classList.contains("open")&&!e.target.closest("#carsel,#hsel,#modelb"))pan.classList.remove("open")},true)}
 head();
 /* ---------- три кнопки внизу ---------- */
-function setupBar(){var bar=document.getElementById("bar");if(!bar||document.getElementById("more"))return;
- var more=el("button",null,"Ещё ▾");more.id="more";var pan=el("div");pan.id="morep";document.body.append(pan);
- more.onclick=function(){pan.classList.toggle("open");more.textContent=pan.classList.contains("open")?"Ещё ▴":"Ещё ▾"};
- pan.addEventListener("click",function(e){if(e.target.closest("button"))setTimeout(function(){pan.classList.remove("open");more.textContent="Ещё ▾"},80)});
- var KEEP={go:1,ls:1,more:1};
- function arrange(){Array.from(bar.children).forEach(function(c){if(c.tagName==="LABEL"||KEEP[c.id])return;pan.append(c)});if(bar.lastElementChild!==more)bar.append(more)}
+function setupBar(){var bar=document.getElementById("bar");if(!bar||bar.dataset.ui)return;bar.dataset.ui=1;
+ var ORDER=["go","kz","xr","dr","crk","kpb","kpg"],busy=false;
+ function arrange(){if(busy)return;busy=true;
+  var want=ORDER.map(function(id){return document.getElementById(id)}).filter(Boolean),cur=Array.from(bar.children).filter(function(c){return c.tagName!=="LABEL"});
+  if(want.length!==cur.length||want.some(function(e,i){return cur[i]!==e}))want.forEach(function(e){bar.append(e)});
+  [["ls","side"],["rem","side"]].forEach(function(x){var e=document.getElementById(x[0]);if(e&&e.parentNode!==document.body){document.body.append(e)}if(e)e.classList.add(x[1])});
+  var rs=document.getElementById("rs");if(rs){if(rs.parentNode!==document.body)document.body.append(rs);rs.classList.add("fab");rs.title="Вернуть вид"}
+  Array.from(bar.children).forEach(function(c){if(c.tagName!=="LABEL"&&ORDER.indexOf(c.id)<0)document.body.append(c)});
+  busy=false;place()}
  new MutationObserver(arrange).observe(bar,{childList:true});arrange();
- /* «Подробная модель» — тоже в «Ещё» */
- new MutationObserver(function(){var hc=document.getElementById("hdchip");if(hc&&hc.parentNode!==pan)pan.append(hc)}).observe(document.body,{childList:true})}
+ var hc=new MutationObserver(function(){var h=document.getElementById("hdchip");if(h)h.remove()});hc.observe(document.body,{childList:true})}
+/* где стоят «Детали»/«Ремонты» и карточка — по высоте шапки и нижней панели */
+function place(){var hd=document.querySelector("header"),bar=document.getElementById("bar"),R=document.documentElement.style;
+ if(hd){var hs=document.getElementById("hsel"),b=(hs||hd).getBoundingClientRect().bottom;R.setProperty("--sb",Math.round(b+12)+"px")}
+ if(bar)R.setProperty("--bh",Math.round(bar.getBoundingClientRect().height)+"px")}
+addEventListener("resize",function(){setTimeout(place,50)});
 /* ---------- верх карточки ---------- */
 function partKey(){var m=/[#&]d=([^&]+)/.exec(location.hash);return m?decodeURIComponent(m[1]):null}
 function items(P){if(!CAT||!P)return[];return CAT.items.filter(function(s){return !s.info&&s.fit!=="no"&&s.oe&&s.oe.length&&(s.parts||[]).some(function(p){return s.ex?P===p:P.startsWith(p)})})}
@@ -98,7 +121,7 @@ function top(){var info=document.getElementById("info");if(!info||info.style.dis
  if(window.QO){if(first)row.append(QO.btn(first,P));else{var o=el("button",null,QO.hasPart(P)?"✓ В заказе":"+ В заказ");o.onclick=function(){QO.addPart(P,b.textContent);o.textContent="✓ В заказе"};row.append(o)}}
  var mo=el("button","more","Подробнее");mo.onclick=function(){info.classList.remove("min")};row.append(mo);
  box.append(row);b.after(box)}
-addEventListener("DOMContentLoaded",function(){setTimeout(setupBar,0);
+addEventListener("DOMContentLoaded",function(){setTimeout(setupBar,0);setTimeout(place,300);if(window.ResizeObserver){var ro=new ResizeObserver(place);setTimeout(function(){var b=document.getElementById("bar"),h=document.querySelector("header");if(b)ro.observe(b);if(h)ro.observe(h)},0)}
  var info=document.getElementById("info");if(info)new MutationObserver(function(){top()}).observe(info,{childList:true,attributes:true,attributeFilter:["style"]});
  addEventListener("hashchange",function(){setTimeout(top,50)})});
 })();
