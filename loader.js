@@ -1,4 +1,4 @@
-/* Лёгкая загрузка: телефон работает на упрощённой модели (разборка, рентген, двери, коленвал, коробка — всё), подробная — только по кнопке. Модели кэшируются в браузере. */
+/* Загрузка модели машины: телефон и ПК — полная модель, сохраняется в телефоне (кэш по машине). Модели кэшируются в браузере. */
 (function(){
 var C=window.QCAR||{id:"master",models:{lite:"cars/master/lite.glb",full:"cars/master/full.glb",v:"75"}};
 var V=C.models.v,CN="qt-models-"+C.id,LITE=C.models.lite,FULL=C.models.full,FULL_M=FULL;
@@ -19,24 +19,17 @@ async function get(url,alt){
 window.QL={lite:false,fromCache:false,
  load:async function(phone){
   await MIG;
-  var full=(phone?FULL_M:FULL)+"?v="+V;
-  if(!phone)return get(full,[FULL]);
-  if(/[?&]hd=1/.test(q))return get(full,[FULL_M,LITE]);
-  QL.lite=true;QL._hitBase=null;var l=await get(LITE+"?v="+V,[LITE,FULL_M]);if(QL._hitBase===FULL_M)QL.lite=false;return l;
+  /* телефон и ПК грузят полную модель; упрощённая — только по ?lite=1 (для проверки) */
+  if(/[?&]lite=1/.test(q)){QL.lite=true;return get(LITE+"?v="+V,[LITE])}
+  return get(FULL+"?v="+V,[FULL]);
  },
  hd:function(){var u=new URL(location.href);u.searchParams.set("hd","1");location.href=u.toString()},
  fullSize:async function(){try{var r=await fetch(FULL_M+"?v="+V,{method:"HEAD"});return +r.headers.get("content-length")||0}catch(e){return 0}},
  mb:mb,
  store:function(bytes){var url=QL._url;if(!url||!window.caches)return;QL._url=null;
   caches.open(CN).then(async function(c){var base=url.split("?")[0];
-   (await c.keys()).forEach(function(k){if(k.url.indexOf(base)>=0&&k.url.indexOf(url)<0)c.delete(k)});
+   (await c.keys()).forEach(function(k){if((k.url.indexOf(base)>=0&&k.url.indexOf(url)<0)||(base!==LITE&&k.url.indexOf(LITE)>=0))c.delete(k)});
    await c.put(url,new Response(bytes,{headers:{"content-type":"model/gltf-binary","content-length":String(bytes.length)}}))}).catch(function(){})}
 };
-function ask(){QL.fullSize().then(function(n){if(confirm("Подробная модель"+(n?" ("+mb(n)+")":"")+" — больше треугольников, для ПК. На телефоне всё работает и на упрощённой. Загрузить подробную?"))QL.hd()})}
-addEventListener("DOMContentLoaded",function(){
- var iv=setInterval(function(){var l=document.getElementById("load");if(l&&l.style.display!=="none"&&l.isConnected)return;clearInterval(iv);
-  if(!QL.lite)return;var b=document.createElement("button");b.id="hdchip";b.textContent="Подробная модель";
-  QL.fullSize().then(function(n){if(n)b.textContent="Подробная модель "+mb(n)}),b.onclick=ask;document.body.append(b)},300);
-});
 if("serviceWorker" in navigator)addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()});
 })();
