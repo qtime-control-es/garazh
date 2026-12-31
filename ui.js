@@ -6,7 +6,7 @@ fetch("catalog.json?v=57",{cache:"no-cache"}).then(function(r){return r.ok?r.jso
 function phone(){return matchMedia("(max-width:640px),(max-height:500px)").matches}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 var css=el("style");css.textContent=
-"#more,#morep{display:none}"+
+"#more,#morep{display:none}body.lst #hdchip{display:none!important}"+
 "@media (max-width:640px),(max-height:500px){"+
 "#bar{flex-wrap:nowrap;gap:8px;padding:8px 10px}#bar>label{flex:1 1 auto;gap:6px;font-size:13px}#bar>label input{min-width:60px}"+
 "#bar>button{padding:0 12px;flex:none}#more{display:block}"+
@@ -47,6 +47,7 @@ function top(){var info=document.getElementById("info");if(!info||info.style.dis
  if(window.QO){if(first)row.append(QO.btn(first,P));else{var o=el("button",null,QO.hasPart(P)?"✓ В заказе":"+ В заказ");o.onclick=function(){QO.addPart(P,b.textContent);o.textContent="✓ В заказе"};row.append(o)}}
  box.append(row);b.after(box)}
 addEventListener("DOMContentLoaded",function(){setTimeout(setupBar,0);
+ var lst=document.getElementById("list");if(lst){var sync=function(){document.body.classList.toggle("lst",lst.style.display!=="none"&&lst.style.display!=="")};new MutationObserver(sync).observe(lst,{attributes:true,attributeFilter:["style"]});sync()}
  var info=document.getElementById("info");if(info)new MutationObserver(function(){top()}).observe(info,{childList:true,attributes:true,attributeFilter:["style"]});
  addEventListener("hashchange",function(){setTimeout(top,50)})});
 })();

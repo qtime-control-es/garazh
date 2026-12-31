@@ -15,6 +15,7 @@ function free(){var W=innerWidth,H=innerHeight,r={l:0,t:0,r:W,b:H};
  var hd=document.querySelector("header");if(hd&&shown(hd))r.t=Math.max(r.t,hd.getBoundingClientRect().bottom);
  var info=document.getElementById("info"),bar=document.getElementById("bar"),list=document.getElementById("list");
  if(phone()){
+  var hc=document.getElementById("hdchip");if(shown(hc))r.t=Math.max(r.t,hc.getBoundingClientRect().bottom+4);
   if(shown(info)){r.t=Math.max(r.t,8);r.b=Math.min(r.b,info.getBoundingClientRect().top-6)}
   else if(shown(bar))r.b=Math.min(r.b,bar.getBoundingClientRect().top-6);
   var mp=document.getElementById("morep");if(shown(mp))r.b=Math.min(r.b,mp.getBoundingClientRect().top-6);
@@ -32,7 +33,7 @@ function partMeshes(set){var ms=[];set.forEach(function(n){var e=byName(n);if(e)
 /* видимые детали целиком (для «вписать машину») */
 function visibleMeshes(){var q=Q(),fr=q.fr,ms=[];
  entries().forEach(function(e){var o=e.g,ok=true;while(o&&o!==fr){if(!o.visible&&o.parent!==fr){ok=false;break}o=o.parent}if(!ok)return;
-  e.g.updateMatrixWorld(true);e.ms.forEach(function(m){if(m.visible&&!(m.material&&m.material.transparent&&m.material.opacity<0.08))ms.push(m)})});return ms}
+  e.g.updateMatrixWorld(true);e.ms.forEach(function(m){if(m.visible)ms.push(m)})});return ms}
 /* подобрать положение камеры: бокс B вписать в прямоугольник R */
 function solve(B,dir,R,fill){var q=Q(),cam=q.cam(),ct=q.ct();V3=V3||cam.position.constructor;
  var W=innerWidth,H=innerHeight,C=B.getCenter(new V3()),S=B.getSize(new V3()),rad=Math.max(S.length()/2,1e-4);
@@ -47,7 +48,7 @@ function solve(B,dir,R,fill){var q=Q(),cam=q.cam(),ct=q.ct();V3=V3||cam.position
   v.copy(C).project(cam);var px=(v.x+1)/2*W,py=(1-v.y)/2*H,wpp=2*d*t/H;
   T.addScaledVector(right,-(rx-px)*wpp).addScaledVector(up,(ry-py)*wpp);
   if(it>=2){var x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;corn.forEach(function(c){v.copy(c).project(cam);var X=(v.x+1)/2*W,Y=(1-v.y)/2*H;x0=Math.min(x0,X);x1=Math.max(x1,X);y0=Math.min(y0,Y);y1=Math.max(y1,Y)});
-   var k=Math.max((x1-x0)/(R.r-R.l),(y1-y0)/(R.b-R.t))/0.86;if(isFinite(k)&&k>0&&Math.abs(k-1)>0.04)d=Math.max(cam.near*4,d*Math.min(4,Math.max(0.25,k)))}}
+   var k=Math.max((x1-x0)/(R.r-R.l),(y1-y0)/(R.b-R.t))/0.82;if(isFinite(k)&&k>0&&Math.abs(k-1)>0.04)d=Math.max(cam.near*4,d*Math.min(4,Math.max(0.25,k)))}}
  P.copy(T).addScaledVector(dir,d);cam.position.copy(sp);cam.quaternion.copy(sq);cam.updateMatrixWorld(true);
  return {P:P,T:T,d:d,rad:rad}}
 function viewDir(set){var q=Q(),cam=q.cam(),ct=q.ct(),r=cam.position.clone().sub(ct.target).normalize();
@@ -55,30 +56,38 @@ function viewDir(set){var q=Q(),cam=q.cam(),ct=q.ct(),r=cam.position.clone().sub
  if(l){var fq=q.fr.getWorldQuaternion(cam.quaternion.clone());r=new (cam.position.constructor)(l[0],l[1],l[2]).normalize().applyQuaternion(fq)}return r}
 /* ---------- выбор детали ---------- */
 var job=0;
-function go(set){var q=Q();if(!q||!q.ct||!q.ju)return false;var my=++job,t0=performance.now(),prev=null,still=0;
- q.sj&&q.sj();
- var fitted=null;
+/* бокс целиком в прямоугольнике R при текущей камере? */
+function inside(B,R){var cam=Q().cam();cam.updateMatrixWorld(true);var W=innerWidth,H=innerHeight,v=cam.position.clone(),ok=true;
+ for(var i=0;i<8;i++){v.set(i&1?B.max.x:B.min.x,i&2?B.max.y:B.min.y,i&4?B.max.z:B.min.z).project(cam);var X=(v.x+1)/2*W,Y=(1-v.y)/2*H;
+  if(v.z>1||X<R.l-4||X>R.r+4||Y<R.t-4||Y>R.b+4)ok=false}return ok}
+function go(set){var q=Q();if(!q||!q.ct||!q.ju)return false;var my=++job,t0=performance.now(),prev=null,still=0,fitted=null,fits=0,checked=false;
+ q.sj&&q.sj();q.np&&q.np();
  (function wait(){if(my!==job)return;var B=box(partMeshes(set));if(!B){return}
   var k=B.min.x+B.min.y*3+B.min.z*7+B.max.x*11+B.max.y*13+B.max.z*17;still=(prev!==null&&Math.abs(k-prev)<1e-6)?still+1:0;prev=k;
-  var sub=entries().some(function(e){return e.sub&&e.sk>0.001&&e.sk<0.999}),el=performance.now()-t0;
-  if(!fitted&&(still>=3&&!sub||el>6000)){fitted=k;fit(B,set)}
-  else if(fitted!==null&&still>=3&&!sub&&Math.abs(k-fitted)>1e-5){fitted=k;fit(B,set)}
-  if(el<6000)requestAnimationFrame(wait)})();
+  var sub=entries().some(function(e){return e.sub&&e.sk>0.001&&e.sk<0.999}),el=performance.now()-t0,calm=still>=3&&!sub;
+  if(fitted===null){if(calm||el>6000){fitted=k;fits++;fit(B,set)}}
+  else if(calm&&Math.abs(k-fitted)>1e-5){fitted=k;fits++;checked=false;fit(B,set)}
+  else if(calm&&!checked&&!(q.an&&q.an())){checked=true;if(!inside(B,free())&&fits<4){fits++;checked=false;fit(B,set)}}
+  if(el<9000)requestAnimationFrame(wait)})();
  return true}
-function fit(B,set){var q=Q(),ct=q.ct(),dir=viewDir(set),s=solve(B,dir,free(),1.15);
+function fit(B,set){var q=Q(),ct=q.ct(),dir=viewDir(set),s=solve(B,dir,free(),1.15);q.np&&q.np();
  ct.minDistance=Math.max(q.cam().near*2,Math.min(s.d*0.3,s.rad*0.5));ct.maxDistance=Math.max(s.d*3,5);ct.enablePan=false;
  q.ju(s.P,s.T,0.8)}
-/* ---------- телефон: вписать машину после действия ---------- */
+/* ---------- телефон: вписать всю видимую машину (с поднятым кузовом) после действия ---------- */
 var fjob=0;
 function busy(){return (window.QCR&&QCR.on&&QCR.on())||(window.QDR&&QDR.on&&QDR.on())}
-function fitAll(){if(!phone()||busy())return;var info=document.getElementById("info");if(shown(info)||document.body.classList.contains("sheet"))return;
- var q=Q();if(!q||!q.ct)return;var my=++fjob,t0=performance.now(),prev=null,still=0;
- (function wait(){if(my!==fjob)return;var B=box(visibleMeshes());if(!B)return;
-  var S=B.getSize(B.min.clone()),k=B.min.x+B.min.y*3+B.min.z*7+S.x*11+S.y*13+S.z*17;
+function blocked(){return busy()||shown(document.getElementById("info"))||document.body.classList.contains("sheet")}
+function fitAll(){if(!phone()||blocked())return;
+ var q=Q();if(!q||!q.ct)return;var my=++fjob,t0=performance.now(),prev=null,still=0,fits=0;
+ (function wait(){if(my!==fjob||blocked())return;var B=box(visibleMeshes());if(!B)return;
+  var S=B.getSize(B.min.clone()),k=B.min.x+B.min.y*3+B.min.z*7+S.x*11+S.y*13+S.z*17,el=performance.now()-t0;
   still=(prev!==null&&Math.abs(k-prev)<1e-4*Math.max(1,S.length()))?still+1:0;prev=k;
-  if((still<6||performance.now()-t0<350)&&performance.now()-t0<20000){setTimeout(wait,150);return}
-  if(shown(document.getElementById("info"))||busy())return;
-  var ct=q.ct(),s=solve(B,viewDir(null),free(),1.0);ct.minDistance=0.08;ct.maxDistance=Math.max(5,s.d*2.5);ct.enablePan=true;q.ju(s.P,s.T,0.8)})()}
+  var anim=q.an&&q.an();
+  if((still<4||anim||el<350)&&el<20000){setTimeout(wait,150);return}
+  if(fits>0&&inside(B,free()))return;
+  if(fits>=3)return;fits++;
+  var ct=q.ct(),s=solve(B,viewDir(null),free(),1.0);q.np&&q.np();ct.minDistance=0.08;ct.maxDistance=Math.max(5,s.d*2.5);ct.enablePan=true;q.ju(s.P,s.T,0.8);
+  still=0;setTimeout(wait,1100)})()}
 addEventListener("DOMContentLoaded",function(){
  document.addEventListener("click",function(e){var b=e.target&&e.target.closest&&e.target.closest("#bar button,#morep button");if(!b||/^(ls|more|crk|kpb|kpg|rem)$/.test(b.id))return;setTimeout(fitAll,60)},false);
  document.addEventListener("change",function(e){if(e.target&&e.target.id==="k")setTimeout(fitAll,60)},false);
