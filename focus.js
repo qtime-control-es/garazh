@@ -95,10 +95,18 @@ function unit(names,ax,aw){aw=aw==null?0.5:aw;var q=Q();if(!q||!q.ct)return;++jo
  var sA=r.dot(A)>=0?1:-1,dir=new V().addScaledVector(A,aw*sA).addScaledVector(h,0.9).addScaledVector(up,0.5).normalize();
  var s=solve(B,dir,free(),1.0,0.96);ct.minDistance=Math.max(cam.near*2,s.d*0.25);ct.maxDistance=Math.max(s.d*4,5);ct.enablePan=false;q.ju(s.P,s.T,0.7)}
 /* ---------- исходное положение машины: всегда одно и то же ---------- */
-var hjob=0;
-function home(){var q=Q();if(!q||!q.ct||!q.hm)return;++job;var my=++hjob,t0=performance.now();q.np&&q.np();
- (function wait(){if(my!==hjob)return;if(q.an&&q.an()&&performance.now()-t0<20000){setTimeout(wait,100);return}
-  var ct=q.ct(),h=q.hm(),P=h[0].clone(),lift=h[1]||0;P.y+=lift;var T=ct.target.clone().set(0,q.fr.position.y+0.02+lift,0);
-  ct.minDistance=0.08;ct.maxDistance=5;ct.enablePan=true;q.np&&q.np();q.ju(P,T,0.8);if(lift>1e-3)setTimeout(function(){fitAll(true)},120)})()}
+var hjob=0;window.QNOLIFT=true; /* камера не «едет» за поднимающимся кузовом — её ведёт home() одним плавным движением */
+function ki(i){return i<.5?4*i*i*i:1-Math.pow(-2*i+2,3)/2}
+function home(){var q=Q();if(!q||!q.ct||!q.hm)return;++job;++fjob;++hjob;q.np&&q.np();
+ var ct=q.ct(),cam=q.cam(),V=cam.position.constructor,h=q.hm(),Yu=h[0],juV=h[2]||0,fiNow=h[3]||0,up=h[4]?1:0;
+ var dur=Math.max(0.9,Math.abs(up-fiNow)*1.6),P,T;
+ if(!up){P=Yu.clone();T=new V(0,q.fr.position.y+0.02,0)}
+ else{/* итоговый кадр: видимые детали, кузов — уже в поднятом положении */
+  var fr=q.fr,B=null,sh=(ki(1)-ki(fiNow))*juV;
+  entries().forEach(function(e){var o=e.g,ok=true;while(o&&o!==fr){if(!o.visible&&o.parent!==fr){ok=false;break}o=o.parent}if(!ok)return;
+   e.g.updateMatrixWorld(true);var bb=box(e.ms.filter(function(m){return m.visible}));if(!bb)return;
+   if(e.body&&sh){var sy=new V().setFromMatrixScale(e.g.parent.matrixWorld).y;bb.min.y+=sh*sy;bb.max.y+=sh*sy}B=B?B.union(bb):bb});
+  if(!B)return;var T0=new V(0,q.fr.position.y+0.02,0),dir=Yu.clone().sub(T0).normalize(),s=solve(B,dir,free(),1.0);P=s.P;T=s.T}
+ ct.minDistance=0.08;ct.maxDistance=5;ct.enablePan=true;q.ju(P,T,dur)}
 window.QFOC={go:go,fitAll:fitAll,free:free,unit:unit,home:home};
 })();
