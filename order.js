@@ -60,6 +60,9 @@ function pdf(){
 function addItem(o){if(!L.some(function(x){return x.n===o.n}))L.push(o);save()}
 window.QO={
  addPart:function(code,name){addItem({n:"p:"+code,name:name,code:code,oe:[],alt:"",q:1})},
+ /* позиция из меню-каталога: свой ключ, артикулы OE; повторное нажатие — убрать */
+ add:function(it){if(has(it.n)){L=L.filter(function(x){return x.n!==it.n});save();return false}addItem(it);return true},
+ has:function(n){return has(n)},
  hasPart:function(code){return has("p:"+code)},
  btn:function(s,code){
   var b=el("button","ord");b.dataset.n=s.n;
