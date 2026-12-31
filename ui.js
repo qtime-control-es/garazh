@@ -18,7 +18,7 @@ G+"{position:relative;overflow:hidden;color:#f2f7ff;background:var(--glass);bord
 "transition:box-shadow .25s,border-color .25s,background .25s,transform .12s;-webkit-tap-highlight-color:transparent}"+
 G+"::after{content:'';position:absolute;left:16%;right:16%;bottom:0;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,#5fd0ff,#b48cff,transparent);opacity:.9;box-shadow:0 0 12px #4fc3ff,0 0 4px #b48cff;transition:opacity .25s,left .25s,right .25s;pointer-events:none}"+
 /* контур кнопки: по рамке медленно течёт перелив (без мигания) */
-G+"::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1.2px;pointer-events:none;background:linear-gradient(90deg,rgba(95,208,255,.15),rgba(95,208,255,.85),rgba(255,255,255,.9),rgba(180,140,255,.85),rgba(95,208,255,.15),rgba(95,208,255,.15));background-size:300% 100%;animation:qline 5s linear infinite;"+
+G+"::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1.2px;pointer-events:none;background:linear-gradient(90deg,rgba(95,208,255,.15),rgba(95,208,255,.85),rgba(255,255,255,.9),rgba(180,140,255,.85),rgba(95,208,255,.15),rgba(95,208,255,.15));background-size:300% 100%;animation:none;background-position:50% 0;"+
 "-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}"+
 "@media (hover:hover){"+G+":hover{border-color:rgba(130,210,255,.7);box-shadow:inset 0 1px 0 rgba(255,255,255,.34),0 0 18px rgba(80,170,255,.42),0 6px 16px rgba(0,0,0,.32)}"+G+":hover::after{opacity:1;left:6%;right:6%}}"+
 G+":active{transform:scale(.97)}"+
@@ -48,7 +48,7 @@ G+".on::after{opacity:1;left:4%;right:4%;background:linear-gradient(90deg,transp
 "#ordp{top:calc(var(--sb,130px) + 108px)!important}#stop{top:calc(var(--sb,130px) + 54px)!important;left:auto!important;right:14px!important}"+
 /* больше свечения: кнопки «дышат» светом */
 "@keyframes qline{from{background-position:0% 0}to{background-position:200% 0}}"+
-"#bar>button::after,.side::after,#modelb::after,#hsel button::after{background:linear-gradient(90deg,transparent,#5fd0ff,#ffffff,#b48cff,#5fd0ff,transparent);background-size:200% 100%;animation:qline 2.8s linear infinite}"+
+"#bar>button::after,.side::after,#modelb::after,#hsel button::after{background:linear-gradient(90deg,transparent,#5fd0ff,#ffffff,#b48cff,#5fd0ff,transparent);background-size:200% 100%;animation:none;background-position:50% 0}"+
 "body.sheet header{display:block!important}body.sheet #bar{display:grid!important}"+
 /* ---- карточка детали внизу ---- */
 "#info{top:auto!important;bottom:calc(max(14px,env(safe-area-inset-bottom)) + var(--bh,120px) + 8px)!important;left:50%!important;right:auto!important;transform:translateX(-50%);width:min(600px,calc(100% - 24px))!important;border-radius:16px!important;border-bottom:1px solid rgba(150,195,255,.22)!important;padding:4px 14px 12px!important;max-height:min(62%,calc(100% - 230px))!important}"+
