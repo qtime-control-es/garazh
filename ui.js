@@ -1,11 +1,16 @@
 /* Телефон: 1) один ряд главных кнопок (Разобрать + ползунок, Детали, Ещё ▾), остальное — в «Ещё»;
    2) свёрнутая карточка детали: название, заводские номера, «Магазин» и «В заказ»; история и следующая замена — в «подробнее». */
 (function(){
+/* шапка машины (из её настроек) и «← Все машины» — общая для всех машин */
+(function(){var C=window.QCAR;if(!C)return;if(C.title)document.title=C.title;
+ var h=document.querySelector("header h1"),p=document.querySelector("header p");if(h&&C.h1)h.textContent=C.h1;if(p&&C.sub)p.textContent=C.sub;
+ if(h){var a=document.createElement("a");a.id="allcars";a.href="./";a.textContent="← Все машины";h.prepend(a)}})();
 var CAT=null;
-fetch("catalog.json?v=57",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){CAT=j}).catch(function(){});
+fetch((window.QCAR&&QCAR.catalog)||"cars/master/catalog.json?v=57",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){CAT=j}).catch(function(){});
 function phone(){return matchMedia("(max-width:640px),(max-height:500px)").matches}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 var css=el("style");css.textContent=
+"#allcars{pointer-events:auto;display:inline-block;vertical-align:middle;margin-right:10px;padding:3px 9px;border:1px solid #2c5288;border-radius:8px;background:#163058;color:var(--ink);font-size:13px;font-weight:500;text-decoration:none}#allcars:hover{border-color:var(--acc)}"+
 "#more,#morep{display:none}body.lst #hdchip{display:none!important}"+
 "@media (max-width:640px),(max-height:500px){"+
 "#bar{flex-wrap:nowrap;gap:8px;padding:8px 10px}#bar>label{flex:1 1 auto;gap:6px;font-size:13px}#bar>label input{min-width:60px}"+
@@ -43,7 +48,7 @@ function top(){var info=document.getElementById("info");if(!info||info.style.dis
   box.append(el("div","cm","Заводские номера · не сверено по VIN"),oe)}
  else box.append(el("div","cm","Заводской номер пока не найден"));
  var row=el("div","qr"),first=L[0];
- var shop=el("button",null,"Магазин");shop.onclick=function(){var n=first?first.oe[0]:"";var q=n?n+" Renault Master":(b.textContent+" Renault Master 2.3 dCi");window.open("https://www.google.com/search?tbm=shop&q="+encodeURIComponent(q),"_blank","noopener")};row.append(shop);
+ var shop=el("button",null,"Магазин");shop.onclick=function(){var n=first?first.oe[0]:"";var C=window.QCAR||{},q=n?n+" "+(C.shop||""):(b.textContent+" "+(C.shopName||""));window.open("https://www.google.com/search?tbm=shop&q="+encodeURIComponent(q),"_blank","noopener")};row.append(shop);
  if(window.QO){if(first)row.append(QO.btn(first,P));else{var o=el("button",null,QO.hasPart(P)?"✓ В заказе":"+ В заказ");o.onclick=function(){QO.addPart(P,b.textContent);o.textContent="✓ В заказе"};row.append(o)}}
  box.append(row);b.after(box)}
 addEventListener("DOMContentLoaded",function(){setTimeout(setupBar,0);

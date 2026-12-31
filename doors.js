@@ -1,13 +1,6 @@
 /* Открывание дверей и капота: каждая дверь поворачивается вокруг своей петли, сдвижная — откатывается назад. */
 (function(){
-var DEF={
- dver_kabiny_lev:{type:"cab",side:-1,with:["nakladka_kabina_lev"],ang:68},
- dver_kabiny_prav:{type:"cab",side:1,with:["nakladka_kabina_prav"],ang:68},
- dver_sdvizhnaya_prav:{type:"slide",side:1,with:["nakladka_sdvizhnaya_prav"]},
- dver_zad_lev:{type:"rear",side:-1,with:["nakladka_zad_dveri_lev"],ang:105},
- dver_zad_prav:{type:"rear",side:1,with:["nakladka_zad_dveri_prav"],ang:105},
- kapot:{type:"hood",ang:52}
-};
+var DEF=(window.QCAR&&QCAR.doors)||{};
 var D={},ready=false,V3,M4;
 function groups(){var L=window.__qt&&window.__qt.lr();var m={};(L||[]).forEach(function(e){m[e.g.name]=e.g});return m}
 function bbox(gs,fr){var mn=[1e9,1e9,1e9],mx=[-1e9,-1e9,-1e9];

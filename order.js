@@ -1,13 +1,14 @@
 /* Список для заказа: хранится только в этом браузере. VIN, госномер и данные клиента не хранятся. */
 (function(){
-var KEY="qt_order_v1",L=[];
+function qkey(base){var id=(window.QCAR&&QCAR.id)||"master",k=base+"_"+id;try{if(id==="master"&&localStorage.getItem(k)==null&&localStorage.getItem(base)!=null)localStorage.setItem(k,localStorage.getItem(base))}catch(e){}return k}
+var KEY=qkey("qt_order_v1"),L=[];
 try{L=JSON.parse(localStorage.getItem(KEY)||"[]")||[]}catch(e){L=[]}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(L))}catch(e){}upd()}
 function has(n){return L.some(function(x){return x.n===n})}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 var fab,pan;
 function text(){
- var t="Запрос запчастей: Renault Master III (2019–2022), 2.3 dCi M9T, передний привод, L3H2.\nVIN сообщу отдельно — прошу проверить номера по VIN.\n";
+ var t="Запрос запчастей: "+((window.QCAR&&QCAR.order.head)||"")+".\nVIN сообщу отдельно — прошу проверить номера по VIN.\n";
  L.forEach(function(x,i){
   t+="\n"+(i+1)+". "+x.name+" — "+(x.q||1)+" шт.";
   if(x.code)t+="\n   Код детали: "+x.code;
@@ -44,7 +45,7 @@ function draw(){
  var rw=el("div","row");
  var c=el("button",null,"Скопировать список");c.onclick=function(){var t=text();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){c.textContent="Скопировано";setTimeout(function(){c.textContent="Скопировать список"},1500)}).catch(function(){prompt("Скопируйте:",t)})};
  rw.append(c);
- if(navigator.share){var s=el("button",null,"Отправить");s.onclick=function(){navigator.share({title:"Запчасти Master",text:text()}).catch(function(){})};rw.append(s)}
+ if(navigator.share){var s=el("button",null,"Отправить");s.onclick=function(){navigator.share({title:(window.QCAR&&QCAR.order.share)||"Запчасти",text:text()}).catch(function(){})};rw.append(s)}
  var pd=el("button",null,"PDF / печать");pd.onclick=pdf;rw.append(pd);
  var z=el("button",null,"Очистить");z.onclick=function(){if(confirm("Очистить список?")){L=[];save()}};rw.append(z);
  pan.append(rw);
@@ -53,7 +54,7 @@ function pdf(){
  var w=window.open("","_blank");if(!w){alert("Разрешите всплывающие окна для печати");return}
  var e=function(x){return String(x==null?"":x).replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})};
  var rows=L.map(function(x,i){return "<tr><td>"+(i+1)+"</td><td>"+e(x.name)+"</td><td>"+e(x.code||"")+"</td><td>"+e((x.oe||[]).join(" / ")||"уточнить")+"</td><td>"+e(x.alt||"")+"</td><td>"+(x.q||1)+"</td></tr>"}).join("");
- w.document.write("<!DOCTYPE html><html lang=ru><head><meta charset=utf-8><title>Заказ запчастей</title><style>body{font:14px system-ui,sans-serif;margin:24px;color:#111}h1{font-size:18px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #999;padding:6px;text-align:left;vertical-align:top}th{background:#eee}p{color:#444}</style></head><body><h1>Запрос запчастей</h1><p>Renault Master III (2019–2022), 2.3 dCi M9T, передний привод, L3H2. VIN сообщу отдельно — прошу проверить номера по VIN.</p><table><tr><th>№</th><th>Деталь</th><th>Код</th><th>Номер Renault</th><th>Аналог</th><th>Кол-во</th></tr>"+rows+"</table><p>Дата: "+new Date().toLocaleDateString("ru-RU")+"</p></body></html>");
+ w.document.write("<!DOCTYPE html><html lang=ru><head><meta charset=utf-8><title>Заказ запчастей</title><style>body{font:14px system-ui,sans-serif;margin:24px;color:#111}h1{font-size:18px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #999;padding:6px;text-align:left;vertical-align:top}th{background:#eee}p{color:#444}</style></head><body><h1>Запрос запчастей</h1><p>"+((window.QCAR&&QCAR.order.head)||"")+". VIN сообщу отдельно — прошу проверить номера по VIN.</p><table><tr><th>№</th><th>Деталь</th><th>Код</th><th>Номер Renault</th><th>Аналог</th><th>Кол-во</th></tr>"+rows+"</table><p>Дата: "+new Date().toLocaleDateString("ru-RU")+"</p></body></html>");
  w.document.close();setTimeout(function(){w.focus();w.print()},300);
 }
 function addItem(o){if(!L.some(function(x){return x.n===o.n}))L.push(o);save()}

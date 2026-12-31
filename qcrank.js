@@ -1,17 +1,17 @@
 /* Прокрутка коленвала: коленвал вращается, шатуны качаются, поршни ходят (ход 101,3 мм). Формула из crank.js пакета двигателя M9T.
    Работает только на собранной машине; остальные детали на время прячутся. */
 (function(){
-var RE=/^(kolenval|porshen_\d|kolco_(maslo|vtor|verh)_\d|palec_porshnya_\d|stopor_palca_[ab]_\d|shatun_\d|kryshka_shatuna_\d|vtulka_shatuna_\d|bolt_shatuna_[ab]_\d|vkladysh_shatuna_(verh|niz)_\d)$/;
+var CK=(window.QCAR&&QCAR.crank)||null,RE=CK?CK.re:/^$/;
 var on=false,raf=0,deg=0,last=0,saved=null,btn,paused=false;
 function L(){return (window.__qt&&__qt.lr())||[]}
 function parts(){return L().filter(function(e){return RE.test(e.g.name)})}
-function set(d){var sc=1/6225,a=-d*Math.PI/180,s=Math.sin(a),c=Math.cos(a);
- saved.ps.forEach(function(o){var n=o.g,k=n.name,p=o.p;var t=k==="kolenval"?0:/[14]$/.test(k)?50.65:-50.65;var q=Math.asin(-t*s/157.25);n.position.copy(p);
-  if(t===0||k.indexOf("shatun")>=0){var r=t===0?a:q,cr=Math.cos(r),sr=Math.sin(r),x=p.x/sc-2380,y=p.y/sc-530-t;
-   n.position.x=(2380-t*s+x*cr-y*sr)*sc;n.position.y=(530+t*c+x*sr+y*cr)*sc;n.rotation.set(0,0,r)}
-  else n.position.y+=(t*(c-1)+157.25*(Math.cos(q)-1))*sc});}
-function tick(ts){if(!on)return;if(last&&!paused)deg=(deg+(ts-last)*0.12)%360;last=ts;set(deg);raf=requestAnimationFrame(tick)}
-function start(){if(on||!window.__qt||__qt.et()>0.001)return;var ps=parts();if(ps.length<57)return;
+function set(d){var sc=1/CK.mm,X=CK.axis[0],Y=CK.axis[1],R=CK.rod,a=-d*Math.PI/180,s=Math.sin(a),c=Math.cos(a);
+ saved.ps.forEach(function(o){var n=o.g,k=n.name,p=o.p;var t=CK.thr(k);var q=Math.asin(-t*s/R);n.position.copy(p);
+  if(t===0||CK.swing(k)){var r=t===0?a:q,cr=Math.cos(r),sr=Math.sin(r),x=p.x/sc-X,y=p.y/sc-Y-t;
+   n.position.x=(X-t*s+x*cr-y*sr)*sc;n.position.y=(Y+t*c+x*sr+y*cr)*sc;n.rotation.set(0,0,r)}
+  else n.position.y+=(t*(c-1)+R*(Math.cos(q)-1))*sc});}
+function tick(ts){if(!on)return;if(last&&!paused)deg=(deg+(ts-last)*CK.speed)%360;last=ts;set(deg);raf=requestAnimationFrame(tick)}
+function start(){if(!CK||on||!window.__qt||__qt.et()>0.001)return;var ps=parts();if(ps.length<CK.min)return;
  saved={all:L().map(function(e){return {g:e.g,v:e.g.visible}}),ps:ps.map(function(e){return {g:e.g,p:e.g.position.clone(),q:e.g.quaternion.clone()}})};
  L().forEach(function(e){if(!RE.test(e.g.name))e.g.visible=false});
  try{__qt.fo(new Set(ps.map(function(e){return e.g.name})))}catch(x){}
@@ -21,7 +21,7 @@ function upd(){if(!btn)return;btn.textContent=on?"Стоп коленвал":"К
 window.QCR={start:start,stop:stop,on:function(){return on},deg:function(){return deg},set:function(d){if(on){paused=true;deg=d;set(d)}},play:function(){paused=false}};
 addEventListener("DOMContentLoaded",function(){var bar=document.getElementById("bar");if(!bar)return;btn=document.createElement("button");btn.id="crk";btn.textContent="Коленвал";btn.style.display="none";btn.title="Прокрутить коленвал: видно ход поршней";
  btn.onclick=function(){on?stop():start()};bar.insertBefore(btn,document.getElementById("rem")||document.getElementById("rs"));
- var t=setInterval(function(){if(parts().length>=57){btn.style.display="";clearInterval(t)}},1000)});
+ var t=setInterval(function(){if(CK&&parts().length>=CK.min){btn.style.display="";clearInterval(t)}},1000)});
 /* разборка/двери во время прокрутки — сначала вернуть детали */
 addEventListener("pointerdown",function(e){if(on&&e.target&&/^(go|k|dr|kz)$/.test(e.target.id))stop()},true);
 })();

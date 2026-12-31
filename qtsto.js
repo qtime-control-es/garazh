@@ -2,9 +2,11 @@
    Данные хранятся только в этом браузере. Ничего никуда не отправляется.
    Данные клиентов не нужны: в поле «Машина» — внутреннее имя, не госномер. */
 (function(){
-var KEY="qt_sto_v1",DB={repairs:[],expenses:[],reminders:[]},PARTS=null;
+function qkey(base){var id=(window.QCAR&&QCAR.id)||"master",k=base+"_"+id;try{if(id==="master"&&localStorage.getItem(k)==null&&localStorage.getItem(base)!=null)localStorage.setItem(k,localStorage.getItem(base))}catch(e){}return k}
+/* ремонты хранятся отдельно по каждой машине: qt_sto_v1_<машина>; старые ремонты Master переносятся под ключ master (старый ключ остаётся как запасная копия) */
+var KEY=qkey("qt_sto_v1"),DB={repairs:[],expenses:[],reminders:[]},PARTS=null;
 try{var o=JSON.parse(localStorage.getItem(KEY)||"null");if(o)DB={repairs:o.repairs||[],expenses:o.expenses||[],reminders:o.reminders||[]}}catch(e){}
-fetch("parts.json?v=44",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){PARTS=j}).catch(function(){});
+fetch((window.QCAR&&QCAR.parts)||"cars/master/parts.json?v=44",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){PARTS=j}).catch(function(){});
 function save(){try{localStorage.setItem(KEY,JSON.stringify(DB))}catch(e){alert("Не удалось сохранить: мало места в браузере")}}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function uid(p){return p+"_"+Date.now().toString(36)+Math.random().toString(36).slice(2,6)}
@@ -44,7 +46,7 @@ function nextFor(code){
 
 /* ---- карточка детали (п.4) ---- */
 /* новые детали модели, у которых код в программе прежний (код постоянный) */
-var ALIAS={fara_pered_lev:"fara_lev",fara_pered_prav:"fara_prav"};
+var ALIAS=(window.QCAR&&QCAR.alias)||{};
 function card(box,code){
  code=ALIAS[code]||code;
  box.append(el("div","g","История замен"));
@@ -87,7 +89,7 @@ function list(){
 }
 function inp(lbl,val,type){var w=el("label","fl");w.append(el("span",null,lbl));var i=el(type==="area"?"textarea":"input");if(type&&type!=="area")i.type=type;i.value=val==null?"":val;w.append(i);return [w,i]}
 function form(r,code){
- var isNew=!r;r=r?JSON.parse(JSON.stringify(r)):{id:uid("rep"),vehicle:localStorage.getItem("qt_sto_vehicle")||"Master",workDate:new Date().toISOString().slice(0,10),payer:"qtime",completed:false,parts:[]};
+ var isNew=!r;r=r?JSON.parse(JSON.stringify(r)):{id:uid("rep"),vehicle:localStorage.getItem(qkey("qt_sto_vehicle"))||(window.QCAR&&QCAR.vehicle)||"",workDate:new Date().toISOString().slice(0,10),payer:"qtime",completed:false,parts:[]};
  if(code)r.parts=(r.parts||[]).concat([{code:code,qty:1,price:"",partNo:""}]);
  head(isNew?"Новый ремонт":"Ремонт");
  var F={};[["vehicle","Машина (внутреннее имя)"],["workDate","Дата работ","date"],["mileage","Пробег, км","number"],["station","Сервис"],["works","Работы","area"],["cost","Сумма","number"],["costDate","Дата оплаты","date"]].forEach(function(f){var x=inp(f[1],r[f[0]],f[2]);F[f[0]]=x[1];pan.append(x[0])});
@@ -110,7 +112,7 @@ function form(r,code){
   ["vehicle","workDate","station","works","costDate"].forEach(function(k){r[k]=F[k].value});["mileage","cost"].forEach(function(k){r[k]=num(F[k].value)});
   r.payer=ps.value;r.completed=cb.checked;r.oilService=ob.checked;r.intervalKm=num(iv[1].value);
   r.parts=(r.parts||[]).map(function(p){return {code:p.code,qty:num(p.qty)||1,price:num(p.price),partNo:p.partNo||""}});
-  if(r.vehicle)localStorage.setItem("qt_sto_vehicle",r.vehicle);
+  if(r.vehicle)localStorage.setItem(qkey("qt_sto_vehicle"),r.vehicle);
   var i=DB.repairs.findIndex(function(x){return x.id===r.id});if(i>=0)DB.repairs[i]=Object.assign(DB.repairs[i],r);else DB.repairs.push(r);save();list()};
  var cn=el("button",null,"Назад");cn.onclick=list;row.append(sv,cn);
  if(!isNew){var dl=el("button",null,"Удалить");dl.onclick=function(){if(confirm("Удалить ремонт?")){DB.repairs=DB.repairs.filter(function(x){return x.id!==r.id});save();list()}};row.append(dl)}

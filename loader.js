@@ -1,6 +1,11 @@
 /* Лёгкая загрузка: телефон работает на упрощённой модели (разборка, рентген, двери, коленвал, коробка — всё), подробная — только по кнопке. Модели кэшируются в браузере. */
 (function(){
-var V="75",CN="qt-models",LITE="models/master_lite_m.glb",FULL_M="models/master_razlet_m.glb",FULL="models/master_razlet.glb";
+var C=window.QCAR||{id:"master",models:{lite:"cars/master/lite.glb",full:"cars/master/full.glb",v:"75"}};
+var V=C.models.v,CN="qt-models-"+C.id,LITE=C.models.lite,FULL=C.models.full,FULL_M=FULL;
+/* перенос: модели Master, сохранённые в телефоне до разделения по машинам, — в кэш машины (без повторной загрузки) */
+var MIG=C.id==="master"&&window.caches?(async function(){try{if(!(await caches.has("qt-models")))return;var o=await caches.open("qt-models"),n=await caches.open(CN),ks=await o.keys();
+ for(var k of ks){var u=k.url,to=u.indexOf("master_lite_m.glb")>=0?LITE:u.indexOf("master_razlet")>=0?FULL:null;if(!to)continue;var r=await o.match(k);if(r)await n.put(to+"?v="+V,r)}
+ await caches.delete("qt-models")}catch(e){}})():Promise.resolve();
 var q=location.search;
 function mb(n){return (n/1048576).toFixed(1).replace(".",",")+" МБ"}
 async function cached(url){try{if(!window.caches)return null;var c=await caches.open(CN);return await c.match(url)}catch(e){return null}}
@@ -13,6 +18,7 @@ async function get(url,alt){
 }
 window.QL={lite:false,fromCache:false,
  load:async function(phone){
+  await MIG;
   var full=(phone?FULL_M:FULL)+"?v="+V;
   if(!phone)return get(full,[FULL]);
   if(/[?&]hd=1/.test(q))return get(full,[FULL_M,LITE]);
