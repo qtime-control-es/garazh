@@ -1,8 +1,9 @@
 /* Камера гаража.
    1) Выбор детали: ждём, пока узел детали доразберётся (sub.js), берём реальную геометрию детали в мировых координатах
       и вписываем её в свободную часть экрана: на ПК — справа от карточки, на телефоне — над нижней карточкой.
-   2) Телефон: после «Разобрать», ползунка, «Снять кузов», «Рентгена», дверей, коленвала, коробки — вся видимая машина
-      вписывается в свободную часть экрана над панелью. */
+   2) Телефон: после «Разобрать», «Рентгена», дверей — вся видимая машина вписывается в свободную часть экрана.
+   3) «Снять/Поставить кузов», остановка коленвала и коробки — машина возвращается в исходное положение (всегда одно и то же).
+   4) Коленвал и коробка — сразу крупно, под углом, от края до края. */
 (function(){
 var MAP=null,V3=null;
 function Q(){return window.__qt}
@@ -28,20 +29,20 @@ function visibleMeshes(){var q=Q(),fr=q.fr,ms=[];
  entries().forEach(function(e){var o=e.g,ok=true;while(o&&o!==fr){if(!o.visible&&o.parent!==fr){ok=false;break}o=o.parent}if(!ok)return;
   e.g.updateMatrixWorld(true);e.ms.forEach(function(m){if(m.visible)ms.push(m)})});return ms}
 /* подобрать положение камеры: бокс B вписать в прямоугольник R */
-function solve(B,dir,R,fill){var q=Q(),cam=q.cam(),ct=q.ct();V3=V3||cam.position.constructor;
+function solve(B,dir,R,fill,mg){mg=mg||0.82;var q=Q(),cam=q.cam(),ct=q.ct();V3=V3||cam.position.constructor;
  var W=innerWidth,H=innerHeight,C=B.getCenter(new V3()),S=B.getSize(new V3()),rad=Math.max(S.length()/2,1e-4);
  var t=Math.tan(cam.fov*Math.PI/360),fh=(R.b-R.t)/H,fw=(R.r-R.l)/W;
  var d=rad/Math.min(t*fh,t*cam.aspect*fw)*fill;d=Math.max(d,cam.near*4);
  var sp=cam.position.clone(),sq=cam.quaternion.clone(),T=C.clone(),P=new V3(),corn=[];
  for(var i=0;i<8;i++)corn.push(new V3(i&1?B.max.x:B.min.x,i&2?B.max.y:B.min.y,i&4?B.max.z:B.min.z));
  var rx=(R.l+R.r)/2,ry=(R.t+R.b)/2,right=new V3(),up=new V3(),v=new V3();
- for(var it=0;it<6;it++){
+ for(var it=0;it<9;it++){
   P.copy(T).addScaledVector(dir,d);cam.position.copy(P);cam.lookAt(T);cam.updateMatrixWorld(true);
   right.setFromMatrixColumn(cam.matrixWorld,0);up.setFromMatrixColumn(cam.matrixWorld,1);
   v.copy(C).project(cam);var px=(v.x+1)/2*W,py=(1-v.y)/2*H,wpp=2*d*t/H;
   T.addScaledVector(right,-(rx-px)*wpp).addScaledVector(up,(ry-py)*wpp);
   if(it>=2){var x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;corn.forEach(function(c){v.copy(c).project(cam);var X=(v.x+1)/2*W,Y=(1-v.y)/2*H;x0=Math.min(x0,X);x1=Math.max(x1,X);y0=Math.min(y0,Y);y1=Math.max(y1,Y)});
-   var k=Math.max((x1-x0)/(R.r-R.l),(y1-y0)/(R.b-R.t))/0.82;if(isFinite(k)&&k>0&&Math.abs(k-1)>0.04)d=Math.max(cam.near*4,d*Math.min(4,Math.max(0.25,k)))}}
+   var k=Math.max((x1-x0)/(R.r-R.l),(y1-y0)/(R.b-R.t))/mg;if(isFinite(k)&&k>0&&Math.abs(k-1)>0.04)d=Math.max(cam.near*4,d*Math.min(4,Math.max(0.25,k)))}}
  P.copy(T).addScaledVector(dir,d);cam.position.copy(sp);cam.quaternion.copy(sq);cam.updateMatrixWorld(true);
  return {P:P,T:T,d:d,rad:rad}}
 function viewDir(set){var q=Q(),cam=q.cam(),ct=q.ct(),r=cam.position.clone().sub(ct.target).normalize();
@@ -70,7 +71,7 @@ function fit(B,set){var q=Q(),ct=q.ct(),dir=viewDir(set),s=solve(B,dir,free(),1.
 var fjob=0;
 function busy(){return (window.QCR&&QCR.on&&QCR.on())||(window.QDR&&QDR.on&&QDR.on())}
 function blocked(){return busy()||shown(document.getElementById("info"))||document.body.classList.contains("sheet")}
-function fitAll(){if(!phone()||blocked())return;
+function fitAll(force){if((!phone()&&force!==true)||blocked())return;
  var q=Q();if(!q||!q.ct)return;var my=++fjob,t0=performance.now(),prev=null,still=0,fits=0;
  (function wait(){if(my!==fjob||blocked())return;var B=box(visibleMeshes());if(!B)return;
   var S=B.getSize(B.min.clone()),k=B.min.x+B.min.y*3+B.min.z*7+S.x*11+S.y*13+S.z*17,el=performance.now()-t0;
@@ -82,8 +83,22 @@ function fitAll(){if(!phone()||blocked())return;
   var ct=q.ct(),s=solve(B,viewDir(null),free(),1.0);q.np&&q.np();ct.minDistance=0.08;ct.maxDistance=Math.max(5,s.d*2.5);ct.enablePan=true;q.ju(s.P,s.T,0.8);
   still=0;setTimeout(wait,1100)})()}
 addEventListener("DOMContentLoaded",function(){
- document.addEventListener("click",function(e){var b=e.target&&e.target.closest&&e.target.closest("#bar button,#morep button");if(!b||/^(ls|more|crk|kpb|kpg|rem)$/.test(b.id))return;setTimeout(fitAll,60)},false);
+ document.addEventListener("click",function(e){var b=e.target&&e.target.closest&&e.target.closest("#bar button,#morep button");if(!b||/^(ls|more|crk|kpb|kpg|rem)$/.test(b.id))return;if(b.id==="kz"){setTimeout(home,30);return}setTimeout(fitAll,60)},false);
  document.addEventListener("change",function(e){if(e.target&&e.target.id==="k")setTimeout(fitAll,60)},false);
 });
-window.QFOC={go:go,fitAll:fitAll,free:free};
+/* ---------- коленвал / коробка: сразу крупно, под углом, от края до края свободной части экрана ----------
+   ax — ось вращения узла (в координатах машины): смотрим под углом ~35° к оси, чуть сверху, со стороны, где сейчас камера */
+function unit(names,ax,aw){aw=aw==null?0.5:aw;var q=Q();if(!q||!q.ct)return;++job;++fjob;++hjob;q.np&&q.np();var ms=partMeshes(new Set(names));var B=box(ms);if(!B)return;
+ var cam=q.cam(),ct=q.ct(),V=cam.position.constructor,fq=q.fr.getWorldQuaternion(cam.quaternion.clone());
+ var A=new V(ax[0],ax[1],ax[2]).applyQuaternion(fq).normalize(),up=new V(0,1,0),r=cam.position.clone().sub(ct.target).normalize();
+ var h=r.clone().addScaledVector(A,-r.dot(A));h.y=0;if(h.lengthSq()<1e-4)h.crossVectors(up,A);h.normalize();
+ var sA=r.dot(A)>=0?1:-1,dir=new V().addScaledVector(A,aw*sA).addScaledVector(h,0.9).addScaledVector(up,0.5).normalize();
+ var s=solve(B,dir,free(),1.0,0.96);ct.minDistance=Math.max(cam.near*2,s.d*0.25);ct.maxDistance=Math.max(s.d*4,5);ct.enablePan=false;q.ju(s.P,s.T,0.7)}
+/* ---------- исходное положение машины: всегда одно и то же ---------- */
+var hjob=0;
+function home(){var q=Q();if(!q||!q.ct||!q.hm)return;++job;var my=++hjob,t0=performance.now();q.np&&q.np();
+ (function wait(){if(my!==hjob)return;if(q.an&&q.an()&&performance.now()-t0<20000){setTimeout(wait,100);return}
+  var ct=q.ct(),h=q.hm(),P=h[0].clone(),lift=h[1]||0;P.y+=lift;var T=ct.target.clone().set(0,q.fr.position.y+0.02+lift,0);
+  ct.minDistance=0.08;ct.maxDistance=5;ct.enablePan=true;q.np&&q.np();q.ju(P,T,0.8);if(lift>1e-3)setTimeout(function(){fitAll(true)},120)})()}
+window.QFOC={go:go,fitAll:fitAll,free:free,unit:unit,home:home};
 })();

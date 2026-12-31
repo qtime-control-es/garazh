@@ -17,14 +17,16 @@ G+"{position:relative;overflow:hidden;color:#f2f7ff;background:var(--glass);bord
 "box-shadow:inset 0 1px 0 rgba(255,255,255,.42),inset 0 -1px 0 rgba(140,190,255,.25),0 0 14px rgba(90,170,255,.28),0 6px 16px rgba(0,0,0,.30);text-shadow:0 0 10px rgba(160,210,255,.6);"+
 "transition:box-shadow .25s,border-color .25s,background .25s,transform .12s;-webkit-tap-highlight-color:transparent}"+
 G+"::after{content:'';position:absolute;left:16%;right:16%;bottom:0;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,#5fd0ff,#b48cff,transparent);opacity:.9;box-shadow:0 0 12px #4fc3ff,0 0 4px #b48cff;transition:opacity .25s,left .25s,right .25s;pointer-events:none}"+
-G+"::before{content:'';position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.16),transparent);transform:skewX(-20deg);pointer-events:none}"+
-"@media (hover:hover){"+G+":hover{border-color:rgba(130,210,255,.7);box-shadow:inset 0 1px 0 rgba(255,255,255,.34),0 0 18px rgba(80,170,255,.42),0 6px 16px rgba(0,0,0,.32)}"+G+":hover::after{opacity:1;left:6%;right:6%}"+G+":hover::before{left:125%;transition:left .7s}}"+
+/* контур кнопки: по рамке медленно течёт перелив (без мигания) */
+G+"::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1.2px;pointer-events:none;background:linear-gradient(90deg,rgba(95,208,255,.15),rgba(95,208,255,.85),rgba(255,255,255,.9),rgba(180,140,255,.85),rgba(95,208,255,.15),rgba(95,208,255,.15));background-size:300% 100%;animation:qline 5s linear infinite;"+
+"-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}"+
+"@media (hover:hover){"+G+":hover{border-color:rgba(130,210,255,.7);box-shadow:inset 0 1px 0 rgba(255,255,255,.34),0 0 18px rgba(80,170,255,.42),0 6px 16px rgba(0,0,0,.32)}"+G+":hover::after{opacity:1;left:6%;right:6%}}"+
 G+":active{transform:scale(.97)}"+
 G+".on{background:linear-gradient(180deg,rgba(80,230,220,.40),rgba(40,140,200,.26));border-color:rgba(120,240,230,.9);color:#fff;box-shadow:0 0 22px rgba(56,225,208,.5),inset 0 1px 0 rgba(255,255,255,.4)}"+
 G+".on::after{opacity:1;left:4%;right:4%;background:linear-gradient(90deg,transparent,#5ff,#fff,#5ff,transparent)}"+
 "@keyframes qglow{0%{box-shadow:0 0 0 rgba(80,200,255,0),inset 0 0 0 rgba(120,210,255,0)}35%{box-shadow:0 0 30px rgba(80,200,255,.85),inset 0 0 16px rgba(120,210,255,.4)}100%{box-shadow:0 0 0 rgba(80,200,255,0),inset 0 0 0 rgba(120,210,255,0)}}"+
 "@keyframes qsweep{from{left:-70%}to{left:125%}}"+
-G+".flash{animation:qglow .65s ease-out}"+G+".flash::before{animation:qsweep .65s ease-out}"+G+".flash::after{opacity:1;left:4%;right:4%}"+
+
 "#bar,#info,#list,#ordp,#stop,#morep,#carsel{background:var(--pan);border:1px solid rgba(150,195,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 10px 30px rgba(0,0,0,.35);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}"+
 /* ---- шапка ---- */
 "header{text-align:center}header p{display:none!important}header h1{margin:0;font-size:inherit;display:flex;justify-content:center}"+
@@ -44,14 +46,8 @@ G+".flash{animation:qglow .65s ease-out}"+G+".flash::before{animation:qsweep .65
 ".side{position:fixed!important;top:var(--sb,130px);z-index:6;min-height:44px;padding:0 18px;border-radius:999px;font-weight:500}#ls.side{left:14px}#rem.side{right:14px}"+
 "#ordfab{top:calc(var(--sb,130px) + 54px)!important;right:14px!important;border-radius:999px!important}"+
 "#ordp{top:calc(var(--sb,130px) + 108px)!important}#stop{top:calc(var(--sb,130px) + 54px)!important;left:auto!important;right:14px!important}"+
-"#rs.fab{position:fixed;right:14px;bottom:calc(var(--bh,120px) + max(14px,env(safe-area-inset-bottom)) + 10px);width:46px;min-height:46px;padding:0;border-radius:50%;z-index:5;font-size:18px}"+
 /* больше свечения: кнопки «дышат» светом */
-"@keyframes qbreath{0%,100%{box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 0 10px rgba(90,170,255,.30),0 6px 16px rgba(0,0,0,.3)}50%{box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 0 24px rgba(110,200,255,.62),0 0 2px rgba(190,150,255,.6),0 6px 16px rgba(0,0,0,.3)}}"+
 "@keyframes qline{from{background-position:0% 0}to{background-position:200% 0}}"+
-"#bar>button,.side,#modelb,#hsel button,#rs.fab{animation:qbreath 3.6s ease-in-out infinite}"+
-"@keyframes qbreathOn{0%,100%{box-shadow:0 0 16px rgba(56,225,208,.45),inset 0 1px 0 rgba(255,255,255,.4)}50%{box-shadow:0 0 30px rgba(56,225,208,.8),inset 0 1px 0 rgba(255,255,255,.5)}}"+
-"#bar>button.on,.side.on{animation:qbreathOn 2.6s ease-in-out infinite}"+
-"#bar>button.flash,.side.flash,#modelb.flash,#hsel button.flash,#rs.fab.flash{animation:qglow .65s ease-out}"+
 "#bar>button::after,.side::after,#modelb::after,#hsel button::after{background:linear-gradient(90deg,transparent,#5fd0ff,#ffffff,#b48cff,#5fd0ff,transparent);background-size:200% 100%;animation:qline 2.8s linear infinite}"+
 "body.sheet header{display:block!important}body.sheet #bar{display:flex!important}"+
 /* ---- карточка детали внизу ---- */
@@ -68,7 +64,7 @@ G+".flash{animation:qglow .65s ease-out}"+G+".flash::before{animation:qsweep .65
 "#info{width:calc(100% - 24px)!important;max-height:min(60%,calc(100% - 200px))!important}}";
 document.head.append(css);
 /* свечение при нажатии */
-document.addEventListener("pointerdown",function(e){var b=e.target&&e.target.closest&&e.target.closest(G);if(!b)return;b.classList.remove("flash");void b.offsetWidth;b.classList.add("flash");setTimeout(function(){b.classList.remove("flash")},700)},true);
+
 /* ---------- шапка: машина, годы, комплектация ---------- */
 var CARS=null;
 function head(){if(C.title)document.title=C.title;var h=document.querySelector("header h1");if(!h)return;
@@ -95,7 +91,7 @@ function setupBar(){var bar=document.getElementById("bar");if(!bar||bar.dataset.
   var want=ORDER.map(function(id){return document.getElementById(id)}).filter(Boolean),cur=Array.from(bar.children).filter(function(c){return c.tagName!=="LABEL"});
   if(want.length!==cur.length||want.some(function(e,i){return cur[i]!==e}))want.forEach(function(e){bar.append(e)});
   [["ls","side"],["rem","side"]].forEach(function(x){var e=document.getElementById(x[0]);if(e&&e.parentNode!==document.body){document.body.append(e)}if(e)e.classList.add(x[1])});
-  var rs=document.getElementById("rs");if(rs){if(rs.parentNode!==document.body)document.body.append(rs);rs.classList.add("fab");rs.title="Вернуть вид"}
+  var rs=document.getElementById("rs");if(rs){if(rs.parentNode!==document.body)document.body.append(rs);rs.style.display="none"}
   Array.from(bar.children).forEach(function(c){if(c.tagName!=="LABEL"&&ORDER.indexOf(c.id)<0)document.body.append(c)});
   busy=false;place()}
  new MutationObserver(arrange).observe(bar,{childList:true});arrange();

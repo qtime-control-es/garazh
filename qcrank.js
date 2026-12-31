@@ -14,9 +14,9 @@ function tick(ts){if(!on)return;if(last&&!paused)deg=(deg+(ts-last)*CK.speed)%36
 function start(){if(!CK||on||!window.__qt||__qt.et()>0.001)return;var ps=parts();if(ps.length<CK.min)return;
  saved={all:L().map(function(e){return {g:e.g,v:e.g.visible}}),ps:ps.map(function(e){return {g:e.g,p:e.g.position.clone(),q:e.g.quaternion.clone()}})};
  L().forEach(function(e){if(!RE.test(e.g.name))e.g.visible=false});
- try{__qt.fo(new Set(ps.map(function(e){return e.g.name})))}catch(x){}
+ try{QFOC.unit(ps.map(function(e){return e.g.name}),CK.view||[0,0,1])}catch(x){}
  on=true;paused=false;last=0;raf=requestAnimationFrame(tick);upd()}
-function stop(){if(!on)return;on=false;cancelAnimationFrame(raf);saved.ps.forEach(function(o){o.g.position.copy(o.p);o.g.quaternion.copy(o.q)});saved.all.forEach(function(o){o.g.visible=o.v});saved=null;upd()}
+function stop(){if(!on)return;on=false;cancelAnimationFrame(raf);saved.ps.forEach(function(o){o.g.position.copy(o.p);o.g.quaternion.copy(o.q)});saved.all.forEach(function(o){o.g.visible=o.v});saved=null;upd();try{QFOC.home()}catch(x){}}
 function upd(){if(!btn)return;btn.textContent=on?"Стоп коленвал":"Коленвал";btn.classList.toggle("on",on)}
 window.QCR={start:start,stop:stop,on:function(){return on},deg:function(){return deg},set:function(d){if(on){paused=true;deg=d;set(d)}},play:function(){paused=false}};
 addEventListener("DOMContentLoaded",function(){var bar=document.getElementById("bar");if(!bar)return;btn=document.createElement("button");btn.id="crk";btn.textContent="Коленвал";btn.style.display="none";btn.title="Прокрутить коленвал: видно ход поршней";

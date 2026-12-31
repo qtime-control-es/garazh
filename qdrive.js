@@ -14,9 +14,9 @@ function start(){if(!DR||on||!window.__qt||__qt.et()>0.001)return;if(window.QCR&
   ps.push({g:e.g,sp:en[1],p:p.clone(),q:e.g.quaternion.clone(),or:or,dl:p.clone().sub(or),ax:p.clone().set(c[1][0],c[1][1],c[1][2]),t:e.g.quaternion.clone()})});
  if(ps.length<DR.min)return;var vis=new Set(ps.map(function(o){return o.g}));
  st={all:L().map(function(e){return {g:e.g,v:e.g.visible}}),ps:ps};L().forEach(function(e){if(!vis.has(e.g))e.g.visible=false});
- try{__qt.fo(new Set(ps.filter(function(o){return !DR.focusSkip.test(o.g.name)}).map(function(o){return o.g.name})))}catch(x){}
+ try{var c0=AX[entry(ps[0].g.name)[0]];QFOC.unit(ps.filter(function(o){return !DR.focusSkip.test(o.g.name)}).map(function(o){return o.g.name}),DR.view||c0[1],0.22)}catch(x){}
  on=true;paused=false;last=0;deg=0;raf=requestAnimationFrame(tick);upd()}
-function stop(){if(!on)return;on=false;cancelAnimationFrame(raf);st.ps.forEach(function(o){o.g.position.copy(o.p);o.g.quaternion.copy(o.q)});st.all.forEach(function(o){o.g.visible=o.v});st=null;upd()}
+function stop(){if(!on)return;on=false;cancelAnimationFrame(raf);st.ps.forEach(function(o){o.g.position.copy(o.p);o.g.quaternion.copy(o.q)});st.all.forEach(function(o){o.g.visible=o.v});st=null;upd();try{QFOC.home()}catch(x){}}
 function upd(){if(!btn)return;btn.textContent=on?"Стоп коробка":"Коробка";btn.classList.toggle("on",on);gb.style.display=on?"":"none";gb.textContent="Передача: "+gear}
 function next(){gear=G[(G.indexOf(gear)+1)%G.length];deg=0;upd()}
 window.QDR={start:start,stop:stop,on:function(){return on},n:function(){return st?st.ps.length:0},gear:function(g){if(g!=null&&W.hasOwnProperty(g)){gear=g;deg=0;upd()}return gear},set:function(a){if(on){paused=true;deg=a;set(a)}},play:function(){paused=false}};
