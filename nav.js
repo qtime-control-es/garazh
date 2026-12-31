@@ -38,7 +38,7 @@ var css=el("style");css.textContent=
 "#qnav button.clr,#qnav button.qx,#qnav .tabs button,#qnav .crumbs button,#qnav button.bk,#qnav button.row,#qnav button.sub,#qnav button.more{all:unset;cursor:pointer;box-sizing:border-box;-webkit-tap-highlight-color:transparent}"+
 "#qnav button.clr{width:30px;height:30px;display:grid;place-items:center;color:#9fb6d6;border-radius:8px}"+
 "#qnav button.qx{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;color:#cfe2ff;border:1px solid rgba(150,195,255,.25);background:rgba(255,255,255,.05)}"+
-"#qnav .tabs{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;padding:4px;height:44px;border-radius:12px;background:rgba(255,255,255,.06)}"+
+"#qnav .tabs{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr 1fr;padding:4px;height:44px;border-radius:12px;background:rgba(255,255,255,.06)}"+
 "#qnav .tabs button{text-align:center;border-radius:9px;font-size:14px;font-weight:600;color:#9fb6d6;line-height:36px}"+
 "#qnav .tabs button[aria-pressed=true]{background:rgba(80,230,220,.16);color:#7ff3e6;box-shadow:inset 0 0 0 1px rgba(120,240,230,.45)}"+
 "#qnav .where{padding:0 14px}#qnav .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:3px;margin-top:10px;color:#5d769a}"+
@@ -147,6 +147,8 @@ function sync(){var q=Q();if(!q)return;var nums=null;
  if(detail)nums=active;else if(search)nums=[].concat.apply([],hits.slice(0,lim).map(function(h){return h.hits}));else if(fix)nums=branch.parts.filter(function(n){return member[n].hw});else if(branch!==root)nums=branch.parts;
  var ms=nums?meshes(nums):[],key=ms.join(",");if(key===lastKey)return;lastKey=key;
  try{q.ba();if(ms.length&&ms.length<q.pl().length){q.iso(ms);q.fo(new Set(ms))}}catch(e){}}
+/* кнопка рентгена в меню: тот же рентген, что и внизу, показывает открытый узел */
+function xrBtn(){var b=P&&P.querySelector("[data-xr]"),q=Q();if(b&&q&&q.hx)b.setAttribute("aria-pressed",q.hx()?"true":"false")}
 /* ---------- отрисовка ---------- */
 function row(label,sub,attrs,ic,count,cls){return '<button class="row '+(cls||"")+'" '+attrs+'>'+(ic?'<span class="mk">'+icon(ic,19)+'</span>':'')+'<span class="w">'+esc(label)+(sub?'<small>'+esc(sub)+'</small>':'')+'</span>'+(count||"")+'<span class="ar">'+icon("right",15)+'</span></button>'}
 function amount(n){return '<span class="c q">'+fmt(n)+' шт.</span>'}
@@ -202,7 +204,7 @@ function place(){if(!P||!P.classList.contains("open"))return;var H=innerHeight;
  var b=$("bar");if(shown(b)){var r=b.getBoundingClientRect();if(r.left<P.getBoundingClientRect().right+4)bot=r.top-10}
  P.style.top=Math.round(top)+"px";P.style.bottom=Math.round(H-bot)+"px"}
 function hideInfo(){var i=$("info");if(i&&i.style.display!=="none")i.style.display="none";document.body.classList.remove("sheet")}
-function open(on){if(!P)return;P.classList.toggle("open",on);document.body.classList.toggle("qnav",on);if(ls)ls.classList.toggle("on",on);
+function open(on){if(!P)return;xrBtn();P.classList.toggle("open",on);document.body.classList.toggle("qnav",on);if(ls)ls.classList.toggle("on",on);
  if(on){hideInfo();var m=/[#&]d=([^&]+)/.exec(location.hash),p=m&&decodeURIComponent(m[1]);lastKey="?";
   if(p&&M&&REV[p]!=null)openGroup(member[REV[p]],REV[p],false);else draw(content.scrollTop)}
  else{lastKey="";try{Q().ba()}catch(e){}}
@@ -211,13 +213,14 @@ function open(on){if(!P)return;P.classList.toggle("open",on);document.body.class
 function fromModel(p){if(!M||REV[p]==null)return;var n=REV[p],g=member[n];hideInfo();if(!g.hw&&g.nums.length>1){var k=kinds(g.nums);if(k.length>1){keep();resetSearch();detail=g;branch=g.b;fix=false;vindex=1;for(var i=0;i<k.length;i++)if(k[i].nums.indexOf(n)>=0)vindex=i+1;draw();return}}openGroup(g,n)}
 addEventListener("DOMContentLoaded",function(){
  P=el("div");P.id="qnav";P.innerHTML='<div class="qtop"><label class="qs">'+icon("search",18)+'<input type="search" autocomplete="off" spellcheck="false" placeholder="Деталь, артикул или размер" aria-label="Поиск по деталям"><button class="clr" aria-label="Очистить">'+icon("x",16)+'</button></label>'+
-  '<button class="qx" aria-label="Закрыть меню">'+icon("x",18)+'</button><nav class="tabs"><button data-tab="tree">По узлам</button><button data-tab="fix">Крепёж</button></nav></div><div class="where"></div><div class="list"></div>';
+  '<button class="qx" aria-label="Закрыть меню">'+icon("x",18)+'</button><nav class="tabs"><button data-tab="tree">По узлам</button><button data-tab="fix">Крепёж</button><button data-xr="1" aria-pressed="false">Рентген</button></nav></div><div class="where"></div><div class="list"></div>';
  document.body.append(P);content=P.querySelector(".list");where=P.querySelector(".where");qi=P.querySelector("input");clr=P.querySelector(".clr");tabT=P.querySelector("[data-tab=tree]");tabF=P.querySelector("[data-tab=fix]");ls=$("ls");
  qi.addEventListener("input",function(){if(M)userSearch(qi.value)});
  qi.addEventListener("keydown",function(e){if(e.key==="Enter"){qi.blur();if(hits.length===1)openGroup(hits[0].g,hits[0].hits[0])}});
  clr.onclick=function(e){e.preventDefault();qi.value="";userSearch("")};
  P.querySelector(".qx").onclick=function(){open(false)};
  P.addEventListener("click",function(e){var b=e.target.closest("button");if(!b||!P.contains(b)||!M)return;var a=b.dataset;
+  if(a.xr){var x=document.getElementById("xr");if(x)x.click();xrBtn();return}
   if(a.tab){if(a.tab==="tree")jump(search?root:branch,false);else jump(search?root:branch,true);return}
   if(a.back){back();return}
   if(a.node!=null){jump(nd[+a.node]);return}

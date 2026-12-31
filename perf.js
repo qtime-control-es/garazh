@@ -84,7 +84,7 @@ function updInstances(checkMembers){inv.copy(fr.matrixWorld).invert();
    if(checkMembers){var ok=vis(m)&&mkey(m)===I.key&&!m.userData.__far;if(ok!==r.on){r.on=ok;m.userData.__inst=ok;lay(m)}}
    if(r.on){tm.multiplyMatrices(inv,m.matrixWorld);tm.multiply(tr.makeTranslation(r.o.x,r.o.y,r.o.z));I.im.setMatrixAt(i,tm);any=true}else I.im.setMatrixAt(i,zero)});
   I.im.instanceMatrix.needsUpdate=true;I.im.visible=any})}
-var innerOff=false;
+var innerOff=false,lastHx=false;
 function lay(m){var P=m.userData.__p;m.layers.set(m.userData.__far||m.userData.__inst||(innerOff&&P&&P.inner)?HIDE:0)}
 function updInner(){var io=Q.et()<0.001&&!Q.hx()&&!(window.QCR&&QCR.on())&&!(window.QDR&&QDR.on());if(io===innerOff)return;innerOff=io;parts.forEach(function(P){if(P.inner)P.e.ms.forEach(lay)})}
 function hideInstances(){inst.forEach(function(I){I.im.visible=false;I.mem.forEach(function(r){if(r.on){r.on=false;r.m.userData.__inst=false;lay(r.m)}})})}
@@ -98,6 +98,7 @@ function setMode(md){if(mode===md)return;mode=md;stat.mode=md;
 function tick(){requestAnimationFrame(tick);frame++;
  if(!ready){if(frame%30===0)init();return}
  if(!QPERF.on){setMode('dyn');return}
+ var hx=!!Q.hx();if(hx!==lastHx){lastHx=hx;building=null;setMode('dyn');dropBatch();stable=0;if(hx)hideInstances()}
  cam=Q.cam();cp.setFromMatrixPosition(cam.matrixWorld);var info=Q.pi.info.render;stat.calls=info.calls;stat.tris=info.triangles;
  if(frame%6===0){updInner();var t=sigPrev;sigPrev=sig;sig=t;computeSig();
   if(sameSig(sig,sigPrev))stable++;else{stable=0;if(building)building=null}
@@ -106,6 +107,6 @@ function tick(){requestAnimationFrame(tick);frame++;
   if(mode==='dyn'&&!QPERF.nobatch&&stable>=5&&!building&&!(batch&&sameSig(sig,batch.sig)))startBuild()}
  if(building){var tb=performance.now(),done=stepBuild(20);building.cpu+=performance.now()-tb;if(done){stat.cpu=Math.round(building.cpu);finishBuild();if(sameSig(sig,batch.sig))setMode('stat')}}
  if(mode==='stat'){if(frame%10===0&&batch)batch.small.forEach(function(me){me.visible=cp.distanceTo(fr.position)<NEAR_MM*mm*2.2})}
- else{if(frame%10===0)cullSmall();updInstances(frame%10===0)}}
+ else{if(frame%10===0)cullSmall();if(!hx)updInstances(frame%10===0)}}
 requestAnimationFrame(tick);
 })();
