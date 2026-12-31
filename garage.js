@@ -19,7 +19,7 @@ addEventListener("DOMContentLoaded",function(){
  document.title="Гараж QTime — 3D-модели машин";
  var g=el("main");g.id="garage";g.append(el("h1",null,"Гараж: машины на детали"),el("p",null,"Выберите машину: 3D-модель разбирается до каждой детали, у деталей — заводские номера."));
  var grid=el("div","grid");g.append(grid);document.body.prepend(g);
- fetch("cars.json?v=1",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){
+ fetch("cars.json?v=2",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){
   (j.cars||[]).forEach(function(c){var a=el("a","car");a.href="?car="+encodeURIComponent(c.id);
    var pv=el("div","pv");if(c.preview){var im=el("img");im.src=c.preview;im.alt=c.name;im.loading="lazy";pv.append(im)}
    var tx=el("div","tx");tx.append(el("b",null,c.name),el("div",null,c.gen||c.years),el("div",null,[c.engine,c.gearbox].filter(Boolean).join(" · ")),el("div","n",cnt(c.parts||0)));

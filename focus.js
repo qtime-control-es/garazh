@@ -12,19 +12,12 @@ function byName(n){if(!MAP){MAP={};entries().forEach(function(e){MAP[e.g.name]=e
 function shown(el){if(!el)return false;var s=getComputedStyle(el);return s.display!=="none"&&s.visibility!=="hidden"}
 /* свободная часть экрана, px */
 function free(){var W=innerWidth,H=innerHeight,r={l:0,t:0,r:W,b:H};
- var hd=document.querySelector("header");if(hd&&shown(hd))r.t=Math.max(r.t,hd.getBoundingClientRect().bottom);
- var info=document.getElementById("info"),bar=document.getElementById("bar"),list=document.getElementById("list");
- if(phone()){
-  var hc=document.getElementById("hdchip");if(shown(hc))r.t=Math.max(r.t,hc.getBoundingClientRect().bottom+4);
-  if(shown(info)){r.t=Math.max(r.t,8);r.b=Math.min(r.b,info.getBoundingClientRect().top-6)}
-  else if(shown(bar))r.b=Math.min(r.b,bar.getBoundingClientRect().top-6);
-  var mp=document.getElementById("morep");if(shown(mp))r.b=Math.min(r.b,mp.getBoundingClientRect().top-6);
-  if(shown(list)&&!shown(info))r.t=Math.max(r.t,list.getBoundingClientRect().bottom+6);
- }else{
-  [info,list].forEach(function(p){if(shown(p)){var b=p.getBoundingClientRect();if(b.right<W*0.6)r.l=Math.max(r.l,b.right+12)}});
-  if(shown(bar))r.b=Math.min(r.b,bar.getBoundingClientRect().top-8);
-  var op=document.getElementById("ordp");if(shown(op)){var b2=op.getBoundingClientRect();if(b2.left>W*0.5)r.r=Math.min(r.r,b2.left-12)}
- }
+ ["header","#nav","#info","#bar","#morep","#ordp","#carsel","#list"].forEach(function(sel){var e=document.querySelector(sel);if(!shown(e))return;var b=e.getBoundingClientRect();if(b.width<2||b.height<2)return;
+  if(sel==="header"){r.t=Math.max(r.t,b.bottom+4);return}
+  if(b.left<W*0.2&&b.right<W*0.62&&b.height>H*0.2){r.l=Math.max(r.l,b.right+10);return}
+  if(b.left>W*0.45&&b.width<W*0.55&&b.height>H*0.2){r.r=Math.min(r.r,b.left-10);return}
+  if(b.top>H*0.35){r.b=Math.min(r.b,b.top-8);return}
+  r.t=Math.max(r.t,b.bottom+6)});
  if(r.b-r.t<H*0.25){r.t=0;r.b=H*0.6}if(r.r-r.l<W*0.3){r.l=0;r.r=W}
  return r}
 function box(ms){var q=Q(),B=null;ms.forEach(function(m){var g=m.geometry;if(!g)return;if(!g.boundingBox)g.computeBoundingBox();var b=g.boundingBox;if(!b||b.isEmpty())return;

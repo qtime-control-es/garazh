@@ -14,6 +14,6 @@ window.QM={sys:function(t,a,l,u,r,gn,Pl,t0,cr){CUR=l;
   ps.sort(function(x,y){return x.n===k?-1:y.n===k?1:x.t.localeCompare(y.t,"ru")}).forEach(function(p){var g=gn(p.t,function(){t0(p.n)});g.className="it";box.append(g)});t.append(box)});
  single.sort(function(x,y){return x.t.localeCompare(y.t,"ru")}).forEach(function(p){var g=gn(p.t,function(){t0(p.n)});g.className="it";t.append(g)});
 }};
-var X={"kuzov@1":"Петли, замки, ограничители, ролик","kuzov@2":"На кузове: антенна, лючки, жабо, уплотнители","kuzov@6":"Обшивка стоек"};
+var X=(window.QCAR&&QCAR.unitX)||{};
 var CUR=0;function lab(k,cr){var x=X[k+"@"+CUR];return x||(window.QSY&&QSY.u[k])||cr(k)}
 })();

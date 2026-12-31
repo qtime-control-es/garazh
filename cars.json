@@ -1,3 +1,16 @@
-{"cars":[
- {"id":"master","name":"Renault Master III","gen":"2019–2022 · L3H2, передний привод","years":"2019–2022","engine":"2.3 dCi M9T","gearbox":"PF6, 6-ступенчатая механика","preview":"cars/master/preview.jpg","parts":4291}
-]}
+{
+ "cars": [
+  {
+   "id": "master",
+   "name": "Renault Master",
+   "gen": "2019–2022 · L3H2, передний привод",
+   "years": "2019–2022",
+   "engine": "2.3 dCi M9T",
+   "gearbox": "PF6, 6-ступенчатая механика",
+   "preview": "cars/master/preview.jpg",
+   "parts": 4291,
+   "model": "Renault Master",
+   "config": "L3H2 · 2.3 dCi M9T"
+  }
+ ]
+}
