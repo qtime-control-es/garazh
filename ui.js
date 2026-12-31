@@ -49,7 +49,7 @@ G+".on::after{opacity:1;left:4%;right:4%;background:linear-gradient(90deg,transp
 /* больше свечения: кнопки «дышат» светом */
 "@keyframes qline{from{background-position:0% 0}to{background-position:200% 0}}"+
 "#bar>button::after,.side::after,#modelb::after,#hsel button::after{background:linear-gradient(90deg,transparent,#5fd0ff,#ffffff,#b48cff,#5fd0ff,transparent);background-size:200% 100%;animation:qline 2.8s linear infinite}"+
-"body.sheet header{display:block!important}body.sheet #bar{display:flex!important}"+
+"body.sheet header{display:block!important}body.sheet #bar{display:grid!important}"+
 /* ---- карточка детали внизу ---- */
 "#info{top:auto!important;bottom:calc(max(14px,env(safe-area-inset-bottom)) + var(--bh,120px) + 8px)!important;left:50%!important;right:auto!important;transform:translateX(-50%);width:min(600px,calc(100% - 24px))!important;border-radius:16px!important;border-bottom:1px solid rgba(150,195,255,.22)!important;padding:4px 14px 12px!important;max-height:min(62%,calc(100% - 230px))!important}"+
 "#info .hd{display:block!important;width:100%;min-height:26px;padding:0;background:transparent;border:0;position:relative}"+

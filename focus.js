@@ -13,7 +13,7 @@ function byName(n){if(!MAP){MAP={};entries().forEach(function(e){MAP[e.g.name]=e
 function shown(el){if(!el)return false;var s=getComputedStyle(el);return s.display!=="none"&&s.visibility!=="hidden"}
 /* свободная часть экрана, px */
 function free(){var W=innerWidth,H=innerHeight,r={l:0,t:0,r:W,b:H};
- ["header","#ls","#rem","#ordfab","#nav","#info","#bar","#ordp","#stop","#carsel","#list"].forEach(function(sel){var e=document.querySelector(sel);if(!shown(e))return;var b=e.getBoundingClientRect();if(b.width<2||b.height<2)return;
+ ["header","#ls","#rem","#ordfab","#qnav","#info","#bar","#ordp","#stop","#carsel","#list"].forEach(function(sel){var e=document.querySelector(sel);if(!shown(e))return;var b=e.getBoundingClientRect();if(b.width<2||b.height<2)return;
   if(sel==="header"){r.t=Math.max(r.t,b.bottom+4);return}
   if(b.left<W*0.2&&b.right<W*0.62&&b.height>H*0.2){r.l=Math.max(r.l,b.right+10);return}
   if(b.left>W*0.45&&b.width<W*0.55&&b.height>H*0.2){r.r=Math.min(r.r,b.left-10);return}
