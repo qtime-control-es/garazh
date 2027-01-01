@@ -108,7 +108,21 @@ body.sheet header,body.sheet #bar{display:none}
 #hdchip{position:fixed;top:40px;left:14px;min-height:34px;font-size:13px;padding:0 10px;z-index:4;background:#163058}
 @media (max-width:640px),(max-height:500px){#stop{top:10px;left:10px;right:10px;width:auto;max-height:calc(100% - 200px - env(safe-area-inset-bottom))}body.sheet #hdchip{display:none}}
 #load{position:fixed;inset:0;display:grid;place-items:center;color:var(--mut);font-size:15px;pointer-events:none}
-</style></head><body>
+
+/* заставка загрузки (splash/splash.js) */
+#qs{transition:opacity .6s;position:fixed;inset:0;z-index:60;overflow:hidden;font-family:"SF Pro Display",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:
+ radial-gradient(60% 40% at 72% 16%,rgba(110,70,200,.38),transparent 70%),
+ radial-gradient(55% 40% at 22% 82%,rgba(30,90,170,.28),transparent 70%),
+ radial-gradient(120% 90% at 50% 50%,#0b1538 0%,#060b24 55%,#02040f 100%)}
+#qs #qs-stars,#qs #qs-gl{position:absolute;inset:0;width:100%;height:100%}
+#qs #qs-foot{position:absolute;left:0;right:0;bottom:calc(7% + env(safe-area-inset-bottom));text-align:center;font-size:12px;letter-spacing:.24em;color:#8fd8f0;text-shadow:0 0 8px rgba(120,230,255,.6);pointer-events:none}
+#qs #qs-foot b{display:block;font-size:19px;letter-spacing:.2em;color:#eafcff;margin-bottom:6px;font-weight:700;text-shadow:0 0 14px rgba(120,230,255,.8)}
+#qs #qs-go{min-height:0;font-family:inherit;position:absolute;left:50%;bottom:calc(2.5% + env(safe-area-inset-bottom));transform:translateX(-50%);font-size:12px;letter-spacing:.1em;color:#bfefff;background:rgba(40,130,180,.15);border:1px solid rgba(150,235,255,.5);border-radius:16px;padding:5px 16px;opacity:0;transition:opacity .6s}
+#qs #qs-go.on{opacity:1}
+</style>
+<link rel="modulepreload" href="splash/splash.js?v=1"><link rel="modulepreload" href="splash/lib/three.module.min.js?v=1">
+</head><body>
+<div id="qs"><canvas id="qs-stars"></canvas><canvas id="qs-gl"></canvas><div id="qs-foot"><b id="qs-fn"></b><span id="qs-fp">ЗАГРУЗКА МОДЕЛИ · 0%</span></div><button id="qs-go">Открыть сейчас</button></div>
 <canvas id="c"></canvas>
 <header><h1>Master: разлёт на детали</h1><p>Кузов, навесное, ходовая, салон, двигатель M9T, коробка PF6, охлаждение, топливо, впуск, выпуск, AdBlue, оптика, электрика, отопитель, механизмы дверей и SRS. Крутите пальцем, нажмите на деталь.</p></header>
 <div id="info"></div>
@@ -122,4 +136,4 @@ body.sheet header,body.sheet #bar{display:none}
 <button id="ls">Детали</button>
 <button id="rs">↺</button>
 </div>
-<script>addEventListener("error",e=>{const l=document.getElementById("load");if(l)l.textContent="Ошибка: "+e.message})</script><script src="boot.js?v=21"></script></body></html>
+<script>addEventListener("error",e=>{const l=document.getElementById("load");if(l)l.textContent="Ошибка: "+e.message})</script><script src="boot.js?v=22"></script><script type="module" src="splash/splash.js?v=1"></script></body></html>
