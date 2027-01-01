@@ -17,6 +17,8 @@ function free(){var W=innerWidth,H=innerHeight,r={l:0,t:0,r:W,b:H};
   if(sel==="header"){r.t=Math.max(r.t,b.bottom+4);return}
   if(b.left<W*0.2&&b.right<W*0.62&&b.height>H*0.2){r.l=Math.max(r.l,b.right+10);return}
   if(b.left>W*0.45&&b.width<W*0.55&&b.height>H*0.2){r.r=Math.min(r.r,b.left-10);return}
+  /* меню деталей на телефоне: машина стоит как при меню на 70% (посередине), меню заходит только на нижние круги */
+  if(sel==="#qnav"&&phone()){r.b=Math.min(r.b,Math.max(b.top,H*0.70)-8);return}
   if(b.top>H*0.35){r.b=Math.min(r.b,b.top-8);return}
   r.t=Math.max(r.t,b.bottom+6)});
  /* на телефоне сверху всегда отступ (вырез экрана, часы): машина не упирается в верхний край */
