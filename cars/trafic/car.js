@@ -6,7 +6,7 @@ window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=8a66262c",
  /* длина модели с бамперами, мм (масштаб) */
  length:5399,
  phoneLite:true, /* телефону — lite.glb (loader.js) */
- models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"45a3cd2f"},
+ models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"446fe6b5"},
  parts:"cars/trafic/parts.json?v=8a66262c",catalog:"cars/trafic/catalog.json?v=8a66262c",
  order:{head:"Renault Trafic III X82 (2018), 1.6 dCi 125 (92 кВт, 1598 см³), L2H1, фургон",share:"Запчасти Trafic"},
  unitX:{},alias:{},shop:"Renault Trafic",shopName:"Renault Trafic 2018 1.6 dCi",vehicle:"Trafic",
