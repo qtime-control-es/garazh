@@ -17,3 +17,21 @@ h=re.sub(r'<link[^>]*(manifest|icon)[^>]*>','',h);h=re.sub(r'boot\.js\?v=\w+','b
 c=json.load(open('cars.json',encoding='utf8'));c['cars']=[x for x in c['cars'] if x['id']=='trafic'];json.dump(c,open(O+'cars.json','w',encoding='utf8'),ensure_ascii=False)
 for f in ['car.js','chassis.js','systems.js','menu.json','parts.json','catalog.json','full.glb','preview.jpg']:shutil.copy(C+f,O+C+f)
 print('\n'.join(os.path.relpath(os.path.join(d,f),O) for d,_,fs in os.walk(O) for f in fs))
+
+# --- вариант для сайта: preview.py <папка> site → страница /garazh/trafic/ ---
+# sw.js гаража кладёт в память файлы с «?v=» под коротким именем (boot.js, cars.json) и мог бы подменить файлы Master.
+# Поэтому здесь адреса без «?v=», а версия — в имени подпапки.
+if len(sys.argv)>2 and sys.argv[2]=='site':
+  import hashlib
+  H=hashlib.sha1(b''.join(open(os.path.join(d,f),'rb').read() for d,_,fs in sorted(os.walk(O)) for f in sorted(fs))).hexdigest()[:8];P='v-'+H+'/'
+  os.makedirs(O+P)
+  for x in os.listdir(O):
+    if x not in('index.html',P[:-1]):shutil.move(O+x,O+P+x)
+  def ed(f,fn):
+    t=open(O+f,encoding='utf8').read();open(O+f,'w',encoding='utf8').write(fn(t))
+  ed(P+'boot.js',lambda t:re.sub(r'\?v=\w+','',t).replace('"cars/"+id+"/car.js?v="+CARS[id]','"'+P+'cars/"+id+"/car.js"').replace('"/car.js"+CARS[id]','"/car.js"'))
+  ed(P+'boot.js',lambda t:re.sub(r'"(\w+\.js)"',lambda m:'"'+P+m[1]+'"',t).replace('S("cars/"+id+"/car.js?v="+CARS[id])','S("'+P+'cars/"+id+"/car.js")'))
+  ed(P+'cars/trafic/car.js',lambda t:re.sub(r'\?v=\w+','',t).replace('cars/trafic/',P+'cars/trafic/').replace(P+'cars/trafic/lite.glb',P+'cars/trafic/full.glb'))
+  ed(P+'ui.js',lambda t:t.replace('"cars.json?v=3"','"'+P+'cars.json"'))
+  ed('index.html',lambda t:re.sub(r'src="boot\.js\?v=\w+"','src="'+P+'boot.js"',t).replace('<title>','<meta name="robots" content="noindex"><title>',1))
+  assert 'preview.jpg' in os.listdir(O+P+'cars/trafic')
