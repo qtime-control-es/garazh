@@ -2,8 +2,8 @@
    ?car=<id> — машина; без параметра — Master. Машину меняют кнопками в шапке (название и комплектация).
    Грузятся только файлы выбранной машины: cars/<id>/car.js (настройки), затем её данные и общий код гаража. */
 (function(){
-var CARS={master:"83",trafic:"73e204a2"};            /* машина → версия её car.js (список машин и комплектаций для шапки — cars.json) */
-var CORE=["loader.js?v=78","order.js?v=52","ui.js?v=83","focus.js?v=84","qtsto.js?v=64","doors.js?v=55","sub.js?v=52","menu.js?v=56","nav.js?v=9","qcrank.js?v=59","qdrive.js?v=68","perf.js?v=78","app.js?v=80","xray.js?v=1"];
+var CARS={master:"83",trafic:"80668cc4"};            /* машина → версия её car.js (список машин и комплектаций для шапки — cars.json) */
+var CORE=["loader.js?v=78","order.js?v=52","ui.js?v=83","focus.js?v=84","qtsto.js?v=64","doors.js?v=55","sub.js?v=52","menu.js?v=56","nav.js?v=9","qcrank.js?v=59","qdrive.js?v=68","perf.js?v=79","app.js?v=80","xray.js?v=1"];
 var q=new URLSearchParams(location.search),id=q.get("car");
 if(!id||!CARS.hasOwnProperty(id))id="master";   /* без параметра — Master (машину меняют кнопками в шапке) */
 window.QBOOT={car:id};

@@ -32,6 +32,7 @@ function vis(m){if(!m.visible)return false;var o=m.parent;while(o&&o!==model){if
 function computeSig(){for(var i=0;i<meshes.length;i++){var m=meshes[i],e=m.matrixWorld.elements,k=i*5;sig[k]=e[12];sig[k+1]=e[13];sig[k+2]=e[14];sig[k+3]=e[0]+e[5]*2+e[9]*3;sig[k+4]=(vis(m)?1:0)+m.material.opacity*2+(m.material.transparent?4:0)+(m.material.emissiveIntensity||0)*8+(m.material.emissive?m.material.emissive.r*16:0)}}
 function sameSig(a,b){for(var i=0;i<a.length;i++){if(Math.abs(a[i]-b[i])>1e-6)return false}return true}
 /* ---------- склейка ---------- */
+var N16=!!(window.QCAR&&QCAR.nor16);/* блик на крашеных листах без полос: нормали склейки 16 бит */
 function startBuild(){var inv=new M4().copy(fr.matrixWorld).invert(),hideInner=Q.et()<0.001&&!Q.hx(),groups={};
  meshes.forEach(function(m){var P=m.userData.__p;if(!vis(m))return;if(hideInner&&P.inner)return;var g=m.geometry;if(!g.attributes.normal||!g.index)return;
   var k=(P.small?'s|':'b|')+mkey(m)+'|'+(m.material.map&&g.attributes.uv?'uv':'');(groups[k]=groups[k]||{k:k,small:P.small,mat:m.material,list:[],nv:0,ni:0,uv:!!(m.material.map&&g.attributes.uv),ro:m.renderOrder});
@@ -41,14 +42,14 @@ function rd(at){var arr,st,of;if(at.isInterleavedBufferAttribute){arr=at.data.ar
  var k=1;if(at.normalized){k=arr instanceof Int8Array?1/127:arr instanceof Uint8Array?1/255:arr instanceof Int16Array?1/32767:arr instanceof Uint16Array?1/65535:1}return {a:arr,s:st,o:of,k:k}}
 function stepBuild(budget){var B=building,t=performance.now(),mw=new M4(),nm=new M3();
  while(B.gi<B.groups.length){var G=B.groups[B.gi];
-  if(!B.cur){B.cur={pos:new Float32Array(G.nv*3),nor:new Int8Array(G.nv*3),uv:G.uv?new Float32Array(G.nv*2):null,idx:new Uint32Array(G.ni),vo:0,io:0}}
+  if(!B.cur){B.cur={pos:new Float32Array(G.nv*3),nor:new (N16?Int16Array:Int8Array)(G.nv*3),uv:G.uv?new Float32Array(G.nv*2):null,idx:new Uint32Array(G.ni),vo:0,io:0}}
   var C=B.cur;
   while(B.mi<G.list.length){var m=G.list[B.mi++],g=m.geometry,pa=g.attributes.position,ix=g.index,cnt=pa.count;
    mw.multiplyMatrices(B.inv,m.matrixWorld);nm.getNormalMatrix(mw);var e=mw.elements,q=nm.elements,base=C.vo;
    var P=rd(pa),N=rd(g.attributes.normal),pos=C.pos,nor=C.nor;
    for(var i=0;i<cnt;i++){var j=P.o+i*P.s,x=P.a[j]*P.k,y=P.a[j+1]*P.k,z=P.a[j+2]*P.k,o=(base+i)*3;
     pos[o]=e[0]*x+e[4]*y+e[8]*z+e[12];pos[o+1]=e[1]*x+e[5]*y+e[9]*z+e[13];pos[o+2]=e[2]*x+e[6]*y+e[10]*z+e[14];
-    j=N.o+i*N.s;x=N.a[j]*N.k;y=N.a[j+1]*N.k;z=N.a[j+2]*N.k;var nx=q[0]*x+q[3]*y+q[6]*z,ny=q[1]*x+q[4]*y+q[7]*z,nz=q[2]*x+q[5]*y+q[8]*z,l=127/(Math.sqrt(nx*nx+ny*ny+nz*nz)||1);
+    j=N.o+i*N.s;x=N.a[j]*N.k;y=N.a[j+1]*N.k;z=N.a[j+2]*N.k;var nx=q[0]*x+q[3]*y+q[6]*z,ny=q[1]*x+q[4]*y+q[7]*z,nz=q[2]*x+q[5]*y+q[8]*z,l=(N16?32767:127)/(Math.sqrt(nx*nx+ny*ny+nz*nz)||1);
     nor[o]=nx*l;nor[o+1]=ny*l;nor[o+2]=nz*l}
    if(C.uv){var U=rd(g.attributes.uv);for(i=0;i<cnt;i++){C.uv[(base+i)*2]=U.a[U.o+i*U.s]*U.k;C.uv[(base+i)*2+1]=U.a[U.o+i*U.s+1]*U.k}}
    var arr=ix.array,io=C.io,idx=C.idx;for(var jj=0;jj<ix.count;jj++)idx[io+jj]=arr[jj]+base;

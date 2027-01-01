@@ -6,13 +6,14 @@ window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=54e5196b",
  /* длина модели с бамперами, мм (масштаб) */
  length:5399,
  phoneLite:true, /* телефону — lite.glb (loader.js) */
- models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"ebc64114"},
+ models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"d16d45b4"},
  parts:"cars/trafic/parts.json?v=54e5196b",catalog:"cars/trafic/catalog.json?v=54e5196b",
  order:{head:"Renault Trafic III X82 (2018), 1.6 dCi 125 (92 кВт, 1598 см³), L2H1, фургон",share:"Запчасти Trafic"},
  unitX:{},alias:{},shop:"Renault Trafic",shopName:"Renault Trafic 2018 1.6 dCi",vehicle:"Trafic",
  /* поднимается вместе с кузовом: всё, что на нём закреплено; на земле остаются колёса, подвеска, тормоза колёс, приводы и рулевая рейка. Насос ГУР — с кузовом, пока нет двигателя */
  bodyX:/^(lobovoe|zhabo|rama_trapecii|zamok_kapota|oboyma_fonarya|ptf_|nakladka_zad|panel_otsek|osnovanie_|rul_obod|torpedo_osnova|brk_|steer_pump)/,
  /* закрыто корпусами целиком: в собранном виде не рисуется, видно в рентгене, в разборе и при выборе */
+ nor16:true,
  inner:/^(cv_(ball|cage|star|circlip|roller|race|tripod)|br_(shariki|separator|porshen|manzheta)|steer_(piston|bush)|susp_(porshen|oporn_shariki)|rs_amort_(cilindr|por_|napr)|brk_(dia|boost_valve|piston|seal))/,
  /* двери: оси петель, отвод и ход — мм в координатах модели (1 единица = 6225 мм), из комплекта навесного; траектория — для осмотра */
  doors:{
