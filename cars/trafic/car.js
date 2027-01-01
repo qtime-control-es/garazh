@@ -1,20 +1,20 @@
-/* Renault Trafic III X82 L2H1 (2018), фургон: настройки машины для общего гаража. Готовы кузов, навесное, салон, ходовая, двигатель, коробка передач и охлаждение. */
-window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=4b716822",
+/* Renault Trafic III X82 L2H1 (2018), фургон: настройки машины для общего гаража. Готовы кузов, навесное, салон, ходовая, двигатель, коробка передач, охлаждение и выпуск. */
+window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=87ecaa5b",
  name:"Renault Trafic III",short:"Renault Trafic",years:"2018",config:"L2H1 · 1.6 dCi",title:"Разлёт Trafic",h1:"Trafic: разлёт на детали",
- sub:"Кузов, двери, капот, стёкла, оптика, бамперы, подвеска, тормоза, рулевое, приводы, двигатель, коробка передач, охлаждение, сиденья и панель. Крутите пальцем, нажмите на деталь.",
+ sub:"Кузов, двери, капот, стёкла, оптика, бамперы, подвеска, тормоза, рулевое, приводы, двигатель, коробка передач, охлаждение, выхлоп, сиденья и панель. Крутите пальцем, нажмите на деталь.",
  root:"QTime_Trafic",
  /* длина модели с бамперами, мм (масштаб) */
  length:5399,
  phoneLite:true, /* телефону — lite.glb (loader.js) */
- models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"572cf5df"},
- parts:"cars/trafic/parts.json?v=4b716822",catalog:"cars/trafic/catalog.json?v=4b716822",
+ models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"922afcc1"},
+ parts:"cars/trafic/parts.json?v=87ecaa5b",catalog:"cars/trafic/catalog.json?v=87ecaa5b",
  order:{head:"Renault Trafic III X82 (2018), 1.6 dCi 125 (92 кВт, 1598 см³), L2H1, фургон",share:"Запчасти Trafic"},
  unitX:{},alias:{},shop:"Renault Trafic",shopName:"Renault Trafic 2018 1.6 dCi",vehicle:"Trafic",
- /* поднимается вместе с кузовом: всё, что на нём закреплено; на земле остаются колёса, подвеска, тормоза колёс, приводы, рулевая рейка, двигатель с насосом ГУР и коробка; от тросов и трубки сцепления — часть в салоне и щите; радиаторы с вентиляторами и бачок висят на кузове */
- bodyX:/^(lobovoe|zhabo|rama_trapecii|zamok_kapota|oboyma_fonarya|ptf_|nakladka_zad|panel_otsek|osnovanie_|rul_obod|torpedo_osnova|peregorodka|int_|belt_|cabfloor_|ped_|x82_load_|brk_|pt_(base|bushing|cabinner|ferrule[01]$|incab|grommet|clconn|cllock)|hx_|vf_|hc_(tank|joint|liquid|nipple|bleed|neck|mark|ear|sleeve|plate|bolt|standoff|cradle|cap))/,
+ /* поднимается вместе с кузовом: всё, что на нём закреплено; на земле остаются колёса, подвеска, тормоза колёс, приводы, рулевая рейка, двигатель с насосом ГУР и коробка; от тросов и трубки сцепления — часть в салоне и щите; радиаторы с вентиляторами и бачок висят на кузове; выхлоп остаётся с двигателем, его кронштейны и экраны — на днище */
+ bodyX:/^(lobovoe|zhabo|rama_trapecii|zamok_kapota|oboyma_fonarya|ptf_|nakladka_zad|panel_otsek|osnovanie_|rul_obod|torpedo_osnova|peregorodka|int_|belt_|cabfloor_|ped_|x82_load_|brk_|pt_(base|bushing|cabinner|ferrule[01]$|incab|grommet|clconn|cllock)|exf_(heat_|support_(bracket|stud|ring))|exr_h\d_(base|upper|bead$|bolt|washer)|hx_|vf_|hc_(tank|joint|liquid|nipple|bleed|neck|mark|ear|sleeve|plate|bolt|standoff|cradle|cap))/,
  /* закрыто корпусами целиком: в собранном виде не рисуется, видно в рентгене, в разборе и при выборе */
  nor16:true,
- inner:/^(eb_(piston|pin\d|snap|ring\d|con\d|cap\d|bronze|rodbolt|shell|crank|main_|jet|banjo|pump|vane|suction|strainer|mesh|baf)|eh_(valve|seat|guide|seal_|spring|ret_|key|hydro|rocker|spindle|roller|bbolt|bcap|cam_|plug_|gear|bolt_|mem)|eg_(?!front|casebolt|rtv|seal)|et_[lh]p_(axle|bush|ring|seal|rotor|impeller|screw)|[lh]p_(hot|cold)_|ef_(detail_|dieselplunger|dieselshaft|vacuumrotor|vacuumshaft|butter)|et_egr_(core|disk|shaft|bypass_gate|bypass_dia)|et_duct_act\d(mem|spring)|ea_alt_(shaft|coil|brg|rect|field|diode|slip|brush)|ea_altb|ea_ac_(rot|cylinder|piston)|ea_starter_(coil|rotor|bendix|spool|comm|brush|hldr)|ea_st_|ea_oil_(element|cage|plate|gasket)|ea_(impeller|wpaxis|wpseal)|pf_(fly|cl|csc)_|vf_[lr]_(comm|brush|holder|spring|winding|mag|anchor|shaft|bearing|sleeve|lead)|hc_therm(seat|seal|main|bulb|pin|spring|bypass$|cage|stop|stem|bridge)|hc_cap(seal|cass|ring|relief|spring|stem|counter|washer)|hx_ac_(insert|sieve|screen)|pg_|pd_|pc_(iseal|shim|loc)|ps_(fork|pad|shaft|bush|lug|det|spr|finger)|br_(rolling_|ring2_)|sharik_podv|separator_podv|brk_(abs_solenoid|abs_bore|gtz_spring|vut_return|liquid)|x82_(strut_ball|piston_)|cv_(ball|cage|star|circlip|roller|race|tripod)|br_(shariki|separator|porshen|manzheta)|steer_(piston|bush)|susp_(porshen|oporn_shariki)|rs_amort_(cilindr|por_|napr)|brk_(dia|boost_valve|piston|seal))/,
+ inner:/^(eb_(piston|pin\d|snap|ring\d|con\d|cap\d|bronze|rodbolt|shell|crank|main_|jet|banjo|pump|vane|suction|strainer|mesh|baf)|eh_(valve|seat|guide|seal_|spring|ret_|key|hydro|rocker|spindle|roller|bbolt|bcap|cam_|plug_|gear|bolt_|mem)|eg_(?!front|casebolt|rtv|seal)|et_[lh]p_(axle|bush|ring|seal|rotor|impeller|screw)|[lh]p_(hot|cold)_|ef_(detail_|dieselplunger|dieselshaft|vacuumrotor|vacuumshaft|butter)|et_egr_(core|disk|shaft|bypass_gate|bypass_dia)|et_duct_act\d(mem|spring)|ea_alt_(shaft|coil|brg|rect|field|diode|slip|brush)|ea_altb|ea_ac_(rot|cylinder|piston)|ea_starter_(coil|rotor|bendix|spool|comm|brush|hldr)|ea_st_|ea_oil_(element|cage|plate|gasket)|ea_(impeller|wpaxis|wpseal)|pf_(fly|cl|csc)_|vf_[lr]_(comm|brush|holder|spring|winding|mag|anchor|shaft|bearing|sleeve|lead)|hc_therm(seat|seal|main|bulb|pin|spring|bypass$|cage|stop|stem|bridge)|hc_cap(seal|cass|ring|relief|spring|stem|counter|washer)|ex[ch]_\w+_(core|brick|mantle|wrap|ceramic|tip|pin_\d|board|chip\d|contact\d|plug_seal|ins)$|exh_(flex_inside|doc_gasket)|exc_(swirl_|nox\d_(gasket|stem_)|dose_(stem|coil|valve|isolator)|dp_(contact|joint))|exr_(baffle|bush|liner|voice)|hx_ac_(insert|sieve|screen)|pg_|pd_|pc_(iseal|shim|loc)|ps_(fork|pad|shaft|bush|lug|det|spr|finger)|br_(rolling_|ring2_)|sharik_podv|separator_podv|brk_(abs_solenoid|abs_bore|gtz_spring|vut_return|liquid)|x82_(strut_ball|piston_)|cv_(ball|cage|star|circlip|roller|race|tripod)|br_(shariki|separator|porshen|manzheta)|steer_(piston|bush)|susp_(porshen|oporn_shariki)|rs_amort_(cilindr|por_|napr)|brk_(dia|boost_valve|piston|seal))/,
  /* двери: оси петель, отвод и ход — мм в координатах модели (1 единица = 6225 мм), из комплекта навесного; траектория — для осмотра */
  doors:{
   dver_kabiny_lev:{type:"cab",side:-1,ang:55,mm:6225,pin:[1520,0,-962],gap:[-7,0,-8]},
@@ -49,4 +49,4 @@ return {W:W,G:G,AX:AX,entry:entry,mm:6225,min:500,show:"pg_input",focusSkip:/^cv
   G.slice(0,7).forEach(function(i){r[i]=W[i];r['needle'+i]=(o+W[i])/2});return r}}})(),
  names:{},hints:{}
 };
-document.write('<script src="cars/trafic/chassis.js?v=4b716822"><\/script><script src="cars/trafic/systems.js?v=4b716822"><\/script>');
+document.write('<script src="cars/trafic/chassis.js?v=87ecaa5b"><\/script><script src="cars/trafic/systems.js?v=87ecaa5b"><\/script>');
