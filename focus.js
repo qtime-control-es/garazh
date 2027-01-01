@@ -17,8 +17,6 @@ function free(){var W=innerWidth,H=innerHeight,r={l:0,t:0,r:W,b:H};
   if(sel==="header"){r.t=Math.max(r.t,b.bottom+4);return}
   if(b.left<W*0.2&&b.right<W*0.62&&b.height>H*0.2){r.l=Math.max(r.l,b.right+10);return}
   if(b.left>W*0.45&&b.width<W*0.55&&b.height>H*0.2){r.r=Math.min(r.r,b.left-10);return}
-  /* меню деталей на телефоне: машина стоит как при меню на 70% (посередине), меню заходит только на нижние круги */
-  if(sel==="#qnav"&&phone()){r.b=Math.min(r.b,Math.max(b.top,H*0.70)-8);return}
   if(b.top>H*0.35){r.b=Math.min(r.b,b.top-8);return}
   r.t=Math.max(r.t,b.bottom+6)});
  /* на телефоне сверху всегда отступ (вырез экрана, часы): машина не упирается в верхний край */
@@ -76,6 +74,7 @@ var fjob=0;
 function busy(){return (window.QCR&&QCR.on&&QCR.on())||(window.QDR&&QDR.on&&QDR.on())}
 function blocked(){return busy()||shown(document.getElementById("info"))||document.body.classList.contains("sheet")}
 function fitAll(force,fast){if((!phone()&&force!==true)||blocked())return;
+ if(menuOn()){var mq=Q();if(mq&&mq.ct){++fjob;setTimeout(function(){if(menuOn())sfit()},fast?0:400)}return}
  var q=Q();if(!q||!q.ct)return;var my=++fjob,t0=performance.now(),prev=null,still=0,fits=0;
  (function wait(){if(my!==fjob||blocked())return;var B=box(visibleMeshes());if(!B)return;
   var S=B.getSize(B.min.clone()),k=B.min.x+B.min.y*3+B.min.z*7+S.x*11+S.y*13+S.z*17,el=performance.now()-t0;
@@ -86,6 +85,23 @@ function fitAll(force,fast){if((!phone()&&force!==true)||blocked())return;
   if(fits>=3)return;fits++;
   var ct=q.ct(),s=solve(B,viewDir(null),free(),1.0);q.np&&q.np();ct.minDistance=0.08;ct.maxDistance=Math.max(5,s.d*2.5);ct.enablePan=true;q.ju(s.P,s.T,fast&&fits===1?0.3:0.8);
   still=0;setTimeout(wait,1100)})()}
+/* ---------- телефон, открыто меню деталей: машина целиком над меню при любом повороте ----------
+   центр экрана камеры сдвинут в середину свободной части (setViewOffset), камера вращается вокруг центра машины,
+   расстояние — по описанной сфере, поэтому ни сверху, ни снизу, ни сбоку машина не уходит под меню */
+function menuOn(){var n=document.getElementById("qnav");return phone()&&!!n&&n.classList.contains("open")}
+function sfit(dur){var q=Q();if(!q||!q.cam||!q.ct)return false;var cam=q.cam(),W=innerWidth,H=innerHeight,n=document.getElementById("qnav"),top=parseFloat(n&&n.style.top)||H*0.53;
+ /* свободная часть: от отступа сверху (часы, вырез) до верха меню — по итоговому месту меню, не по кадру анимации */
+ var R={l:8,r:W-8,t:H*0.07,b:top-10};
+ window.QVO={x:Math.round(W/2-(R.l+R.r)/2),y:Math.round(H/2-(R.t+R.b)/2)};cam.setViewOffset(W,H,QVO.x,QVO.y,W,H);cam.updateProjectionMatrix(); /* app.js wl() держит этот сдвиг, пока открыто меню */
+ var B=box(visibleMeshes());if(!B)return true;var V=cam.position.constructor,C=B.getCenter(new V()),rad=Math.max(B.getSize(new V()).length()/2,1e-4);
+ var t=Math.tan(cam.fov*Math.PI/360),a=Math.min(Math.atan(t*(R.b-R.t)/H),Math.atan(t*cam.aspect*(R.r-R.l)/W));
+ var d=rad/Math.sin(a)*1.03,P=C.clone().addScaledVector(viewDir(null),d),ct=q.ct();q.np&&q.np();
+ ct.minDistance=0.08;ct.maxDistance=Math.max(5,d*2.5);ct.enablePan=false;q.ju(P,C,dur==null?0.35:dur);return true}
+function menu(on){var q=Q();if(!q||!q.cam)return;var cam=q.cam();++fjob;
+ if(on&&phone()){setTimeout(function(){if(menuOn())sfit()},60);return}
+ window.QVO=null;if(cam.view&&cam.view.enabled&&!document.body.classList.contains("sheet")){cam.clearViewOffset();cam.updateProjectionMatrix()}
+ var ct=q.ct&&q.ct();if(ct)ct.enablePan=true;setTimeout(function(){fitAll(false,true)},30)}
+addEventListener("resize",function(){if(menuOn())setTimeout(function(){sfit(0.2)},120)});
 addEventListener("DOMContentLoaded",function(){
  document.addEventListener("click",function(e){var b=e.target&&e.target.closest&&e.target.closest("#bar button,#morep button");if(!b||/^(ls|more|crk|kpb|kpg|rem)$/.test(b.id))return;if(b.id==="kz"){setTimeout(home,30);return}setTimeout(fitAll,60)},false);
  document.addEventListener("change",function(e){if(e.target&&e.target.id==="k")setTimeout(fitAll,60)},false);
@@ -112,5 +128,5 @@ function home(){var q=Q();if(!q||!q.ct||!q.hm)return;++job;++fjob;++hjob;q.np&&q
    if(e.body&&sh){var sy=new V().setFromMatrixScale(e.g.parent.matrixWorld).y;bb.min.y+=sh*sy;bb.max.y+=sh*sy}B=B?B.union(bb):bb});
   if(!B)return;var T0=new V(0,q.fr.position.y+0.02,0),dir=Yu.clone().sub(T0).normalize(),s=solve(B,dir,free(),1.0);P=s.P;T=s.T}
  ct.minDistance=0.08;ct.maxDistance=5;ct.enablePan=true;q.ju(P,T,dur)}
-window.QFOC={go:go,fitAll:fitAll,free:free,unit:unit,home:home};
+window.QFOC={go:go,fitAll:fitAll,free:free,unit:unit,home:home,menu:function(on){menu(on)}};
 })();
