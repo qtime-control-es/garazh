@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-title" content="Master 3D"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="theme-color" content="#0b1930">
+<meta name="robots" content="noindex"><title>Трафик: сборка</title>
+<meta name="claude:search" content="Гараж QTime с Renault Trafic в работе: 3D-модель вращается пальцем, есть меню деталей, рентген, разборка, снятие кузова и заказ. Тёмно-синий экран со стеклянными кнопками. Рабочая страница, обновляется после каждого изменения.">
+<meta name="claude:search" content="Интерактивная 3D-модель фургона, которая разлетается на детали: кузов, колёса, двери, фары, двигатель, тормоза и амортизаторы. Можно вращать модель, менять степень разлёта ползунком, включать рентген и нажимать на деталь, чтобы увидеть её название. Похоже на взрыв-схему автосервиса.">
+<style>
+/* VOICE: тихий технический стенд сервиса
+   IDEA: взрыв-схема из каталога запчастей
+   PICTURE: сама 3D-модель на весь экран
+   COLOUR and TYPE: глубокий синий, белая машина, бирюзовый акцент; Inter
+   LAYOUT: модель во весь экран, панель управления снизу */
+:root{color-scheme:dark;--bg:#0b1930;--ink:#eaf2ff;--mut:#8da3c4;--acc:#38e1d0;--pan:rgba(11,25,48,.86)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.4 Inter,system-ui,-apple-system,sans-serif;overflow:hidden}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+header{position:fixed;top:0;left:0;right:0;padding:14px 18px;pointer-events:none}
+h1{margin:0;font-size:20px;font-weight:600}
+header p{margin:2px 0 0;color:var(--mut);font-size:14px}
+#info{position:fixed;top:70px;left:18px;width:min(340px,calc(100% - 36px));background:var(--pan);border:1px solid #23406b;border-radius:14px;padding:12px 14px;font-size:15px;display:none;backdrop-filter:blur(6px)}
+#info b{display:block;color:var(--acc);font-size:17px;padding-right:40px}
+#info .g{color:var(--mut);font-size:13px;margin-top:2px}
+#info p{margin:8px 0 0;font-size:14px;line-height:1.45}
+#info .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#info .row button{flex:1 1 auto;font-size:14px}
+#info .x{position:absolute;top:6px;right:6px;min-height:36px;width:36px;padding:0;font-size:20px;background:transparent;border-color:transparent}
+@media (max-width:640px){#info{top:auto;left:12px;right:12px;width:auto;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 150px)}}
+#info{max-height:calc(100% - 250px);overflow:auto}
+#info .lnk{display:block;min-height:32px;padding:0;margin-top:2px;background:transparent;border:0;color:var(--mut);font-size:13px;text-align:left;text-decoration:underline;text-underline-offset:3px}
+#info .g{margin-top:10px}
+#info ul.cmp{list-style:none;margin:4px 0 0;padding:0;font-size:14px}
+#info ul.cmp li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid #1c3558}
+#info ul.cmp li span:first-child{flex:1 1 auto}
+#info ul.cmp .num{flex:none;color:var(--mut);font-size:12px;white-space:nowrap;align-self:center}
+#info.min p,#info.min .cmp,#info.min .chips,#info.min .g{display:none}
+#info .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+#info .chips button{min-height:36px;font-size:13px;padding:0 10px}
+#list .sh{display:block;width:100%;text-align:left;background:transparent;border:0;color:var(--acc);font-size:14px;font-weight:600;margin-top:8px;padding:0 8px;min-height:38px}
+@media (max-width:640px){#info{max-height:calc(100% - 330px - env(safe-area-inset-bottom))}}
+#info .cat{margin-top:4px}
+#info .ci{padding:8px 0;border-bottom:1px solid #1c3558}
+#info .ci.off{opacity:.5}
+#info .cn{font-size:14px}
+#info .oe{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+#info .oe .num{min-height:32px;padding:0 8px;font:13px ui-monospace,SFMono-Regular,Menlo,monospace;background:#0d2140;border-color:#2c5288}
+#info .oe .num.ok{background:var(--acc);color:#04201d}
+#info .cm{color:var(--mut);font-size:12px;margin-top:3px}
+#info .cm a{color:var(--mut)}
+#list{position:fixed;top:70px;left:18px;width:min(340px,calc(100% - 36px));max-height:calc(100% - 250px);overflow:auto;background:var(--pan);border:1px solid #23406b;border-radius:14px;padding:10px 12px;display:none;backdrop-filter:blur(6px)}
+#list input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;color:var(--ink);background:#0d2140;border:1px solid #2c5288;border-radius:10px;min-height:44px;padding:0 12px}
+#list .g{color:var(--acc);font-size:13px;margin:12px 0 4px}
+#list .it{display:block;width:100%;text-align:left;background:transparent;border-color:transparent;font-size:15px;padding:0 8px}
+#list .it:hover{background:#163058}#list .un{display:block;width:100%;text-align:left;background:transparent;border-color:transparent;font-size:15px;font-weight:600;padding:0 8px;min-height:40px}#list .un:hover{background:#163058}#list .ub{margin-left:12px;border-left:1px solid #23406b}
+@media (max-width:640px){#list{top:12px;left:12px;right:12px;width:auto;max-height:calc(100% - 200px - env(safe-area-inset-bottom))}}
+#bar{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(880px,calc(100% - 24px));background:var(--pan);border:1px solid #23406b;border-radius:16px;padding:10px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;backdrop-filter:blur(6px)}
+button{font:inherit;font-size:15px;color:var(--ink);background:#163058;border:1px solid #2c5288;border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer}
+button.on{background:var(--acc);color:#04201d;border-color:var(--acc)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+label{display:flex;align-items:center;gap:10px;flex:1 1 200px;color:var(--mut);font-size:14px;white-space:nowrap}
+input[type=range]{flex:1;accent-color:var(--acc);height:44px}
+#info .hd{display:none}
+@media (max-width:640px),(max-height:500px){
+header{padding:10px 14px}h1{font-size:16px}header p{display:none}
+body.sheet header,body.sheet #bar{display:none}
+#info{top:auto;left:0;right:0;bottom:0;width:auto;max-height:58%;border-radius:16px 16px 0 0;border-bottom:0;padding:4px 14px max(12px,env(safe-area-inset-bottom))}
+#info .hd{display:block;width:100%;min-height:30px;padding:0;background:transparent;border:0;position:relative}
+#info .hd::before{content:"";position:absolute;left:50%;top:9px;width:44px;height:5px;margin-left:-22px;border-radius:3px;background:#3a5a8a}
+#info .hd::after{content:"свернуть";position:absolute;right:44px;top:4px;font-size:12px;color:var(--mut)}
+#info.min .hd::after{content:"подробнее ▲"}
+#info .x{top:2px}
+#info.min{overflow:hidden}
+#info.min p,#info.min .cmp,#info.min .chips,#info.min .g,#info.min .cat,#info.min .lnk{display:none}
+#info.min .row{margin-top:6px}
+#info .row button{min-height:40px}
+}
+#info button.ord{margin-top:6px;min-height:34px;font-size:13px;padding:0 10px}
+#ordfab{position:fixed;top:12px;right:14px;display:none;min-height:40px;background:var(--acc);color:#04201d;border-color:var(--acc);font-weight:600;z-index:5}
+#ordp{position:fixed;top:60px;right:14px;width:min(360px,calc(100% - 28px));max-height:calc(100% - 230px);overflow:auto;background:var(--pan);border:1px solid #23406b;border-radius:14px;padding:12px 14px;display:none;backdrop-filter:blur(6px);z-index:6}
+#ordp b{display:block;color:var(--acc);font-size:17px;padding-right:40px}
+#ordp .g{color:var(--mut);font-size:13px;margin-top:4px}
+#ordp p{font-size:14px}
+#ordp .x{position:absolute;top:6px;right:6px;min-height:36px;width:36px;padding:0;font-size:20px;background:transparent;border-color:transparent}
+#ordp .ci{padding:8px 0;border-bottom:1px solid #1c3558}
+#ordp .cn{font-size:14px}
+#ordp .cm{color:var(--mut);font-size:12px;margin-top:3px}
+#ordp .oe{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+#ordp .oe .num{min-height:34px;padding:0 10px;font-size:14px}
+#ordp .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#ordp .row button{flex:1 1 auto;font-size:14px}
+@media (max-width:640px),(max-height:500px){#ordfab{top:8px;right:10px}#ordp{top:56px;right:10px;left:10px;width:auto;max-height:calc(100% - 220px)}body.sheet #ordfab{display:none!important}}
+#stop{position:fixed;top:60px;left:14px;width:min(420px,calc(100% - 28px));max-height:calc(100% - 200px);overflow:auto;background:var(--pan);border:1px solid #23406b;border-radius:14px;padding:12px 14px;display:none;backdrop-filter:blur(6px);z-index:7}
+#stop b{display:block;color:var(--acc);font-size:17px;padding-right:40px}
+#stop .g{color:var(--mut);font-size:13px;margin-top:10px}
+#stop .x{position:absolute;top:6px;right:6px;min-height:36px;width:36px;padding:0;font-size:20px;background:transparent;border-color:transparent}
+#stop .ci{padding:8px 0;border-bottom:1px solid #1c3558}
+#stop .cn{font-size:14px}
+#stop .cm{color:var(--mut);font-size:12px;margin-top:3px}
+#stop .oe{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;align-items:center}
+#stop .num{min-height:34px;padding:0 10px;font-size:14px;margin-top:6px}
+#stop .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#stop .row button{flex:1 1 auto;font-size:14px}
+#stop .fl{display:flex;flex-direction:column;align-items:stretch;gap:3px;white-space:normal;margin-top:8px;color:var(--mut);font-size:13px}
+#stop .fl.ck{flex-direction:row;align-items:center;gap:8px}
+#stop input,#stop textarea,#stop select{font:inherit;font-size:16px;color:var(--ink);background:#0d2140;border:1px solid #2c5288;border-radius:8px;min-height:40px;padding:4px 8px;box-sizing:border-box}
+#stop .oe input{font-size:15px;min-height:36px}
+#stop textarea{min-height:70px}
+#stop .ck input{min-height:auto;width:20px;height:20px}
+#hdchip{position:fixed;top:40px;left:14px;min-height:34px;font-size:13px;padding:0 10px;z-index:4;background:#163058}
+@media (max-width:640px),(max-height:500px){#stop{top:10px;left:10px;right:10px;width:auto;max-height:calc(100% - 200px - env(safe-area-inset-bottom))}body.sheet #hdchip{display:none}}
+#load{position:fixed;inset:0;display:grid;place-items:center;color:var(--mut);font-size:15px;pointer-events:none}
+</style></head><body>
+<canvas id="c"></canvas>
+<header><h1>Master: разлёт на детали</h1><p>Кузов, навесное, ходовая, салон, двигатель M9T, коробка PF6, охлаждение, топливо, впуск, выпуск, AdBlue, оптика, электрика, отопитель, механизмы дверей и SRS. Крутите пальцем, нажмите на деталь.</p></header>
+<div id="info"></div>
+<div id="list"></div>
+<div id="load">Загрузка модели…</div>
+<div id="bar">
+<button id="go">Разобрать</button>
+<label>Разлёт <input id="k" type="range" min="0" max="1" step="0.01" value="0"></label>
+<button id="kz">Снять кузов</button>
+<button id="xr">Рентген</button>
+<button id="ls">Детали</button>
+<button id="rs">↺</button>
+</div>
+<script>addEventListener("error",e=>{const l=document.getElementById("load");if(l)l.textContent="Ошибка: "+e.message})</script><script src="v-59169660/boot.js"></script></body></html>
