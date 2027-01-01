@@ -170,7 +170,7 @@ function listing(){
    (lim<hits.length?'<button class="full" data-more="1">Показать ещё '+Math.min(60,hits.length-lim)+'</button>':"")}
  if(fix){picks=M.order.map(function(l,i){return {label:l,hw:true,id:-i-1,nums:branch.parts.filter(function(n){return member[n].hw&&member[n].label===l})}}).filter(function(g){return g.nums.length});
   return bar(branch.name||"Весь автомобиль",branch===root?"":'<button class="sub" data-allfix="1">Весь автомобиль</button>')+(picks.length?picks.map(function(g,i){return groupRow(g,"",'data-pick="'+i+'"')}).join(""):'<p class="notice">Отдельного крепежа в этом узле нет.</p>')}
- if(branch.child.length){var top=branch===root;return branch.child.map(function(b,i){return row(b.name,"",'data-node="'+b.id+'"',top?(ICONS[i]||"part"):"folder",sm(top?fmt(b.parts.length)+" поз.":b.child.length?units(b.child.length):fmt(b.parts.length)+" поз."),top?"sys":"fold")}).join("")}
+ if(branch.child.length){var top=branch===root;return branch.child.map(function(b,i){return row(b.name,"",'data-node="'+b.id+'"',top?((M.icons||ICONS)[i]||"part"):"folder",sm(top?fmt(b.parts.length)+" поз.":b.child.length?units(b.child.length):fmt(b.parts.length)+" поз."),top?"sys":"fold")}).join("")}
  var parts=branch.rows.filter(function(g){return !g.hw}),hw=branch.rows.filter(function(g){return g.hw});
  return (parts.length?bar("Детали"):"")+parts.map(function(g){return groupRow(g)}).join("")+(hw.length?bar("Крепёж",'<span class="m">'+fmt(hw.reduce(function(c,g){return c+g.nums.length},0))+' шт.</span>')+hw.map(function(g){return groupRow(g)}).join(""):"")}
 function oeCards(nums){var kind={kit:"Комплект",assembly:"Узел в сборе",direct:"Деталь",material:"Материал"},refs=uniq([].concat.apply([],nums.map(lnk)));

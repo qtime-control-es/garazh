@@ -1,0 +1,15 @@
+/* Из корня репозитория: node cars/trafic/tools/doors.cjs
+   двери: всё закреплённое двигается жёстко вместе с дверью; закрытие возвращает на место; упоры капота касаются шарниров */
+const http=require('http'),fs=require('fs'),path=require('path'),{chromium}=require('playwright');const srv=http.createServer((q,r)=>{let p=path.join(process.cwd(),q.url.split('?')[0]);fs.readFile(p,(e,b)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':({'.html':'text/html','.js':'text/javascript','.json':'application/json'})[path.extname(p)]||'application/octet-stream'});r.end(b)})});
+(async()=>{await new Promise(r=>srv.listen(0,r));const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']}),p=await b.newPage({viewport:{width:300,height:300}});
+await p.goto(`http://localhost:${srv.address().port}/index.html?car=trafic&lite=1`);await p.waitForFunction(()=>window.QD&&Object.keys(QD._D).length>6,null,{timeout:60000});
+const snap=()=>p.evaluate(()=>{const o={};__qt.fr.updateMatrixWorld(true);const inv=__qt.fr.matrixWorld.clone().invert();__qt.lr().forEach(e=>{o[e.g.name]={p:e.par||null,m:e.ms[0].matrixWorld.clone().premultiply(inv).elements.slice()}});return o});
+const a=await snap();await p.evaluate(()=>QD.all(true));await p.waitForFunction(()=>Object.values(QD._D).every(d=>d.t===1),null,{timeout:60000});const o=await snap();await p.evaluate(()=>QD.all(false));await p.waitForFunction(()=>Object.values(QD._D).every(d=>d.t===0),null,{timeout:60000});const z=await snap();
+const doors=await p.evaluate(()=>Object.keys(QD._D)),src=JSON.parse(fs.readFileSync('cars/trafic/src/navesnoe03/Doors.json')).groups,nm={cab_lev:'dver_kabiny_lev',cab_prav:'dver_kabiny_prav',rear_lev:'dver_zad_lev',rear_prav:'dver_zad_prav',slide_prav:'dver_sdvizhnaya_prav',kapot:'kapot',fuel:'luchok_baka'};
+const rot=m=>m.slice(0,11).map(x=>x),d=(x,y)=>Math.hypot(x[12]-y[12],x[13]-y[13],x[14]-y[14])*6225;let moved=0,err=0,still=0,bad=[];
+for(const g in src){const D=nm[g],ref=o[D].m,r0=a[D].m;for(let k of src[g].keys){k=k.replace(/^dver_pered_/,'dver_kabiny_');const d0=d(a[k].m,r0),d1=d(o[k].m,ref);moved++;if(Math.abs(d0-d1)>.5||d(a[k].m,o[k].m)<.5){err++;bad.push(k)}}}
+const inD=new Set(Object.values(src).flatMap(g=>g.keys.map(k=>k.replace(/^dver_pered_/,'dver_kabiny_'))));let w=[];for(const k in a)if(!inD.has(k)&&d(a[k].m,o[k].m)>.01)w.push(k);
+let ret=0;for(const k in a)ret=Math.max(ret,d(a[k].m,z[k].m));
+console.log('дверей',doors.length,'| деталей на дверях',moved,'| не следуют за дверью',err,bad.slice(0,6),'| двигаются кроме них',w,'| возврат на место, мм',ret.toFixed(4));
+console.log('шарнир–цилиндр капота, мм: закрыто',d(a.gas_ball_verh_lev.m,a.gas_cylinder_lev.m).toFixed(1),'открыто',d(o.gas_ball_verh_lev.m,o.gas_cylinder_lev.m).toFixed(1),'; шток–нижний шарнир',d(a.gas_ball_niz_lev.m,a.gas_rod_lev.m).toFixed(1),d(o.gas_ball_niz_lev.m,o.gas_rod_lev.m).toFixed(1));
+await b.close();srv.close();process.exit(err||ret>.01||w.some(k=>!/^gas_/.test(k))?1:0)})().catch(e=>{console.log('СБОЙ',e.message);process.exit(1)})
