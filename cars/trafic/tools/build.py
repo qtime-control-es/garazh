@@ -1,97 +1,65 @@
 #!/usr/bin/env python3
-"""Собирает cars/trafic из src/body02 в формате Master (одна деталь = один узел под корнем, имя узла = ключ).
+"""Собирает cars/trafic в формате Master. Кузов — одна деталь `kuzov` (решение владельца), один меш, один материал.
 Запуск из корня репозитория: python3 cars/trafic/tools/build.py"""
-import json,struct,re,collections,sys
+import json,struct,re,sys,os,subprocess,tempfile,shutil,hashlib
+import numpy as np
+sys.path.insert(0,os.path.dirname(__file__));import meshopt_enc as E
 R='cars/trafic/';SRC=R+'src/body02/'
-cat=json.load(open(SRC+'catalog.json',encoding='utf8'))
-def glb(f):
-  b=open(f,'rb').read();n=struct.unpack('<I',b[12:16])[0]
-  return json.loads(b[20:20+n]),b[20+n:]
-g,tail=glb(SRC+'QTime_Trafic_Body_meshopt.glb')
-N=g['nodes'];byname={x['name']:x for x in N}
+t=tempfile.mkdtemp()+'/';subprocess.run(['node',R+'tools/dump.mjs',SRC+'QTime_Trafic_Body_meshopt.glb',t,t],check=True)
+pos=np.fromfile(t+'pos.f32','<f4').reshape(-1,3);nor=np.fromfile(t+'nor.f32','<f4').reshape(-1,3);idx=np.fromfile(t+'idx.u32','<u4')
 
-# ---------- названия: сторона всегда в конце, как у Master ---------------
-def title(t):
-  for a,b in (('лев','слева'),('прав','справа')):
-    t=re.sub(r'\s*[,·]\s*'+a+r'(\.|ый|ая|ое)(?=\s|$)',' · '+b,t)
-  t=re.sub(r',\s*(слева|справа)$',r' · \1',t)
-  m=re.search(r' · (слева|справа) (№ \d+)$',t)
-  if m:t=t[:m.start()]+' '+m[2]+' · '+m[1]
-  return t.replace('борта · слева','борта · слева').strip()
-T={k:title(v['title']) for k,v in cat.items()}
-T['styk_boka_lev']='Стык наружных панелей борта · слева'
-T['ramka_sd']='Обвязка сдвижного проёма · справа'
-for s,w in (('lev','слева'),('prav','справа')):   # одинаковые названия разных диафрагм — различаем номером по ходу назад→вперёд
-  for i,p in enumerate(['m2457','m2161','m1302','m987','m420','325','544','1130','1339'],1):
-    k=f'porog_diafragma_{p}_{s}'; T[k]=T[k].replace(' · '+w,f' № {i} · {w}')
-
-# ---------- меню: ветки те же, что у Master ---------------
-K='Кузов и защита'
-def branch(k):
-  L=k.endswith('_lev') or '_lev_' in k; P=k.endswith('_prav') or '_prav_' in k
-  side='Левый борт и стойки' if L else 'Правый борт и стойки'
-  def m(r):return re.match(r,k)
-  if m('(bok_portala|opora_petli|zadniy_portal)'):return [K,'Боковины и стойки','Задний проём и усилители']
-  if m('(porog_zad$)'):return [K,'Пороги и проёмы','Задние двери']
-  if m('(ramka_sd|porog_sdvizhnoy|styk_sd_zad)'):return [K,'Пороги и проёмы','Сдвижная дверь']
-  if m('(ramka_pered|porog_kabiny|stupen_|torec_poroga|perehod_poroga|porog_diafragma_(325|544|1130|1339))'):return [K,'Пороги и проёмы','Дверь водителя' if L else 'Пассажирская дверь']
-  if m('(porog_|polka_poroga|zakat_poroga|hvost_poroga)'):return [K,'Пороги и проёмы','Грузовой порог слева' if L else 'Грузовой порог справа']
-  if m('(krysha|duga_kr|verh_stekla|riel_kr|kant_kr|ugolok_kr|opora_(lev|prav)_)'):return [K,'Крыша','Панель, стыки и усилители']
-  if m('(bokovina|styk_boka|karkas_vnutr|stoika_|usil_b)'):return [K,'Боковины и стойки',side]
-  if m('(arka_zad|kozhuh_kolesa)'):return [K,'Боковины и стойки','Задние колёсные арки']
-  if m('(pol_kab|pol_tonnel)'):return [K,'Пол и силовая конструкция','Пол кабины и тоннель']
-  if m('pol_'):return [K,'Пол и силовая конструкция','Пол грузового отсека']
-  if m('lonzheron'):return [K,'Пол и силовая конструкция','Лонжероны']
-  if m('poperechina_dna'):return [K,'Пол и силовая конструкция','Поперечины и консоли']
-  if m('(shit_pod_faroy|balka_opory_fary|krepl_fary)'):return [K,'Передняя часть','Панель и опоры '+('левой' if L else 'правой')+' фары']
-  if m('(arka_|chashka_|panel_kryla|opora_kryla)'):return [K,'Передняя часть','Крылья и передние арки']
-  if m('krepl_zamka'):return [K,'Передняя часть','Замок капота и трос']
-  if m('(shit_|poperechina_|opora_ramki|bok_schita)'):return [K,'Передняя часть','Щит передка и рамка']
-  sys.exit('нет ветки меню для '+k)
-order=[tuple(b[0]) for b in json.load(open('cars/master/menu.json',encoding='utf8'))['branches']]
-B=collections.OrderedDict()
-for k in cat:B.setdefault(tuple(branch(k)),[]).append(k)
-def rank(p):return order.index(p) if p in order else order.index((K,'Пороги и проёмы','Сдвижная дверь'))+.5
-num={k:v['num'] for k,v in cat.items()}
-menu={'note':'Дерево — как у Master; m — номер позиции → деталь 3D-модели',
- 'branches':[[list(p),[[T[k],0,[num[k]]] for k in B[p]]] for p in sorted(B,key=rank)],
- 'order':json.load(open('cars/master/menu.json',encoding='utf8'))['order'],'spec':{},'notes':{},
- 'ext':{str(num[k]):['',[]] for k in cat},'oe':[],'map':{str(num[k]):k for k in cat},
- 'extra':[[k,T[k],'Кузов и силовой каркас'] for k in cat]}
-
-# ---------- модель: QTime_Trafic → kuzov (якорь) + детали ---------------
-new=[{'name':'QTime_Trafic','children':[],'extras':{'mm_per_unit':6225,'variant':'X82 Van L2H1 2018'}}]
-def add(n):new.append(n);return len(new)-1
-def part(k,mesh,ex,tr=None,sc=None):
-  c={'name':k+'__0','mesh':mesh}
-  if sc:c['scale']=sc
-  p={'name':k,'children':[add(c)],'extras':ex}
-  if tr:p['translation']=tr
-  new[0]['children'].append(add(p))
-# «kuzov» обязателен для общего кода (двери, рентген, «Снять кузов»). Это крошечная точка внутри поперечины пола, на глаз не видна.
-part('kuzov',byname['krepl_zamka_kapota_a']['mesh'],{'key':'kuzov','category':'Кузов','anchor':1},byname['poperechina_dna_06_a'].get('translation'),[.001]*3)
-for k,v in cat.items():
-  n=byname[k+'_a']
-  assert 'mesh' in n and not n.get('children') and not n.get('rotation') and not n.get('scale'),k
-  part(k,n['mesh'],{'key':k,'category':v['category'],'parent':'kuzov'},n.get('translation'))
-g['nodes']=new;g['scenes']=[{'name':'Scene','nodes':[0]}]  # имя сцены не должно совпадать с корнем: загрузчик переименует корень в QTime_Trafic_1;g['scene']=0
-j=json.dumps(g,ensure_ascii=False,separators=(',',':')).encode();j+=b' '*(-len(j)%4)
+# ---------- геометрия: позиции int16, нормали int8 (как у Master) ---------------
+c=(pos.min(0)+pos.max(0))/2;sc=float(np.abs(pos-c).max())
+q=np.round((pos-c)/sc*32767).astype('<i2');nn=nor/np.maximum(np.linalg.norm(nor,axis=1,keepdims=True),1e-9);m8=np.round(nn*127).astype('i1')
+key=np.hstack([q,m8.astype('<i2')]);u,first,inv=np.unique(key,axis=0,return_index=True,return_inverse=True)
+o=np.argsort(first);rank=np.empty_like(o);rank[o]=np.arange(len(o));keep=first[o];idx=rank[inv.reshape(-1)][idx].astype('<u4')
+tri=idx.reshape(-1,3);tri=tri[(tri[:,0]!=tri[:,1])&(tri[:,1]!=tri[:,2])&(tri[:,0]!=tri[:,2])];idx=tri.reshape(-1);q=q[keep];m8=m8[keep];nv=len(q)
+P=np.zeros((nv,4),'<i2');P[:,:3]=q;M=np.zeros((nv,4),'i1');M[:,:3]=m8
+raw=[(P.view('u1').reshape(nv,8),8,'ATTRIBUTES',34962),(M.view('u1').reshape(nv,4),4,'ATTRIBUTES',34962),(idx,4,'INDICES',34963)]
+bin_=bytearray();views=[];off=0
+for a,st,mode,tg in raw:
+  e=E.indices(a) if mode=='INDICES' else E.vertices(a);n=len(a);bl=n*st
+  while len(bin_)%4:bin_.append(0)
+  v={'buffer':1,'byteOffset':off,'byteLength':bl,'target':tg,'extensions':{'EXT_meshopt_compression':{'buffer':0,'byteOffset':len(bin_),'byteLength':len(e),'byteStride':st,'count':n,'mode':mode}}}
+  if mode!='INDICES':v['byteStride']=st
+  views.append(v);bin_+=e;off+=bl
+while len(bin_)%4:bin_.append(0)
+X=['EXT_meshopt_compression','KHR_mesh_quantization']
+g={'asset':{'version':'2.0','generator':'QTime Trafic build.py'},'extensionsUsed':X,'extensionsRequired':X,
+ 'buffers':[{'byteLength':len(bin_)},{'byteLength':off,'extensions':{'EXT_meshopt_compression':{'fallback':True}}}],'bufferViews':views,
+ 'accessors':[{'bufferView':0,'componentType':5122,'normalized':True,'count':nv,'type':'VEC3','min':[int(x) for x in q.min(0)],'max':[int(x) for x in q.max(0)]},
+  {'bufferView':1,'componentType':5120,'normalized':True,'count':nv,'type':'VEC3'},{'bufferView':2,'componentType':5125,'count':len(idx),'type':'SCALAR'}],
+ 'materials':[{'name': 'biw_paint', 'pbrMetallicRoughness': {'baseColorFactor': [0.846873, 0.871367, 0.879622, 1], 'roughnessFactor': 0.37, 'metallicFactor': 0.2}}],  # краска кузова — та же, что у Master
+ 'meshes':[{'name':'kuzov','primitives':[{'attributes':{'POSITION':0,'NORMAL':1},'indices':2,'material':0}]}],
+ 'nodes':[{'name':'QTime_Trafic','children':[1],'extras':{'mm_per_unit':6225,'variant':'X82 Van L2H1 2018'}},{'name':'kuzov','children':[2]},
+  {'name':'kuzov__0','mesh':0,'translation':[float(x) for x in c],'scale':[sc]*3}],
+ 'scenes':[{'name':'Scene','nodes':[0]}],'scene':0}   # имя сцены не должно совпадать с корнем
+j=json.dumps(g,ensure_ascii=False,separators=(',',':')).encode();j+=b' '*(-len(j)%4);tail=struct.pack('<II',len(bin_),0x004E4942)+bin_
 open(R+'full.glb','wb').write(struct.pack('<III',0x46546C67,2,20+len(j)+len(tail))+struct.pack('<II',len(j),0x4E4F534A)+j+tail)
+shutil.copy(R+'full.glb',R+'lite.glb')  # пока модель лёгкая, телефон получает ту же
+LEN=round(float(np.ptp(pos[:,0]))*6225)
 
-import shutil;shutil.copy(R+'full.glb',R+'lite.glb')  # пока модель лёгкая (338 тыс. треугольников), телефон получает ту же
-
+# ---------- меню и коды: как у Master ---------------
 def dump(f,o):json.dump(o,open(R+f,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
-dump('menu.json',menu)
+mm=json.load(open('cars/master/menu.json',encoding='utf8'));mp=json.load(open('cars/master/parts.json',encoding='utf8'))
+dump('menu.json',{'note':'Дерево — как у Master; m — номер позиции → деталь 3D-модели','branches':[[['Кузов и защита','Кузов в сборе'],[['Кузов (каркас в сборе)',0,[20000]]]]],
+ 'order':mm['order'],'spec':{},'notes':{},'ext':{'20000':['Кузов',[]]},'oe':[],'map':{'20000':'kuzov'},'extra':[['kuzov','Кузов','Кузов и силовой каркас']]})
 dump('catalog.json',{'updated':'2026-12-31','note':'Номера Renault для Trafic X82 ещё не подобраны (кузов — по VIN).','items':[]})
-mp=json.load(open('cars/master/parts.json',encoding='utf8'))
 dump('parts.json',{'schema':'qtime-parts/1','updated':'2026-12-31','rules':mp['rules'],'models':{'trafic':'Renault Trafic III X82 2018, L2H1, фургон'},'nodes':mp['nodes'],
- 'parts':[{'code':k,'ru':T[k],'es':'','node':'kuzov','models':['trafic'],'catalog':[]} for k in cat]})
-TT=dict(T,kuzov='Кузов')
+ 'parts':[dict(x,models=['trafic']) for x in mp['parts'] if x['code']=='kuzov']})
+TT={'kuzov':'Кузов'}
 s=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
-open(R+'chassis.js','w',encoding='utf8').write('/* Trafic: названия и подсказки деталей. Создано tools/build.py */\nwindow.QCH='+s({'t':TT,'s':{},'g':{},'h':{k:'Кузов · '+(cat[k]['category'] if k in cat else 'в сборе')+'. Форма показана для наглядности.' for k in TT}})+';\n')
+open(R+'chassis.js','w',encoding='utf8').write('/* Trafic: названия и подсказки деталей. Создано tools/build.py */\nwindow.QCH='+s({'t':TT,'s':{},'g':{},'h':{'kuzov':'Кузов в сборе. Форма показана для наглядности.'}})+';\n')
 
 # ---------- системы: те же 16 ключей и порядок, что у Master ---------------
 Y=[('kuzov','Кузов и силовой каркас','Сварной кузов L2H1: боковины, стойки, крыша, пол, пороги, передок и задний проём.',['Боковины','Стойки A, B, C, D','Крыша','Пол','Пороги','Лонжероны и поперечины','Передок и задний проём']),
 ('dveri','Двери, стёкла и обшивки','',[]),('naruzhnoe','Наружное навесное','',[]),('podveska','Передняя и задняя подвески','',[]),('rul_tormoza','Рулевое управление и тормоза','',[]),('kolesa','Колёса, диски, резина и запаска','',[]),('salon','Салон и грузовой отсек','',[]),('dvigatel','Двигатель','',[]),('kpp','Трансмиссия','',[]),('ohlazhdenie','Охлаждение','',[]),('toplivo','Топливная система','',[]),('vpusk','Впуск и выхлоп','',[]),('elektrika','Электрооборудование','',[]),('kondicioner','Кондиционер и отопление','',[]),('mehanizmy','Внутренние механизмы','',[]),('dnishe','Днище и защита','',[])]
 open(R+'systems.js','w',encoding='utf8').write('/* Trafic: 16 систем (ключи и порядок как у Master). Создано tools/build.py */\nwindow.QSY='+s({'list':[{'k':a,'t':b,'d':c or 'Детали этой системы ещё не добавлены.','c':d,'r':None} for a,b,c,d in Y],'s':dict({k:0 for k in TT}),'u':{'kuzov':'Кузов'},'t':{},'h':{}})+';\n')
-print('готово: деталей',len(cat),'веток',len(menu['branches']))
+
+# ---------- версии файлов: меняются сами, чтобы телефон не показывал старое из памяти ---------------
+h=lambda *f:hashlib.sha1(b''.join(open(R+x,'rb').read() for x in f)).hexdigest()[:8]
+j=open(R+'car.js',encoding='utf8').read();D=h('menu.json','parts.json','catalog.json','chassis.js','systems.js')
+j=re.sub(r'length:\d+',f'length:{LEN}',j);j=re.sub(r'v:"\w+"\}','v:"'+h('full.glb')+'"}',j);j=re.sub(r'\?v=\w+','?v='+D,j);open(R+'car.js','w',encoding='utf8').write(j)
+b=open('boot.js',encoding='utf8').read();open('boot.js','w',encoding='utf8').write(re.sub(r'trafic:"\w+"','trafic:"'+h('car.js')+'"',b))
+cj=open('cars.json',encoding='utf8').read();i=cj.index('"trafic"');cj=cj[:i]+re.sub(r'"parts": \d+','"parts": 1',cj[i:],count=1);open('cars.json','w',encoding='utf8').write(cj)
+print(f'готово: кузов одной деталью, {len(idx)//3} треугольников, {nv} вершин, {os.path.getsize(R+"full.glb")/1e6:.2f} МБ, длина {LEN} мм')

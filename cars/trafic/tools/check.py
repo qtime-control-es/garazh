@@ -10,6 +10,7 @@ b=open(D+'full.glb','rb').read();n=struct.unpack('<I',b[12:16])[0];g=json.loads(
 names=[g['nodes'][c]['name'] for c in r['children']];S=set(names);tech={g['nodes'][c]['name'] for c in r['children'] if g['nodes'][c].get('extras',{}).get('anchor')}
 m=json.load(open(D+'menu.json'));nums=[x for br in m['branches'] for row in br[1] for x in row[2]]
 real=S-tech
+ok('кузов — один меш kuzov__0',[g['nodes'][k]['name'] for x in r['children'] if g['nodes'][x]['name']=='kuzov' for k in g['nodes'][x]['children']]==['kuzov__0'])
 ok('имя сцены не совпадает с корнем',g['scenes'][0].get('name')!=r['name'])
 ok('имена деталей в модели не повторяются',len(S)==len(names),len(names))
 ok('узел kuzov есть и стоит первым',names[0]=='kuzov')
@@ -61,7 +62,7 @@ try:
     ok('поиск находит каждую деталь',not miss,f'{len(T)-len(miss)} из {len(T)} {miss[:4]}')
     pg.fill('#qnav input','')
    pg.wait_for_timeout(500)
-   for _ in range(2):pg.query_selector_all('#qnav .list .row')[0].click();pg.wait_for_timeout(900)
+   for _ in range(2 if len(m['branches'])>1 else 1):pg.query_selector_all('#qnav .list .row')[0].click();pg.wait_for_timeout(900)
    pg.screenshot(path=f'{OUT}/{ID}_{tag}_3.png')
    pg.query_selector_all('#qnav .list .row')[0].click();pg.wait_for_timeout(1500);pg.screenshot(path=f'{OUT}/{ID}_{tag}_4.png')
    pg.goto(f'http://localhost:8124/index.html?car={ID}&t=2');pg.wait_for_function('window.__qt&&__qt.pl().length>0&&!document.getElementById("load")',timeout=240000);pg.wait_for_timeout(2500)

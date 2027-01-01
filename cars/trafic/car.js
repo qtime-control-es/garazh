@@ -1,12 +1,12 @@
 /* Renault Trafic III X82 L2H1 (2018), фургон: настройки машины для общего гаража. Модель в работе. */
-window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=1",
+window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=d5cd805d",
  name:"Renault Trafic III",short:"Renault Trafic",years:"2018",config:"L2H1 · фургон",title:"Разлёт Trafic",h1:"Trafic: разлёт на детали",
  sub:"Кузов. Крутите пальцем, нажмите на деталь.",
  root:"QTime_Trafic",
  /* length — фактическая длина модели в мм (по ней perf.js считает масштаб). Сейчас только кузов: 4931. С бамперами станет 5399. */
  length:4931,
- models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"2"},
- parts:"cars/trafic/parts.json?v=1",catalog:"cars/trafic/catalog.json?v=1",
+ models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"332ec966"},
+ parts:"cars/trafic/parts.json?v=d5cd805d",catalog:"cars/trafic/catalog.json?v=d5cd805d",
  order:{head:"Renault Trafic III X82 (2018), L2H1, фургон",share:"Запчасти Trafic"},
  unitX:{},alias:{},shop:"Renault Trafic",shopName:"Renault Trafic X82",vehicle:"Trafic",
  bodyX:/^$/,inner:/^$/,
@@ -19,4 +19,4 @@ window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=1",
   dver_zad_lev:{type:"rear",side:-1,ang:105},dver_zad_prav:{type:"rear",side:1,ang:105},kapot:{type:"hood",ang:52}},
  names:{},hints:{}
 };
-document.write('<script src="cars/trafic/chassis.js?v=1"><\/script><script src="cars/trafic/systems.js?v=1"><\/script>');
+document.write('<script src="cars/trafic/chassis.js?v=d5cd805d"><\/script><script src="cars/trafic/systems.js?v=d5cd805d"><\/script>');
