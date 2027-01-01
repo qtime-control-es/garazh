@@ -11,6 +11,18 @@
    "parts": 4291,
    "model": "Renault Master",
    "config": "L3H2 · 2.3 dCi M9T"
+  },
+  {
+   "id": "trafic",
+   "name": "Renault Trafic",
+   "gen": "2018 · L2H1, фургон",
+   "years": "2018",
+   "engine": "",
+   "gearbox": "",
+   "preview": "cars/trafic/preview.jpg",
+   "parts": 214,
+   "model": "Renault Trafic",
+   "config": "L2H1 · фургон"
   }
  ]
 }
