@@ -1,20 +1,20 @@
-/* Renault Trafic III X82 L2H1 (2018), фургон: настройки машины для общего гаража. Готовы кузов, навесное, салон, ходовая и двигатель; коробка — в работе. */
-window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=22651af5",
+/* Renault Trafic III X82 L2H1 (2018), фургон: настройки машины для общего гаража. Готовы кузов, навесное, салон, ходовая, двигатель и коробка передач. */
+window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=b4833de7",
  name:"Renault Trafic III",short:"Renault Trafic",years:"2018",config:"L2H1 · 1.6 dCi",title:"Разлёт Trafic",h1:"Trafic: разлёт на детали",
- sub:"Кузов, двери, капот, стёкла, оптика, бамперы, подвеска, тормоза, рулевое, приводы, двигатель, сиденья и панель. Крутите пальцем, нажмите на деталь.",
+ sub:"Кузов, двери, капот, стёкла, оптика, бамперы, подвеска, тормоза, рулевое, приводы, двигатель, коробка передач, сиденья и панель. Крутите пальцем, нажмите на деталь.",
  root:"QTime_Trafic",
  /* длина модели с бамперами, мм (масштаб) */
  length:5399,
  phoneLite:true, /* телефону — lite.glb (loader.js) */
- models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"f6d74f6c"},
- parts:"cars/trafic/parts.json?v=22651af5",catalog:"cars/trafic/catalog.json?v=22651af5",
+ models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"90b059da"},
+ parts:"cars/trafic/parts.json?v=b4833de7",catalog:"cars/trafic/catalog.json?v=b4833de7",
  order:{head:"Renault Trafic III X82 (2018), 1.6 dCi 125 (92 кВт, 1598 см³), L2H1, фургон",share:"Запчасти Trafic"},
  unitX:{},alias:{},shop:"Renault Trafic",shopName:"Renault Trafic 2018 1.6 dCi",vehicle:"Trafic",
- /* поднимается вместе с кузовом: всё, что на нём закреплено; на земле остаются колёса, подвеска, тормоза колёс, приводы, рулевая рейка и двигатель с насосом ГУР */
- bodyX:/^(lobovoe|zhabo|rama_trapecii|zamok_kapota|oboyma_fonarya|ptf_|nakladka_zad|panel_otsek|osnovanie_|rul_obod|torpedo_osnova|peregorodka|int_|belt_|cabfloor_|ped_|x82_load_|brk_)/,
+ /* поднимается вместе с кузовом: всё, что на нём закреплено; на земле остаются колёса, подвеска, тормоза колёс, приводы, рулевая рейка, двигатель с насосом ГУР и коробка; от тросов и трубки сцепления — часть в салоне и щите */
+ bodyX:/^(lobovoe|zhabo|rama_trapecii|zamok_kapota|oboyma_fonarya|ptf_|nakladka_zad|panel_otsek|osnovanie_|rul_obod|torpedo_osnova|peregorodka|int_|belt_|cabfloor_|ped_|x82_load_|brk_|pt_(base|bushing|cabinner|ferrule[01]$|incab|grommet|clconn|cllock))/,
  /* закрыто корпусами целиком: в собранном виде не рисуется, видно в рентгене, в разборе и при выборе */
  nor16:true,
- inner:/^(eb_(piston|pin\d|snap|ring\d|con\d|cap\d|bronze|rodbolt|shell|crank|main_|jet|banjo|pump|vane|suction|strainer|mesh|baf)|eh_(valve|seat|guide|seal_|spring|ret_|key|hydro|rocker|spindle|roller|bbolt|bcap|cam_|plug_|gear|bolt_|mem)|eg_(?!front|casebolt|rtv|seal)|et_[lh]p_(axle|bush|ring|seal|rotor|impeller|screw)|[lh]p_(hot|cold)_|ef_(detail_|dieselplunger|dieselshaft|vacuumrotor|vacuumshaft|butter)|et_egr_(core|disk|shaft|bypass_gate|bypass_dia)|et_duct_act\d(mem|spring)|ea_alt_(shaft|coil|brg|rect|field|diode|slip|brush)|ea_altb|ea_ac_(rot|cylinder|piston)|ea_starter_(coil|rotor|bendix|spool|comm|brush|hldr)|ea_st_|ea_oil_(element|cage|plate|gasket)|ea_(impeller|wpaxis|wpseal)|pf_fly_(friction|bearing|lock|spring|glide|stop|center)|br_(rolling_|ring2_)|sharik_podv|separator_podv|brk_(abs_solenoid|abs_bore|gtz_spring|vut_return|liquid)|x82_(strut_ball|piston_)|cv_(ball|cage|star|circlip|roller|race|tripod)|br_(shariki|separator|porshen|manzheta)|steer_(piston|bush)|susp_(porshen|oporn_shariki)|rs_amort_(cilindr|por_|napr)|brk_(dia|boost_valve|piston|seal))/,
+ inner:/^(eb_(piston|pin\d|snap|ring\d|con\d|cap\d|bronze|rodbolt|shell|crank|main_|jet|banjo|pump|vane|suction|strainer|mesh|baf)|eh_(valve|seat|guide|seal_|spring|ret_|key|hydro|rocker|spindle|roller|bbolt|bcap|cam_|plug_|gear|bolt_|mem)|eg_(?!front|casebolt|rtv|seal)|et_[lh]p_(axle|bush|ring|seal|rotor|impeller|screw)|[lh]p_(hot|cold)_|ef_(detail_|dieselplunger|dieselshaft|vacuumrotor|vacuumshaft|butter)|et_egr_(core|disk|shaft|bypass_gate|bypass_dia)|et_duct_act\d(mem|spring)|ea_alt_(shaft|coil|brg|rect|field|diode|slip|brush)|ea_altb|ea_ac_(rot|cylinder|piston)|ea_starter_(coil|rotor|bendix|spool|comm|brush|hldr)|ea_st_|ea_oil_(element|cage|plate|gasket)|ea_(impeller|wpaxis|wpseal)|pf_(fly|cl|csc)_|pg_|pd_|pc_(iseal|shim|loc)|ps_(fork|pad|shaft|bush|lug|det|spr|finger)|br_(rolling_|ring2_)|sharik_podv|separator_podv|brk_(abs_solenoid|abs_bore|gtz_spring|vut_return|liquid)|x82_(strut_ball|piston_)|cv_(ball|cage|star|circlip|roller|race|tripod)|br_(shariki|separator|porshen|manzheta)|steer_(piston|bush)|susp_(porshen|oporn_shariki)|rs_amort_(cilindr|por_|napr)|brk_(dia|boost_valve|piston|seal))/,
  /* двери: оси петель, отвод и ход — мм в координатах модели (1 единица = 6225 мм), из комплекта навесного; траектория — для осмотра */
  doors:{
   dver_kabiny_lev:{type:"cab",side:-1,ang:55,mm:6225,pin:[1520,0,-962],gap:[-7,0,-8]},
@@ -29,6 +29,24 @@ window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=22651af5",
  crank:{re:/^(eb_(crank|piston\d|pin\d|snap[pm]\d|ring\d_\d|con\d|cap\d|bronze\d|rodbolt[pm]\d|shell[pm]\d)|pf_fly.*|eg_spacer|ea_(hub|damper|crankwheel|crankwasher|crankbolt))$/,
   min:103,mm:6225,axis:[1990,490],rod:127.2,speed:0.12,
   thr:function(k){return !/^eb_(?!crank)/.test(k)?0:/[14]$/.test(k)?39.75:-39.75},swing:function(k){return /^eb_(con|cap|bronze|rodbolt|shell)/.test(k)}},
+ /* коробка PF6: оси валов (мм) и числа зубьев — из файла коробки; приводы стоят на оси дифференциала и крутятся с ним */
+ drive:(function(){
+var W={1:-11/46,2:-19/40,3:-31/40,4:-45/40,5:-45/31,6:-51/28,R:19/40*27/47,N:0},G=['1','2','3','4','5','6','R','N'],z=[0,0,1],
+ AX={input:[[1990,490,0],z],A:[[1870.15258199,483.95050442,0],z],B:[[1937.01090726,382.33312464,0],z],diff:[[1766.5,342.95,0],z]};
+function entry(k){var m;
+ if(/^(pf_fly_|pf_cl_|pf_csc_race_inner$|pg_(input|dist1[3-9]$|bearing0\d_cone$))/.test(k))return ['input','input'];
+ if(/^pf_csc_ball/.test(k))return ['input','release'];
+ if(m=k.match(/^pg_bearing(\d)\d_(cone|roll|cage)/))return m[1]==='0'?['input','cageIn']:[m[1]==='1'?'A':'B',m[2]==='cone'?'output':'cageOut'];
+ if(k==='pg_revdriver')return ['A','2'];
+ if(m=k.match(/^pg_(wheel|needlecage|needle)(\d)/))return [/[340]/.test(m[2])?'B':'A',(m[1]==='wheel'?'':'needle')+(m[2]==='0'?'R':m[2])];
+ if(m=k.match(/^pg_liner(\d)$/))return [/[340]/.test(m[1])?'B':'A','output'];
+ if(/^(pg_(sec1|sync(12|56)_.*|dist[0-6])|pd_pinion_0)$/.test(k))return ['A','output'];
+ if(/^(pg_(sec2|sync(34|R)_.*|dist([789]|1[0-2]))|pd_pinion_1)$/.test(k))return ['B','output'];
+ if(/^pd_[lr]_(roll|cage)/.test(k))return ['diff','cageDiff'];if(/^pd_[lr]_(outer|seal|spring)$/.test(k))return;
+ if(/^pd_/.test(k)||/^cv_(?!carrier|fastener|bearing)/.test(k))return ['diff','drive']}
+return {W:W,G:G,AX:AX,entry:entry,mm:6225,min:500,show:"pg_input",focusSkip:/^cv_/,
+ speeds:function(gear){var o=W[gear],d=gear==='N'?0:-o*16/67,r={input:1,release:.45,cageIn:.41,output:o,cageOut:o*.41,drive:d,cageDiff:d*.41};
+  G.slice(0,7).forEach(function(i){r[i]=W[i];r['needle'+i]=(o+W[i])/2});return r}}})(),
  names:{},hints:{}
 };
-document.write('<script src="cars/trafic/chassis.js?v=22651af5"><\/script><script src="cars/trafic/systems.js?v=22651af5"><\/script>');
+document.write('<script src="cars/trafic/chassis.js?v=b4833de7"><\/script><script src="cars/trafic/systems.js?v=b4833de7"><\/script>');
