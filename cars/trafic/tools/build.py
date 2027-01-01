@@ -25,11 +25,13 @@ for a,st,mode,tg in raw:
   views.append(v);bin_+=e;off+=bl
 while len(bin_)%4:bin_.append(0)
 X=['EXT_meshopt_compression','KHR_mesh_quantization']
-g={'asset':{'version':'2.0','generator':'QTime Trafic build.py'},'extensionsUsed':X,'extensionsRequired':X,
+GREY=[round(((x/255+.055)/1.055)**2.4,4) for x in (0x3d,0x3f,0x44)]
+g={'asset':{'version':'2.0','generator':'QTime Trafic build.py'},'extensionsUsed':X+['KHR_materials_clearcoat'],'extensionsRequired':X,
  'buffers':[{'byteLength':len(bin_)},{'byteLength':off,'extensions':{'EXT_meshopt_compression':{'fallback':True}}}],'bufferViews':views,
  'accessors':[{'bufferView':0,'componentType':5122,'normalized':True,'count':nv,'type':'VEC3','min':[int(x) for x in q.min(0)],'max':[int(x) for x in q.max(0)]},
   {'bufferView':1,'componentType':5120,'normalized':True,'count':nv,'type':'VEC3'},{'bufferView':2,'componentType':5125,'count':len(idx),'type':'SCALAR'}],
- 'materials':[{'name': 'biw_paint', 'pbrMetallicRoughness': {'baseColorFactor': [0.846873, 0.871367, 0.879622, 1], 'roughnessFactor': 0.37, 'metallicFactor': 0.2}}],  # краска кузова — та же, что у Master
+ # серый металлик по фото-эталону QTime Control (trafic-grey-hero). Имя НЕ paint/biw_paint: такие app.js перекрашивает в белый
+ 'materials':[{'name':'paint_grey','pbrMetallicRoughness':{'baseColorFactor':GREY+[1],'metallicFactor':.35,'roughnessFactor':.38},'extensions':{'KHR_materials_clearcoat':{'clearcoatFactor':.8,'clearcoatRoughnessFactor':.12}}}],
  'meshes':[{'name':'kuzov','primitives':[{'attributes':{'POSITION':0,'NORMAL':1},'indices':2,'material':0}]}],
  'nodes':[{'name':'QTime_Trafic','children':[1],'extras':{'mm_per_unit':6225,'variant':'X82 Van L2H1 2018'}},{'name':'kuzov','children':[2]},
   {'name':'kuzov__0','mesh':0,'translation':[float(x) for x in c],'scale':[sc]*3}],

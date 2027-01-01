@@ -1,14 +1,14 @@
 /* Renault Trafic III X82 L2H1 (2018), фургон: настройки машины для общего гаража. Модель в работе. */
 window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=d5cd805d",
- name:"Renault Trafic III",short:"Renault Trafic",years:"2018",config:"L2H1 · фургон",title:"Разлёт Trafic",h1:"Trafic: разлёт на детали",
+ name:"Renault Trafic III",short:"Renault Trafic",years:"2018",config:"L2H1 · 1.6 dCi",title:"Разлёт Trafic",h1:"Trafic: разлёт на детали",
  sub:"Кузов. Крутите пальцем, нажмите на деталь.",
  root:"QTime_Trafic",
  /* length — фактическая длина модели в мм (по ней perf.js считает масштаб). Сейчас только кузов: 4931. С бамперами станет 5399. */
  length:4931,
- models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"332ec966"},
+ models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"d102f814"},
  parts:"cars/trafic/parts.json?v=d5cd805d",catalog:"cars/trafic/catalog.json?v=d5cd805d",
- order:{head:"Renault Trafic III X82 (2018), L2H1, фургон",share:"Запчасти Trafic"},
- unitX:{},alias:{},shop:"Renault Trafic",shopName:"Renault Trafic X82",vehicle:"Trafic",
+ order:{head:"Renault Trafic III X82 (2018), 1.6 dCi 125 (92 кВт, 1598 см³), L2H1, фургон",share:"Запчасти Trafic"},
+ unitX:{},alias:{},shop:"Renault Trafic",shopName:"Renault Trafic 2018 1.6 dCi",vehicle:"Trafic",
  bodyX:/^$/,inner:/^$/,
  /* ключи дверей — как у Master; сработают, когда появятся сами двери.
     Для передних дверей добавить mm, hx, hz по реальным петлям. Здесь mm — масштаб модели (1 единица = 6225 мм), а НЕ length:

@@ -17,12 +17,12 @@
    "name": "Renault Trafic",
    "gen": "2018 · L2H1, фургон",
    "years": "2018",
-   "engine": "",
+   "engine": "1.6 dCi R9M, 92 кВт",
    "gearbox": "",
    "preview": "cars/trafic/preview.jpg",
    "parts": 1,
    "model": "Renault Trafic",
-   "config": "L2H1 · фургон"
+   "config": "L2H1 · 1.6 dCi"
   }
  ]
 }

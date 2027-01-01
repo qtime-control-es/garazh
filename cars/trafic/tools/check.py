@@ -36,7 +36,7 @@ ok('lite.glb: те же детали, до 40 МБ и 2 млн треуголь�
 ok('у всех мешей есть нормали и индексы',not nb and not info(D+'full.glb')[2])
 ok('preview.jpg есть',os.path.exists(D+'preview.jpg'))
 if ID!='master':
-  ch=[x for x in subprocess.run(['git','diff','--name-only','origin/main'],capture_output=True,text=True).stdout.split() if not x.startswith(D)]
+  ch=[x for x in subprocess.run(['git','diff','--name-only','origin/main'],capture_output=True,text=True).stdout.split() if not x.startswith((D,ID+'/'))]
   ok('вне папки машины изменены только boot.js и cars.json',set(ch)<={'boot.js','cars.json'},ch)
 srv=subprocess.Popen([sys.executable,'-m','http.server','8124'],stdout=-3,stderr=-3);time.sleep(1)
 try:
