@@ -141,9 +141,9 @@ const spin=new THREE.Group();holo.add(spin);
 if(ID!=='master')UN.forEach(u=>{u.i=[u.i[0].split(' · ')[0]+' — образец Master','Узлы этой машины — в гараже',''];});
 const ld=new GLTFLoader();ld.setMeshoptDecoder(MeshoptDecoder);
 function build(gltf){const root=new THREE.Group(),src=gltf.scene;src.updateMatrixWorld(true);const box=new THREE.Box3().setFromObject(src),c=box.getCenter(new THREE.Vector3()),sz=box.getSize(new THREE.Vector3()),s=1.5/Math.max(sz.x,sz.y,sz.z);
- const pos=[];src.traverse(o=>{if(!o.isMesh)return;const m=new THREE.Mesh(o.geometry,fill);m.matrixAutoUpdate=false;m.matrix.copy(o.matrixWorld);m.renderOrder=2;root.add(m);
-  const e=new THREE.EdgesGeometry(o.geometry,42).applyMatrix4(o.matrixWorld);const a=e.attributes.position.array;for(let i=0;i<a.length;i++)pos.push(a[i]);e.dispose()});
- const lg=new THREE.BufferGeometry();lg.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));const lh=new THREE.LineSegments(lg,lnH);lh.renderOrder=3;root.add(lh);const lv=new THREE.LineSegments(lg,lnV);lv.renderOrder=4;root.add(lv);
+ /* контуры деталей посчитаны заранее и лежат в файле узла (линии) — при смене узла телефон ничего не считает */
+ src.traverse(o=>{const M=o.matrixWorld;if(o.isMesh){const m=new THREE.Mesh(o.geometry,fill);m.matrixAutoUpdate=false;m.matrix.copy(M);m.renderOrder=2;root.add(m)}
+  else if(o.isLineSegments){const lh=new THREE.LineSegments(o.geometry,lnH);lh.matrixAutoUpdate=false;lh.matrix.copy(M);lh.renderOrder=3;root.add(lh);const lv=new THREE.LineSegments(o.geometry,lnV);lv.matrixAutoUpdate=false;lv.matrix.copy(M);lv.renderOrder=4;root.add(lv)}});
  const w=new THREE.Group();root.position.copy(c).multiplyScalar(-1);w.add(root);w.scale.setScalar(s);w.position.y=sz.y*s/2+.02;return w}
 const U=[];let cur=-1,tSw=0;
 async function loadU(i){if(U[i])return U[i];return U[i]=build(await ld.loadAsync(SP+UN[i].f))}
@@ -164,11 +164,14 @@ addEventListener('resize',size);size();
 /* iPhone при запуске с иконки может сначала дать неверный размер экрана — перепроверяем, иначе картинка мыльная */
 setInterval(()=>{const w=VW(),h=VH();if(Math.abs(cv.width-Math.round(w*DPR))>2||Math.abs(cv.height-Math.round(h*DPR))>2){size();stars()}},500);
 /* ---------- цикл ---------- */
-let lastDraw=0;
-let fr=0;function frame(now){if(PHONE&&(fr++&1)){raf=requestAnimationFrame(frame);return}const t=(now-T0)/1000,el=now-T0;if(!closing&&(el>=MIN&&ready))return close();const p=prog,pc=Math.round(p*100);
+let pi=-1;
+function frame(now){const t=(now-T0)/1000,el=now-T0;if(!closing&&(el>=MIN&&ready))return close();const p=prog,pc=Math.round(p*100);
  sg.clearRect(0,0,sc.width,sc.height);for(const s of S){sg.fillStyle=`rgba(200,225,255,${.35+.35*Math.sin(t*1.3+s[3])})`;sg.fillRect(s[0],s[1],s[2],s[2])}
- if(now-lastDraw>(PHONE?125:66)){lastDraw=now;for(const P of panels){P.draw(P.g,P,t,p,pc,cur>=0?UN[cur]:null);P.tex.needsUpdate=true}}
- if(cur>=0){spin.rotation.y=t*.45;const nx=(cur+1)%3;if(now-tSw>5000&&(ready||!PHONE))want(nx);if(now-tSw>8000&&U[nx]){const old=cur;show(nx);free(old)}const k=Math.min(1,(now-tSw)/600);fill.uniforms.o.value=k;lnV.opacity=.8*k;lnH.opacity=.07*k}
+ /* экраны обновляем по одному за кадр — без рывков от перерисовки всех сразу */
+ {const P=panels[pi=(pi+1)%panels.length];P.draw(P.g,P,t,p,pc,cur>=0?UN[cur]:null);P.tex.needsUpdate=true}
+ if(cur>=0){spin.rotation.y=t*.45;const nx=(cur+1)%3;if(now-tSw>3000&&(ready||!PHONE))want(nx);if(now-tSw>8700&&U[nx]){const old=cur;show(nx);free(old)}
+  /* плавно: проявление 0,9 с, перед сменой — угасание 0,7 с */
+  const a=(now-tSw)/900,b=U[nx]?(8700-(now-tSw))/700:1;let k=Math.max(0,Math.min(1,a,b));k=k*k*(3-2*k);fill.uniforms.o.value=k;lnV.opacity=.62*k;lnH.opacity=.035*k}
  holo.children.forEach((m,i)=>{if(m.isMesh)m.rotation.z=t*(i%2?.3:-.2)});
  R.render(scene,cam);
  const left=Math.max(0,Math.ceil((MIN-el)/1000));$('qs-fp').textContent=!ready?`ЗАГРУЗКА МОДЕЛИ · ${pc}%`:`МОДЕЛЬ ГОТОВА · ОТКРЫТИЕ ЧЕРЕЗ ${left} С`;if(ready)$('qs-go').classList.add('on');
@@ -181,7 +184,9 @@ function readLoad(){const l=document.getElementById('load');if(!l){if(!ready){re
  if(/Ошибка|Не удалось/.test(t)){ready=true;prog=1}}
 new MutationObserver(readLoad).observe(document.body,{childList:true,subtree:true,characterData:true});setInterval(readLoad,300);readLoad();
 $('qs-go').addEventListener('click',()=>close());
-function close(){if(closing)return;closing=true;const q=$('qs');q.style.transition='opacity .6s';q.style.opacity='0';
+/* пока заставка на экране, гараж машину не рисует (она под заставкой не видна) — телефон не тянет две картинки сразу */
+const QR=window.__qt&&__qt.pi,RND=QR&&QR.render;if(RND)QR.render=function(){};
+function close(){if(closing)return;closing=true;if(RND)QR.render=RND;const q=$('qs');q.style.transition='opacity .6s';q.style.opacity='0';
  setTimeout(()=>{cancelAnimationFrame(raf);scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material){if(o.material.map)o.material.map.dispose();o.material.dispose()}});R.dispose();R.forceContextLoss();q.remove();dispatchEvent(new Event('qsplash-closed'))},650)}
 
 }
