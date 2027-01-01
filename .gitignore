@@ -1,0 +1,3 @@
+# Internos: fuentes y herramientas de montaje se guardan fuera del repositorio
+cars/*/src/
+cars/*/tools/

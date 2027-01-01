@@ -1,13 +1,13 @@
 /* Renault Trafic III X82 L2H1 (2018), фургон: настройки машины для общего гаража. Готовы кузов и навесное; двигатель и ходовая — в работе. */
-window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=9f89ae78",
+window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=6edc3da7",
  name:"Renault Trafic III",short:"Renault Trafic",years:"2018",config:"L2H1 · 1.6 dCi",title:"Разлёт Trafic",h1:"Trafic: разлёт на детали",
  sub:"Кузов, двери, капот, стёкла, оптика, бамперы, колёса, сиденья и панель. Крутите пальцем, нажмите на деталь.",
  root:"QTime_Trafic",
  /* длина модели с бамперами, мм (масштаб) */
  length:5399,
  phoneLite:true, /* телефону — lite.glb (loader.js) */
- models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"7a7df006"},
- parts:"cars/trafic/parts.json?v=9f89ae78",catalog:"cars/trafic/catalog.json?v=9f89ae78",
+ models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"c19c678e"},
+ parts:"cars/trafic/parts.json?v=6edc3da7",catalog:"cars/trafic/catalog.json?v=6edc3da7",
  order:{head:"Renault Trafic III X82 (2018), 1.6 dCi 125 (92 кВт, 1598 см³), L2H1, фургон",share:"Запчасти Trafic"},
  unitX:{},alias:{},shop:"Renault Trafic",shopName:"Renault Trafic 2018 1.6 dCi",vehicle:"Trafic",
  /* поднимается вместе с кузовом: всё, что на нём закреплено; на земле остаются колёса */
@@ -24,4 +24,4 @@ window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=9f89ae78",
   luchok_baka:{type:"cab",side:-1,ang:81,mm:6225,pin:[436,563,-963],gap:[-1,0,-5],noun:"лючок"}},
  names:{},hints:{}
 };
-document.write('<script src="cars/trafic/chassis.js?v=9f89ae78"><\/script><script src="cars/trafic/systems.js?v=9f89ae78"><\/script>');
+document.write('<script src="cars/trafic/chassis.js?v=6edc3da7"><\/script><script src="cars/trafic/systems.js?v=6edc3da7"><\/script>');
