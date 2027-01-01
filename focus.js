@@ -56,7 +56,17 @@ var job=0;
 function inside(B,R){var cam=Q().cam();cam.updateMatrixWorld(true);var W=innerWidth,H=innerHeight,v=cam.position.clone(),ok=true;
  for(var i=0;i<8;i++){v.set(i&1?B.max.x:B.min.x,i&2?B.max.y:B.min.y,i&4?B.max.z:B.min.z).project(cam);var X=(v.x+1)/2*W,Y=(1-v.y)/2*H;
   if(v.z>1||X<R.l-4||X>R.r+4||Y<R.t-4||Y>R.b+4)ok=false}return ok}
-function go(set){var q=Q();if(!q||!q.ct||!q.ju)return false;var my=++job,t0=performance.now(),prev=null,still=0,fitted=null,fits=0,checked=false;
+/* открыта одна деталь из меню, а её экземпляры стоят в разных местах машины (левый и правый суппорт, 4 колодки, болты по всей машине):
+   камера берёт крупно ближайший экземпляр (группа деталей, стоящих рядом), остальные остаются видны */
+function nearest(set){var q=Q(),cam=q.cam(),L=[];set.forEach(function(n){var B=box(partMeshes(new Set([n])));if(B)L.push({n:n,B:B,p:L.length})});
+ if(L.length<2)return set;var V=cam.position.constructor,par=L.map(function(_,i){return i});function f(i){while(par[i]!==i)i=par[i]=par[par[i]];return i}
+ var sz=L.map(function(o){return o.B.getSize(new V()).length()}).sort(function(a,b){return a-b}),thr=Math.max(0.025,sz[sz.length>>1]*0.6);
+ for(var i=0;i<L.length;i++)for(var j=i+1;j<L.length;j++){var a=L[i].B,b=L[j].B,dx=Math.max(0,a.min.x-b.max.x,b.min.x-a.max.x),dy=Math.max(0,a.min.y-b.max.y,b.min.y-a.max.y),dz=Math.max(0,a.min.z-b.max.z,b.min.z-a.max.z);
+  if(Math.sqrt(dx*dx+dy*dy+dz*dz)<thr)par[f(i)]=f(j)}
+ var G={};L.forEach(function(o,i){var r=f(i);(G[r]=G[r]||[]).push(o)});var gs=Object.keys(G).map(function(k){return G[k]});if(gs.length<2)return set;
+ var best=null,bd=1e9;gs.forEach(function(g){var B=g[0].B.clone();g.forEach(function(o){B.union(o.B)});var d=B.getCenter(new V()).distanceTo(cam.position);if(d<bd){bd=d;best=g}});
+ return new Set(best.map(function(o){return o.n}))}
+function go(set){var q=Q();if(!q||!q.ct||!q.ju)return false;if(window.QNDET)set=nearest(set);var my=++job,t0=performance.now(),prev=null,still=0,fitted=null,fits=0,checked=false;
  q.sj&&q.sj();q.np&&q.np();
  (function wait(){if(my!==job)return;var B=box(partMeshes(set));if(!B){return}
   var k=B.min.x+B.min.y*3+B.min.z*7+B.max.x*11+B.max.y*13+B.max.z*17;still=(prev!==null&&Math.abs(k-prev)<1e-6)?still+1:0;prev=k;
