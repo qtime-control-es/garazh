@@ -200,7 +200,7 @@ function draw(scroll){if(!P||!P.classList.contains("open"))return;if(!M){load(fu
 function shown(e){if(!e)return false;var s=getComputedStyle(e);return s.display!=="none"&&s.visibility!=="hidden"}
 function place(){if(!P||!P.classList.contains("open"))return;var H=innerHeight;
  /* телефон: меню снизу на 30% экрана, остальное — машина; список внутри прокручивается пальцем */
- if(phone()){P.style.top=Math.round(H*0.70)+"px";P.style.bottom="0px";return}
+ if(phone()){P.style.top=Math.round(H*0.53)+"px";P.style.bottom="0px";return}
  var top=14,bot=H-14,lb=$("ls");if(shown(lb))top=lb.getBoundingClientRect().bottom+10;else{var hd=document.querySelector("header");if(shown(hd))top=hd.getBoundingClientRect().bottom+10}
  var b=$("bar");if(shown(b)){var r=b.getBoundingClientRect();if(r.left<P.getBoundingClientRect().right+4)bot=r.top-10}
  P.style.top=Math.round(top)+"px";P.style.bottom=Math.round(H-bot)+"px"}
