@@ -7,7 +7,7 @@ import {GLTFLoader} from './lib/GLTFLoader.js?v=1';
 import {MeshoptDecoder} from './lib/meshopt_decoder.module.js?v=1';
 const SKIP=navigator.webdriver&&!/[?&]splash\b/.test(location.search);
 if(SKIP){const q=document.getElementById('qs');if(q)q.remove()}else{
-const $=id=>document.getElementById(id),MIN=30000,T0=0,DPR=Math.min(2,devicePixelRatio||1),D2R=Math.PI/180;
+const $=id=>document.getElementById(id),MIN=30000,T0=0,DPR=Math.min(3,devicePixelRatio||1),D2R=Math.PI/180;
 let prog=0,ready=false,closing=false,cache=null;
 /* данные машины (на сайте — из cars.json / menu.json выбранной машины) */
 const ID=(window.QBOOT&&QBOOT.car)||'master',CAR={name:'',model:'',yrs:'',body:'',eng:'',gb:'',parts:0,sys:[]};
@@ -18,7 +18,8 @@ const UN=[{f:'engine.glb',n:'ДВИГАТЕЛЬ',i:['M9T 2.3 dCi · 4 цилин
  {f:'susp.glb',n:'ПЕРЕДНЯЯ ПОДВЕСКА',i:['Стойка McPherson · ступица','Тормозной механизм','Деталей в узле 92']},
  {f:'gear.glb',n:'КОРОБКА ПЕРЕДАЧ',i:['PF6 · 6 ступеней','Сцепление · главная передача','Деталей в узле 297']}];
 /* ---------- звёзды ---------- */
-const sc=$('qs-stars'),sg=sc.getContext('2d');let S=[];function stars(){sc.width=innerWidth*DPR;sc.height=innerHeight*DPR;S=[];for(let i=0;i<170;i++)S.push([Math.random()*sc.width,Math.random()*sc.height,Math.random()*1.3*DPR,Math.random()*6.28])}
+const sc=$('qs-stars'),sg=sc.getContext('2d');let S=[];function VW(){return document.documentElement.clientWidth||innerWidth}function VH(){return document.documentElement.clientHeight||innerHeight}
+function stars(){sc.width=VW()*DPR;sc.height=VH()*DPR;S=[];for(let i=0;i<170;i++)S.push([Math.random()*sc.width,Math.random()*sc.height,Math.random()*1.3*DPR,Math.random()*6.28])}
 addEventListener('resize',stars);stars();
 /* ---------- 3D-сцена ---------- */
 const cv=$('qs-gl'),R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});R.setPixelRatio(DPR);
@@ -41,7 +42,7 @@ function ring(g,cx,cy,r,v,t,lw){g.lineWidth=lw||6;g.strokeStyle='rgba(140,230,25
 /* ---- изогнутая панель на цилиндре ---- */
 const RAD=6;const panels=[];
 function curved(th0,th1,y0,y1,r,draw,m,px){m=m||26;px=px||PX;const w=Math.round(r*(th1-th0)*D2R*px),h=Math.round((y1-y0)*px);const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');
- const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=4;
+ const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;
  const geo=new THREE.PlaneGeometry(1,1,40,1),p=geo.attributes.position;for(let i=0;i<p.count;i++){const th=(th0+(p.getX(i)+.5)*(th1-th0))*D2R,y=y0+(p.getY(i)+.5)*(y1-y0);p.setXYZ(i,r*Math.sin(th),y,-r*Math.cos(th))}geo.computeBoundingSphere();
  const mesh=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,transparent:true,depthWrite:false,side:THREE.DoubleSide}));mesh.renderOrder=1;scene.add(mesh);
  const P={c,g,tex,w,h,m,draw,mesh};panels.push(P);return P}
@@ -128,9 +129,9 @@ const CON={th0:-29,th1:29,r0:3.5,r1:4.55,y:-1.95,th:.18,rise:.45};const cy_=r=>C
 (function(){const lp=[-.92,-2.7,-2.96, -2.2,-2.45,-3.4, .92,-2.7,-2.96, 2.2,-2.35,-3.4];const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(lp,3));scene.add(new THREE.LineSegments(g,new THREE.LineBasicMaterial({color:0x8ff0ff,transparent:true,opacity:.6,blending:THREE.AdditiveBlending,depthWrite:false})))})();
 /* ---------- голограмма узла над центральной панелью ---------- */
 const vs='varying vec3 vN;varying vec3 vV;void main(){vec4 mv=modelViewMatrix*vec4(position,1.0);vV=-mv.xyz;vN=normalize(normalMatrix*normal);gl_Position=projectionMatrix*mv;}';
-const fs='uniform float o;varying vec3 vN;varying vec3 vV;void main(){float f=1.0-abs(dot(normalize(vN),normalize(vV)));f=pow(f,2.0);gl_FragColor=vec4(vec3(0.02,0.16,0.24)+vec3(0.25,0.75,1.0)*f*0.9,(0.35+0.4*f)*o);}';
+const fs='uniform float o;varying vec3 vN;varying vec3 vV;void main(){float f=1.0-abs(dot(normalize(vN),normalize(vV)));f=pow(f,2.0);gl_FragColor=vec4(vec3(0.02,0.16,0.24)+vec3(0.2,0.6,0.9)*f*0.7,(0.55+0.3*f)*o);}';
 const fill=new THREE.ShaderMaterial({uniforms:{o:{value:1}},vertexShader:vs,fragmentShader:fs,transparent:true,depthWrite:true,side:THREE.DoubleSide,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:2});
-const lnV=new THREE.LineBasicMaterial({color:0xa8f6ff,transparent:true,opacity:.95,blending:THREE.AdditiveBlending,depthWrite:false});
+const lnV=new THREE.LineBasicMaterial({color:0x8feeff,transparent:true,opacity:.8,depthWrite:false});
 const lnH=new THREE.LineBasicMaterial({color:0x3fc8f0,transparent:true,opacity:.16,blending:THREE.AdditiveBlending,depthWrite:false,depthTest:false});
 const holo=new THREE.Group();holo.position.set(0,.2,-5.2);scene.add(holo);
 for(let i=0;i<3;i++){const m=new THREE.Mesh(new THREE.RingGeometry(.8+i*.17,.813+i*.17,96),new THREE.MeshBasicMaterial({color:0x7fe9ff,transparent:true,opacity:.6-i*.17,side:2,blending:THREE.AdditiveBlending,depthWrite:false}));m.rotation.x=-Math.PI/2;m.renderOrder=3;holo.add(m)}
@@ -139,27 +140,30 @@ if(ID!=='master')UN.forEach(u=>{u.i=[u.i[0].split(' · ')[0]+' — образе�
 const ld=new GLTFLoader();ld.setMeshoptDecoder(MeshoptDecoder);
 function build(gltf){const root=new THREE.Group(),src=gltf.scene;src.updateMatrixWorld(true);const box=new THREE.Box3().setFromObject(src),c=box.getCenter(new THREE.Vector3()),sz=box.getSize(new THREE.Vector3()),s=1.5/Math.max(sz.x,sz.y,sz.z);
  const pos=[];src.traverse(o=>{if(!o.isMesh)return;const m=new THREE.Mesh(o.geometry,fill);m.matrixAutoUpdate=false;m.matrix.copy(o.matrixWorld);m.renderOrder=2;root.add(m);
-  const e=new THREE.EdgesGeometry(o.geometry,30).applyMatrix4(o.matrixWorld);const a=e.attributes.position.array;for(let i=0;i<a.length;i++)pos.push(a[i]);e.dispose()});
+  const e=new THREE.EdgesGeometry(o.geometry,42).applyMatrix4(o.matrixWorld);const a=e.attributes.position.array;for(let i=0;i<a.length;i++)pos.push(a[i]);e.dispose()});
  const lg=new THREE.BufferGeometry();lg.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));const lh=new THREE.LineSegments(lg,lnH);lh.renderOrder=3;root.add(lh);const lv=new THREE.LineSegments(lg,lnV);lv.renderOrder=4;root.add(lv);
  const w=new THREE.Group();root.position.copy(c).multiplyScalar(-1);w.add(root);w.scale.setScalar(s);w.position.y=sz.y*s/2+.02;return w}
 const U=[];let cur=-1,tSw=0;
 async function loadU(i){if(U[i])return U[i];return U[i]=build(await ld.loadAsync(SP+UN[i].f))}
 function show(i){if(cur>=0)spin.remove(U[cur]);cur=i;spin.add(U[i]);tSw=performance.now()}
-loadU(0).then(()=>{show(0);const more=()=>loadU(1).then(()=>loadU(2));ready?more():addEventListener('qsplash-ready',more,{once:true});setTimeout(more,12000)}).catch(()=>{});
+const U0=+((location.search.match(/splash=(\d)/)||[])[1]||0)%3;
+loadU(U0).then(()=>{show(U0);const more=()=>loadU((U0+1)%3).then(()=>loadU((U0+2)%3));ready?more():addEventListener('qsplash-ready',more,{once:true});setTimeout(more,12000)}).catch(()=>{});
 /* ---------- кадр камеры: всё видно на любом экране ---------- */
 const KEY=[];scene.updateMatrixWorld(true);scene.traverse(o=>{if((o.isMesh||o.isLineSegments)&&!holo.getObjectById(o.id)){const p=o.geometry.attributes.position;for(let k=0;k<p.count;k+=3)KEY.push(new THREE.Vector3().fromBufferAttribute(p,k).applyMatrix4(o.matrixWorld))}});
-function size(){const w=innerWidth,h=innerHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.fov=w<h?52:42;cam.clearViewOffset();cam.updateProjectionMatrix();
+function size(){const w=VW(),h=VH();R.setPixelRatio(DPR);R.setSize(w,h,false);cam.aspect=w/h;cam.fov=w<h?52:42;cam.clearViewOffset();cam.updateProjectionMatrix();
  /* отступаем камерой, пока сцена не влезет по ширине и высоте */
  const top=.92,bot=w<h?-.42:-.55,hy=(top-bot)/2;
  for(let d=0;d<40;d+=.1){cam.position.set(0,.8+d*.16,d);cam.lookAt(TGT);cam.updateMatrixWorld();let mx=0,y0=9,y1=-9;for(const k of KEY){const v=k.clone().project(cam);mx=Math.max(mx,Math.abs(v.x));y0=Math.min(y0,v.y);y1=Math.max(y1,v.y)}
   if(mx<.97&&(y1-y0)/2<hy){window.__fit={d,c:(y1+y0)/2,y0,y1}}if(mx<.97&&(y1-y0)/2<hy){const c=(y1+y0)/2,want=w<h?.1:.16;cam.setViewOffset(w,h,0,Math.round((want-c)*h/2),w,h);cam.updateProjectionMatrix();break}}}
 addEventListener('resize',size);size();
+/* iPhone при запуске с иконки может сначала дать неверный размер экрана — перепроверяем, иначе картинка мыльная */
+setInterval(()=>{const w=VW(),h=VH();if(Math.abs(cv.width-Math.round(w*DPR))>2||Math.abs(cv.height-Math.round(h*DPR))>2){size();stars()}},500);
 /* ---------- цикл ---------- */
 let lastDraw=0;
 function frame(now){const t=(now-T0)/1000,el=now-T0;if(!closing&&(el>=MIN&&ready))return close();const p=prog,pc=Math.round(p*100);
  sg.clearRect(0,0,sc.width,sc.height);for(const s of S){sg.fillStyle=`rgba(200,225,255,${.35+.35*Math.sin(t*1.3+s[3])})`;sg.fillRect(s[0],s[1],s[2],s[2])}
  if(now-lastDraw>66){lastDraw=now;for(const P of panels){P.draw(P.g,P,t,p,pc,cur>=0?UN[cur]:null);P.tex.needsUpdate=true}}
- if(cur>=0){spin.rotation.y=t*.45;if(now-tSw>8000&&U[(cur+1)%3])show((cur+1)%3);const k=Math.min(1,(now-tSw)/600);fill.uniforms.o.value=k;lnV.opacity=.95*k;lnH.opacity=.16*k}
+ if(cur>=0){spin.rotation.y=t*.45;if(now-tSw>8000&&U[(cur+1)%3])show((cur+1)%3);const k=Math.min(1,(now-tSw)/600);fill.uniforms.o.value=k;lnV.opacity=.8*k;lnH.opacity=.07*k}
  holo.children.forEach((m,i)=>{if(m.isMesh)m.rotation.z=t*(i%2?.3:-.2)});
  R.render(scene,cam);
  const left=Math.max(0,Math.ceil((MIN-el)/1000));$('qs-fp').textContent=!ready?`ЗАГРУЗКА МОДЕЛИ · ${pc}%`:`МОДЕЛЬ ГОТОВА · ОТКРЫТИЕ ЧЕРЕЗ ${left} С`;if(ready)$('qs-go').classList.add('on');
