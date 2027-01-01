@@ -199,7 +199,8 @@ function draw(scroll){if(!P||!P.classList.contains("open"))return;if(!M){load(fu
 /* ---------- раскладка ---------- */
 function shown(e){if(!e)return false;var s=getComputedStyle(e);return s.display!=="none"&&s.visibility!=="hidden"}
 function place(){if(!P||!P.classList.contains("open"))return;var H=innerHeight;
- if(phone()){P.style.top=Math.round(H*0.42)+"px";P.style.bottom="0px";return}
+ /* телефон: меню снизу на 30% экрана, остальное — машина; список внутри прокручивается пальцем */
+ if(phone()){P.style.top=Math.round(H*0.70)+"px";P.style.bottom="0px";return}
  var top=14,bot=H-14,lb=$("ls");if(shown(lb))top=lb.getBoundingClientRect().bottom+10;else{var hd=document.querySelector("header");if(shown(hd))top=hd.getBoundingClientRect().bottom+10}
  var b=$("bar");if(shown(b)){var r=b.getBoundingClientRect();if(r.left<P.getBoundingClientRect().right+4)bot=r.top-10}
  P.style.top=Math.round(top)+"px";P.style.bottom=Math.round(H-bot)+"px"}
@@ -208,7 +209,7 @@ function open(on){if(!P)return;xrBtn();P.classList.toggle("open",on);document.bo
  if(on){hideInfo();var m=/[#&]d=([^&]+)/.exec(location.hash),p=m&&decodeURIComponent(m[1]);lastKey="?";
   if(p&&M&&REV[p]!=null)openGroup(member[REV[p]],REV[p],false);else draw(content.scrollTop)}
  else{lastKey="";try{Q().ba()}catch(e){}}
- if(window.QFOC&&QFOC.fitAll)setTimeout(QFOC.fitAll,80)}
+ if(window.QFOC&&QFOC.fitAll)setTimeout(function(){QFOC.fitAll(false,true)},30)}
 /* деталь выбрали на самой модели — открыть её строку в меню */
 function fromModel(p){if(!M||REV[p]==null)return;var n=REV[p],g=member[n];hideInfo();if(!g.hw&&g.nums.length>1){var k=kinds(g.nums);if(k.length>1){keep();resetSearch();detail=g;branch=g.b;fix=false;vindex=1;for(var i=0;i<k.length;i++)if(k[i].nums.indexOf(n)>=0)vindex=i+1;draw();return}}openGroup(g,n)}
 addEventListener("DOMContentLoaded",function(){

@@ -19,6 +19,8 @@ function free(){var W=innerWidth,H=innerHeight,r={l:0,t:0,r:W,b:H};
   if(b.left>W*0.45&&b.width<W*0.55&&b.height>H*0.2){r.r=Math.min(r.r,b.left-10);return}
   if(b.top>H*0.35){r.b=Math.min(r.b,b.top-8);return}
   r.t=Math.max(r.t,b.bottom+6)});
+ /* на телефоне сверху всегда отступ (вырез экрана, часы): машина не упирается в верхний край */
+ if(phone())r.t=Math.max(r.t,H*0.08);
  if(r.b-r.t<H*0.25){r.t=0;r.b=H*0.6}if(r.r-r.l<W*0.3){r.l=0;r.r=W}
  return r}
 function box(ms){var q=Q(),B=null;ms.forEach(function(m){var g=m.geometry;if(!g)return;if(!g.boundingBox)g.computeBoundingBox();var b=g.boundingBox;if(!b||b.isEmpty())return;
@@ -71,16 +73,16 @@ function fit(B,set){var q=Q(),ct=q.ct(),dir=viewDir(set),s=solve(B,dir,free(),1.
 var fjob=0;
 function busy(){return (window.QCR&&QCR.on&&QCR.on())||(window.QDR&&QDR.on&&QDR.on())}
 function blocked(){return busy()||shown(document.getElementById("info"))||document.body.classList.contains("sheet")}
-function fitAll(force){if((!phone()&&force!==true)||blocked())return;
+function fitAll(force,fast){if((!phone()&&force!==true)||blocked())return;
  var q=Q();if(!q||!q.ct)return;var my=++fjob,t0=performance.now(),prev=null,still=0,fits=0;
  (function wait(){if(my!==fjob||blocked())return;var B=box(visibleMeshes());if(!B)return;
   var S=B.getSize(B.min.clone()),k=B.min.x+B.min.y*3+B.min.z*7+S.x*11+S.y*13+S.z*17,el=performance.now()-t0;
   still=(prev!==null&&Math.abs(k-prev)<1e-4*Math.max(1,S.length()))?still+1:0;prev=k;
   var anim=q.an&&q.an();
-  if((still<4||anim||el<350)&&el<20000){setTimeout(wait,150);return}
+  if(!(fast&&fits===0)&&(still<4||anim||el<350)&&el<20000){setTimeout(wait,150);return}
   if(fits>0&&inside(B,free()))return;
   if(fits>=3)return;fits++;
-  var ct=q.ct(),s=solve(B,viewDir(null),free(),1.0);q.np&&q.np();ct.minDistance=0.08;ct.maxDistance=Math.max(5,s.d*2.5);ct.enablePan=true;q.ju(s.P,s.T,0.8);
+  var ct=q.ct(),s=solve(B,viewDir(null),free(),1.0);q.np&&q.np();ct.minDistance=0.08;ct.maxDistance=Math.max(5,s.d*2.5);ct.enablePan=true;q.ju(s.P,s.T,fast&&fits===1?0.3:0.8);
   still=0;setTimeout(wait,1100)})()}
 addEventListener("DOMContentLoaded",function(){
  document.addEventListener("click",function(e){var b=e.target&&e.target.closest&&e.target.closest("#bar button,#morep button");if(!b||/^(ls|more|crk|kpb|kpg|rem)$/.test(b.id))return;if(b.id==="kz"){setTimeout(home,30);return}setTimeout(fitAll,60)},false);

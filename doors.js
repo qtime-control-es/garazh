@@ -19,7 +19,9 @@ function setup(){
   /* детали, выделенные из двери (ручки, зеркало, стёкла…), открываются вместе с ней */
   Object.keys(G).forEach(function(n){var u=G[n].userData||{};if(u.parent===k&&gs.indexOf(G[n])<0)gs.push(G[n])});
   var b=bbox([G[k]],fr),hin;
-  if(d.type==="cab")hin=[b.mx[0]-0.004,(b.mn[1]+b.mx[1])/2,d.side<0?b.mn[2]:b.mx[2]];
+  /* ось петель: если в машине указаны hx/hz (мм от переднего торца и внутрь от наружной плоскости двери) — по реальным петлям */
+  var u=d.mm?1/d.mm:0;
+  if(d.type==="cab")hin=d.hx!=null&&u?[b.mx[0]+d.hx*u,(b.mn[1]+b.mx[1])/2,d.side<0?b.mn[2]+d.hz*u:b.mx[2]-d.hz*u]:[b.mx[0]-0.004,(b.mn[1]+b.mx[1])/2,d.side<0?b.mn[2]:b.mx[2]];
   else if(d.type==="rear")hin=[b.mn[0],(b.mn[1]+b.mx[1])/2,d.side<0?b.mn[2]:b.mx[2]];
   else if(d.type==="hood")hin=[b.mn[0],b.mx[1],0];
   else hin=[b.mx[0],b.mn[1],0];
