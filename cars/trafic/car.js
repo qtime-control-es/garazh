@@ -2,13 +2,17 @@
 window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=1",
  name:"Renault Trafic III",short:"Renault Trafic",years:"2018",config:"L2H1 · фургон",title:"Разлёт Trafic",h1:"Trafic: разлёт на детали",
  sub:"Кузов. Крутите пальцем, нажмите на деталь.",
- root:"QTime_Trafic",length:6225, /* масштаб модели: 1 единица = 6225 мм, как у Master (длина самой машины 5399 мм) */
- models:{lite:"cars/trafic/full.glb",full:"cars/trafic/full.glb",v:"1"},
+ root:"QTime_Trafic",
+ /* length — фактическая длина модели в мм (по ней perf.js считает масштаб). Сейчас только кузов: 4931. С бамперами станет 5399. */
+ length:4931,
+ models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"2"},
  parts:"cars/trafic/parts.json?v=1",catalog:"cars/trafic/catalog.json?v=1",
  order:{head:"Renault Trafic III X82 (2018), L2H1, фургон",share:"Запчасти Trafic"},
  unitX:{},alias:{},shop:"Renault Trafic",shopName:"Renault Trafic X82",vehicle:"Trafic",
  bodyX:/^$/,inner:/^$/,
- /* ключи дверей — как у Master; сработают, когда появятся сами двери */
+ /* ключи дверей — как у Master; сработают, когда появятся сами двери.
+    Для передних дверей добавить mm, hx, hz по реальным петлям. Здесь mm — масштаб модели (1 единица = 6225 мм), а НЕ length:
+    у Master эти числа совпадают, у Trafic нет. */
  doors:{
   dver_kabiny_lev:{type:"cab",side:-1,ang:68},dver_kabiny_prav:{type:"cab",side:1,ang:68},
   dver_sdvizhnaya_prav:{type:"slide",side:1},

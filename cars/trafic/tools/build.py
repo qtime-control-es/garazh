@@ -78,6 +78,8 @@ g['nodes']=new;g['scenes']=[{'name':'Scene','nodes':[0]}]  # имя сцены �
 j=json.dumps(g,ensure_ascii=False,separators=(',',':')).encode();j+=b' '*(-len(j)%4)
 open(R+'full.glb','wb').write(struct.pack('<III',0x46546C67,2,20+len(j)+len(tail))+struct.pack('<II',len(j),0x4E4F534A)+j+tail)
 
+import shutil;shutil.copy(R+'full.glb',R+'lite.glb')  # пока модель лёгкая (338 тыс. треугольников), телефон получает ту же
+
 def dump(f,o):json.dump(o,open(R+f,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 dump('menu.json',menu)
 dump('catalog.json',{'updated':'2026-12-31','note':'Номера Renault для Trafic X82 ещё не подобраны (кузов — по VIN).','items':[]})
