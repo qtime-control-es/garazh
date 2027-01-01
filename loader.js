@@ -19,8 +19,8 @@ async function get(url,alt){
 window.QL={lite:false,fromCache:false,
  load:async function(phone){
   await MIG;
-  /* телефон и ПК грузят полную модель; упрощённая — только по ?lite=1 (для проверки) */
-  if(/[?&]lite=1/.test(q)){QL.lite=true;return get(LITE+"?v="+V,[LITE])}
+  /* телефон и ПК грузят полную модель; упрощённая — по ?lite=1 (для проверки) или на телефоне, если в car.js стоит phoneLite:true */
+  if(/[?&]lite=1/.test(q)||(phone&&C.phoneLite)){QL.lite=true;return get(LITE+"?v="+V,[LITE])}
   return get(FULL+"?v="+V,[FULL]);
  },
  hd:function(){var u=new URL(location.href);u.searchParams.set("hd","1");location.href=u.toString()},

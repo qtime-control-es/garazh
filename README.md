@@ -11,4 +11,4 @@
 ## Данные для QTime Control
 - `cars/master/parts.json` — постоянные коды деталей и узлов (RU/ES, узел, модели). Код не менять при переделке модели.
 - Ремонты (кнопка «Ремонты»): формат QTime Control (`repairs`, `expenses`, `reminders`) + `repairs[].parts: [{code, qty, price, partNo}]`. Импорт/экспорт JSON. Хранится только в браузере.
-- Телефон и ПК грузят полную модель `cars/<id>/full.glb` (кэш в браузере); `lite.glb` — только по `?lite=1`.
+- Телефон и ПК грузят полную модель `cars/<id>/full.glb` (кэш в браузере); `lite.glb` — по `?lite=1` или на телефоне, если в `car.js` стоит `phoneLite:true` (Trafic).

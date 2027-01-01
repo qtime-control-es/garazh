@@ -4,7 +4,7 @@ window.QCAR={id:"master",menu:"cars/master/menu.json?v=3",
  name:"Renault Master III",short:"Renault Master",years:"2019–2022",config:"L3H2 · 2.3 dCi",title:"Разлёт Master — проба СТО",h1:"Master: разлёт на детали",
  sub:"Кузов, навесное, ходовая, салон, двигатель M9T, коробка PF6, охлаждение, топливо, впуск, выпуск, AdBlue, оптика, электрика, отопитель, механизмы дверей и SRS. Крутите пальцем, нажмите на деталь.",
  root:"QTime_Master",length:6225, /* длина машины, мм (масштаб модели) */
- models:{lite:"cars/master/lite.glb",full:"cars/master/full.glb",v:"77"},
+ models:{lite:"cars/master/lite.glb",full:"cars/master/full.glb",v:"78"},
  parts:"cars/master/parts.json?v=44",catalog:"cars/master/catalog.json?v=57",
  order:{head:"Renault Master III (2019–2022), 2.3 dCi M9T, передний привод, L3H2",share:"Запчасти Master"},
  /* коды QTime (parts.json) для деталей, переименованных в модели */

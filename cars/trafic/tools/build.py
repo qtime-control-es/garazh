@@ -47,7 +47,7 @@ mm=json.load(open('cars/master/menu.json',encoding='utf8'));mp=json.load(open('c
 dump('menu.json',{'note':'Дерево — как у Master; m — номер позиции → деталь 3D-модели','branches':[[['Кузов и защита','Кузов в сборе'],[['Кузов (каркас в сборе)',0,[20000]]]]],
  'order':mm['order'],'spec':{},'notes':{},'ext':{'20000':['Кузов',[]]},'oe':[],'map':{'20000':'kuzov'},'extra':[['kuzov','Кузов','Кузов и силовой каркас']]})
 dump('catalog.json',{'updated':'2026-12-31','note':'Номера Renault для Trafic X82 ещё не подобраны (кузов — по VIN).','items':[]})
-dump('parts.json',{'schema':'qtime-parts/1','updated':'2026-12-31','rules':mp['rules'],'models':{'trafic':'Renault Trafic III X82 2018, L2H1, фургон'},'nodes':mp['nodes'],
+dump('parts.json',{'schema':'qtime-parts/1','updated':'2026-12-31','rules':mp['rules'],'models':{'trafic':'Renault Trafic III X82 2018, L2H1, фургон'},'nodes':[dict(x,ru='Двигатель R9M',es='Motor R9M') if x['code']=='dvigatel' else x for x in mp['nodes']],
  'parts':[dict(x,models=['trafic']) for x in mp['parts'] if x['code']=='kuzov']})
 TT={'kuzov':'Кузов'}
 s=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
