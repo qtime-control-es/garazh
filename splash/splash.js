@@ -7,7 +7,7 @@ import {GLTFLoader} from './lib/GLTFLoader.js?v=1';
 import {MeshoptDecoder} from './lib/meshopt_decoder.module.js?v=1';
 const SKIP=navigator.webdriver&&!/[?&]splash\b/.test(location.search);
 if(SKIP){const q=document.getElementById('qs');if(q)q.remove()}else{
-const $=id=>document.getElementById(id),MIN=30000,T0=0,DPR=Math.min(3,devicePixelRatio||1),D2R=Math.PI/180;
+const $=id=>document.getElementById(id),MIN=30000,T0=0,PHONE=matchMedia('(pointer:coarse)').matches||innerWidth<820,DPR=Math.min(2,devicePixelRatio||1),D2R=Math.PI/180;
 let prog=0,ready=false,closing=false,cache=null;
 /* данные машины (на сайте — из cars.json / menu.json выбранной машины) */
 const ID=(window.QBOOT&&QBOOT.car)||'master',CAR={name:'',model:'',yrs:'',body:'',eng:'',gb:'',parts:0,sys:[]};
@@ -22,9 +22,11 @@ const sc=$('qs-stars'),sg=sc.getContext('2d');let S=[];function VW(){return docu
 function stars(){sc.width=VW()*DPR;sc.height=VH()*DPR;S=[];for(let i=0;i<170;i++)S.push([Math.random()*sc.width,Math.random()*sc.height,Math.random()*1.3*DPR,Math.random()*6.28])}
 addEventListener('resize',stars);stars();
 /* ---------- 3D-сцена ---------- */
-const cv=$('qs-gl'),R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});R.setPixelRatio(DPR);
+const cv=$('qs-gl'),R=new THREE.WebGLRenderer({canvas:cv,antialias:!PHONE,alpha:true,powerPreference:'low-power'});
+/* телефон сбросил 3D (не хватило памяти) — сразу открываем машину, а не держим пустую заставку */
+cv.addEventListener('webglcontextlost',e=>{e.preventDefault();close()});R.setPixelRatio(DPR);
 const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(38,1,.05,100),TGT=new THREE.Vector3(0,-.2,-4);
-const PX=190;/* пикселей текстуры на единицу */
+const PX=PHONE?140:190;/* пикселей текстуры на единицу */
 const CY='#aef6ff',GL='#5fdcff';
 /* ---- отрисовка стекла на canvas ---- */
 function rr(g,x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath()}
@@ -145,9 +147,12 @@ function build(gltf){const root=new THREE.Group(),src=gltf.scene;src.updateMatri
  const w=new THREE.Group();root.position.copy(c).multiplyScalar(-1);w.add(root);w.scale.setScalar(s);w.position.y=sz.y*s/2+.02;return w}
 const U=[];let cur=-1,tSw=0;
 async function loadU(i){if(U[i])return U[i];return U[i]=build(await ld.loadAsync(SP+UN[i].f))}
+/* в памяти только показанный узел и следующий; ушедший — выгружаем */
+function free(i){const u=U[i];if(!u)return;u.traverse(o=>{if(o.geometry)o.geometry.dispose()});U[i]=null}
+let loading=false;function want(i){if(U[i]||loading)return;loading=true;loadU(i).catch(()=>{}).then(()=>{loading=false})}
 function show(i){if(cur>=0)spin.remove(U[cur]);cur=i;spin.add(U[i]);tSw=performance.now()}
 const U0=+((location.search.match(/splash=(\d)/)||[])[1]||0)%3;
-loadU(U0).then(()=>{show(U0);const more=()=>loadU((U0+1)%3).then(()=>loadU((U0+2)%3));ready?more():addEventListener('qsplash-ready',more,{once:true});setTimeout(more,12000)}).catch(()=>{});
+loading=true;loadU(U0).then(()=>{loading=false;show(U0)}).catch(()=>{loading=false});
 /* ---------- кадр камеры: всё видно на любом экране ---------- */
 const KEY=[];scene.updateMatrixWorld(true);scene.traverse(o=>{if((o.isMesh||o.isLineSegments)&&!holo.getObjectById(o.id)){const p=o.geometry.attributes.position;for(let k=0;k<p.count;k+=3)KEY.push(new THREE.Vector3().fromBufferAttribute(p,k).applyMatrix4(o.matrixWorld))}});
 function size(){const w=VW(),h=VH();R.setPixelRatio(DPR);R.setSize(w,h,false);cam.aspect=w/h;cam.fov=w<h?52:42;cam.clearViewOffset();cam.updateProjectionMatrix();
@@ -160,10 +165,10 @@ addEventListener('resize',size);size();
 setInterval(()=>{const w=VW(),h=VH();if(Math.abs(cv.width-Math.round(w*DPR))>2||Math.abs(cv.height-Math.round(h*DPR))>2){size();stars()}},500);
 /* ---------- цикл ---------- */
 let lastDraw=0;
-function frame(now){const t=(now-T0)/1000,el=now-T0;if(!closing&&(el>=MIN&&ready))return close();const p=prog,pc=Math.round(p*100);
+let fr=0;function frame(now){if(PHONE&&(fr++&1)){raf=requestAnimationFrame(frame);return}const t=(now-T0)/1000,el=now-T0;if(!closing&&(el>=MIN&&ready))return close();const p=prog,pc=Math.round(p*100);
  sg.clearRect(0,0,sc.width,sc.height);for(const s of S){sg.fillStyle=`rgba(200,225,255,${.35+.35*Math.sin(t*1.3+s[3])})`;sg.fillRect(s[0],s[1],s[2],s[2])}
- if(now-lastDraw>66){lastDraw=now;for(const P of panels){P.draw(P.g,P,t,p,pc,cur>=0?UN[cur]:null);P.tex.needsUpdate=true}}
- if(cur>=0){spin.rotation.y=t*.45;if(now-tSw>8000&&U[(cur+1)%3])show((cur+1)%3);const k=Math.min(1,(now-tSw)/600);fill.uniforms.o.value=k;lnV.opacity=.8*k;lnH.opacity=.07*k}
+ if(now-lastDraw>(PHONE?125:66)){lastDraw=now;for(const P of panels){P.draw(P.g,P,t,p,pc,cur>=0?UN[cur]:null);P.tex.needsUpdate=true}}
+ if(cur>=0){spin.rotation.y=t*.45;const nx=(cur+1)%3;if(now-tSw>5000&&(ready||!PHONE))want(nx);if(now-tSw>8000&&U[nx]){const old=cur;show(nx);free(old)}const k=Math.min(1,(now-tSw)/600);fill.uniforms.o.value=k;lnV.opacity=.8*k;lnH.opacity=.07*k}
  holo.children.forEach((m,i)=>{if(m.isMesh)m.rotation.z=t*(i%2?.3:-.2)});
  R.render(scene,cam);
  const left=Math.max(0,Math.ceil((MIN-el)/1000));$('qs-fp').textContent=!ready?`ЗАГРУЗКА МОДЕЛИ · ${pc}%`:`МОДЕЛЬ ГОТОВА · ОТКРЫТИЕ ЧЕРЕЗ ${left} С`;if(ready)$('qs-go').classList.add('on');
