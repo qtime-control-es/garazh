@@ -146,7 +146,7 @@ var lastKey="";
 function sync(){var q=Q();if(!q)return;var nums=null;
  if(detail)nums=active;else if(search)nums=[].concat.apply([],hits.slice(0,lim).map(function(h){return h.hits}));else if(fix)nums=branch.parts.filter(function(n){return member[n].hw});else if(branch!==root)nums=branch.parts;
  var ms=nums?meshes(nums):[],key=ms.join(",");if(key===lastKey)return;lastKey=key;
- try{q.ba();if(ms.length&&ms.length<q.pl().length){q.iso(ms);q.fo(new Set(ms))}}catch(e){}}
+ try{q.ba();if(ms.length&&ms.length<q.pl().length){q.iso(ms);window.QNDET=!!detail;q.fo(new Set(ms));window.QNDET=false}}catch(e){}}
 /* кнопка рентгена в меню: тот же рентген, что и внизу, показывает открытый узел */
 function xrBtn(){var b=P&&P.querySelector("[data-xr]"),q=Q();if(b&&q&&q.hx)b.setAttribute("aria-pressed",q.hx()?"true":"false")}
 /* ---------- отрисовка ---------- */
