@@ -32,7 +32,7 @@ function vis(m){if(!m.visible)return false;var o=m.parent;while(o&&o!==model){if
 function computeSig(){for(var i=0;i<meshes.length;i++){var m=meshes[i],e=m.matrixWorld.elements,k=i*5;sig[k]=e[12];sig[k+1]=e[13];sig[k+2]=e[14];sig[k+3]=e[0]+e[5]*2+e[9]*3;sig[k+4]=(vis(m)?1:0)+m.material.opacity*2+(m.material.transparent?4:0)+(m.material.emissiveIntensity||0)*8+(m.material.emissive?m.material.emissive.r*16:0)}}
 function sameSig(a,b){for(var i=0;i<a.length;i++){if(Math.abs(a[i]-b[i])>1e-6)return false}return true}
 /* ---------- склейка ---------- */
-function startBuild(){var inv=new M4().copy(fr.matrixWorld).invert(),hideInner=Q.et()<0.001&&!Q.hx(),groups={};
+function startBuild(){var inv=new M4().copy(fr.matrixWorld).invert(),hideInner=Q.et()<0.001&&!Q.hx()&&!isoOn(),groups={};
  meshes.forEach(function(m){var P=m.userData.__p;if(!vis(m))return;if(hideInner&&P.inner)return;var g=m.geometry;if(!g.attributes.normal||!g.index)return;
   var k=(P.small?'s|':'b|')+mkey(m)+'|'+(m.material.map&&g.attributes.uv?'uv':'');(groups[k]=groups[k]||{k:k,small:P.small,mat:m.material,list:[],nv:0,ni:0,uv:!!(m.material.map&&g.attributes.uv),ro:m.renderOrder});
   var G=groups[k];G.list.push(m);G.nv+=g.attributes.position.count;G.ni+=g.index.count});
@@ -86,10 +86,12 @@ function updInstances(checkMembers){inv.copy(fr.matrixWorld).invert();
   I.im.instanceMatrix.needsUpdate=true;I.im.visible=any})}
 var innerOff=false,lastHx=false;
 function lay(m){var P=m.userData.__p;m.layers.set(m.userData.__far||m.userData.__inst||(innerOff&&P&&P.inner)?HIDE:0)}
-function updInner(){var io=Q.et()<0.001&&!Q.hx()&&!(window.QCR&&QCR.on())&&!(window.QDR&&QDR.on());if(io===innerOff)return;innerOff=io;parts.forEach(function(P){if(P.inner)P.e.ms.forEach(lay)})}
+/* узел открыт в меню (изоляция) — его внутренние детали и мелочь показываем всегда */
+function isoOn(){return !!(Q.ti&&Q.ti())}
+function updInner(){var io=Q.et()<0.001&&!Q.hx()&&!isoOn()&&!(window.QCR&&QCR.on())&&!(window.QDR&&QDR.on());if(io===innerOff)return;innerOff=io;parts.forEach(function(P){if(P.inner)P.e.ms.forEach(lay)})}
 function hideInstances(){inst.forEach(function(I){I.im.visible=false;I.mem.forEach(function(r){if(r.on){r.on=false;r.m.userData.__inst=false;lay(r.m)}})})}
 /* мелочь издалека — не рисуем (по нажатию она всё равно выбирается) */
-function cullSmall(){var n=0;parts.forEach(function(P){if(!P.small)return;P.e.ms.forEach(function(m){var far=!camNear(m);if(far)n++;
+function cullSmall(){var n=0;parts.forEach(function(P){if(!P.small)return;var io=isoOn();P.e.ms.forEach(function(m){var far=!io&&!camNear(m);if(far)n++;
   if(far!==!!m.userData.__far){m.userData.__far=far;lay(m)}})});stat.small=n}
 /* ---------- режимы ---------- */
 function setMode(md){if(mode===md)return;mode=md;stat.mode=md;
@@ -106,7 +108,7 @@ function tick(){requestAnimationFrame(tick);frame++;
   if(mode==='dyn'&&batch&&sameSig(sig,batch.sig))setMode('stat');
   if(mode==='dyn'&&!QPERF.nobatch&&stable>=5&&!building&&!(batch&&sameSig(sig,batch.sig)))startBuild()}
  if(building){var tb=performance.now(),done=stepBuild(20);building.cpu+=performance.now()-tb;if(done){stat.cpu=Math.round(building.cpu);finishBuild();if(sameSig(sig,batch.sig))setMode('stat')}}
- if(mode==='stat'){if(frame%10===0&&batch)batch.small.forEach(function(me){me.visible=cp.distanceTo(fr.position)<NEAR_MM*mm*2.2})}
+ if(mode==='stat'){if(frame%10===0&&batch){var io=isoOn();batch.small.forEach(function(me){me.visible=io||cp.distanceTo(fr.position)<NEAR_MM*mm*2.2})}}
  else{if(frame%10===0)cullSmall();if(!hx)updInstances(frame%10===0)}}
 requestAnimationFrame(tick);
 })();
