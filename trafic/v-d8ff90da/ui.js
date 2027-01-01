@@ -80,7 +80,7 @@ function head(){if(C.title)document.title=C.title;var h=document.querySelector("
   else{pan.append(el("div","g","Комплектация · "+me));L.filter(function(c){return (c.model||c.name)===me}).forEach(function(c){var b=el("button",null,[c.years,c.config].filter(Boolean).join(" · "));
     var s=el("small",null,[c.engine,c.gearbox].filter(Boolean).join(" · "));if(s.textContent)b.append(s);if(c.id===C.id)b.classList.add("on");b.onclick=function(){go(c)};pan.append(b)})}}
  function tog(m){if(pan.classList.contains("open")&&mode===m){pan.classList.remove("open");return}mode=m;draw();pan.style.top=Math.round(row.getBoundingClientRect().bottom+8)+"px";pan.classList.add("open");
-  if(!CARS)fetch("v-59169660/cars.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){CARS=j;draw()}).catch(function(){})}
+  if(!CARS)fetch("v-d8ff90da/cars.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){CARS=j;draw()}).catch(function(){})}
  mb.onclick=function(){tog("model")};cb.onclick=function(){tog("cfg")};
  document.addEventListener("pointerdown",function(e){if(pan.classList.contains("open")&&!e.target.closest("#carsel,#hsel,#modelb"))pan.classList.remove("open")},true)}
 head();
