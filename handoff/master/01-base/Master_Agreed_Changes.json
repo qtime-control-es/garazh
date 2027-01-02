@@ -1,0 +1,49 @@
+{
+ "_help": "Список согласованных изменений для validate_master.py. Имена деталей: регулярные выражения. Пустой список = изменений не согласовано. Раздел _example не читается",
+ "added": [],
+ "removed": {},
+ "moved": {},
+ "geometry": [],
+ "materials": [],
+ "parents": [],
+ "control_points": [],
+ "pivots": [],
+ "intersections": [],
+ "max_triangles": 7500000,
+ "max_mb": 80,
+ "_example": {
+  "added": [
+   "usilitel_kapota"
+  ],
+  "removed": {
+   "kuzov": [
+    "kuzov",
+    "kuzov_.+"
+   ]
+  },
+  "moved": {
+   "kronshtein_paneli_lev": 12.0
+  },
+  "geometry": [
+   "dver_kabiny_(lev|prav)"
+  ],
+  "materials": [
+   "dver_kabiny_lev"
+  ],
+  "parents": [
+   "qt_sliding"
+  ],
+  "control_points": [
+   "CP-0\\d\\d"
+  ],
+  "pivots": [
+   "kapot"
+  ],
+  "intersections": [
+   [
+    "dver_kabiny_lev",
+    "kuzov_.+"
+   ]
+  ]
+ }
+}

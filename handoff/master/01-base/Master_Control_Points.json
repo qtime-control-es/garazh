@@ -1,0 +1,4458 @@
+{
+ "source": "cars/master/full.glb",
+ "commit": "acfb544aaf6a6a3df24ee4ff1cdca0c83012c9d2",
+ "unit_mm": 6225,
+ "axes": "X вперёд, Y вверх, Z вправо",
+ "origin_point": "середина длины машины, земля, ось симметрии",
+ "document": {
+  "name": "Renault, брошюра Ny MASTER (Дания, 23.03.2020), стр. 34, фургон переднеприводный L3H2",
+  "url": "https://cdn.group.renault.com/ren/dk/pdf/brochures/renault-master-brochure.pdf#page=34"
+ },
+ "note": "mm и model: координаты точки из геометрии модели; null = координата не задаётся. factory: сравнение с заводским размером, если он опубликован. Сами координаты точек завод не публикует",
+ "dimensions": [
+  {
+   "name": "Длина",
+   "model_mm": 6225.0,
+   "factory_mm": 6225
+  },
+  {
+   "name": "Ширина без зеркал",
+   "model_mm": 2070.0,
+   "factory_mm": 2070
+  },
+  {
+   "name": "Ширина с зеркалами",
+   "model_mm": 2470.0,
+   "factory_mm": 2470
+  },
+  {
+   "name": "Высота",
+   "model_mm": 2488.1,
+   "factory_mm": 2488
+  },
+  {
+   "name": "Колёсная база",
+   "model_mm": 4332.0,
+   "factory_mm": 4332
+  },
+  {
+   "name": "Передний свес",
+   "model_mm": 869.0,
+   "factory_mm": 869
+  },
+  {
+   "name": "Задний свес",
+   "model_mm": 1024.0,
+   "factory_mm": 1024
+  },
+  {
+   "name": "Колея спереди",
+   "model_mm": 1750.0,
+   "factory_mm": 1750
+  },
+  {
+   "name": "Колея сзади",
+   "model_mm": 1730.0,
+   "factory_mm": 1730
+  },
+  {
+   "name": "Ширина между задними арками",
+   "model_mm": 1379.5,
+   "factory_mm": 1380
+  },
+  {
+   "name": "Высота отсека над стальным полом (X = -1000)",
+   "model_mm": 1925.1,
+   "factory_mm": 1894
+  },
+  {
+   "name": "Погрузочная высота (стальной пол сзади)",
+   "model_mm": 542.7,
+   "factory_mm": "543–557"
+  },
+  {
+   "name": "Проём сдвижной двери, ширина (высота 1100)",
+   "model_mm": 1269.7,
+   "factory_mm": 1270
+  },
+  {
+   "name": "Проём сдвижной двери, высота",
+   "model_mm": 1779.0,
+   "factory_mm": 1780
+  },
+  {
+   "name": "Проём задних дверей, ширина (высота 700)",
+   "model_mm": 1579.5,
+   "factory_mm": 1580
+  },
+  {
+   "name": "Проём задних дверей, высота",
+   "model_mm": 1820.0,
+   "factory_mm": 1820
+  }
+ ],
+ "points": [
+  {
+   "id": "CP-001",
+   "group": "Земля",
+   "name": "Поверхность земли: низ шин, Y",
+   "mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "model": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "shina_pered_lev",
+     "shina_pered_prav",
+     "shina_zad_lev",
+     "shina_zad_prav"
+    ],
+    "side": [
+     null,
+     "min",
+     null
+    ],
+    "value": [
+     null,
+     0.0,
+     null
+    ]
+   },
+   "tol": 0.5
+  },
+  {
+   "id": "CP-010",
+   "group": "Колёса",
+   "name": "Центр переднего левого колеса",
+   "mm": [
+    2243.5,
+    349.45,
+    -875.0
+   ],
+   "model": [
+    0.3604016,
+    0.0561365,
+    -0.1405622
+   ],
+   "origin": "геометрия модели",
+   "factory": {
+    "what": "колея спереди",
+    "factory_mm": 1750,
+    "model_mm": 1750.0,
+    "diff_mm": 0.0,
+    "document": "Renault, брошюра Ny MASTER (Дания, 23.03.2020), стр. 34, фургон переднеприводный L3H2",
+    "url": "https://cdn.group.renault.com/ren/dk/pdf/brochures/renault-master-brochure.pdf#page=34"
+   },
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "shina_pered_lev"
+    ],
+    "side": [
+     "mid",
+     "mid",
+     "mid"
+    ],
+    "value": [
+     2243.5,
+     349.45,
+     -875.0
+    ]
+   },
+   "tol": 0.5
+  },
+  {
+   "id": "CP-011",
+   "group": "Колёса",
+   "name": "Центр переднего правого колеса",
+   "mm": [
+    2243.5,
+    349.45,
+    875.0
+   ],
+   "model": [
+    0.3604016,
+    0.0561365,
+    0.1405622
+   ],
+   "origin": "геометрия модели",
+   "factory": {
+    "what": "колея спереди",
+    "factory_mm": 1750,
+    "model_mm": 1750.0,
+    "diff_mm": 0.0,
+    "document": "Renault, брошюра Ny MASTER (Дания, 23.03.2020), стр. 34, фургон переднеприводный L3H2",
+    "url": "https://cdn.group.renault.com/ren/dk/pdf/brochures/renault-master-brochure.pdf#page=34"
+   },
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "shina_pered_prav"
+    ],
+    "side": [
+     "mid",
+     "mid",
+     "mid"
+    ],
+    "value": [
+     2243.5,
+     349.45,
+     875.0
+    ]
+   },
+   "tol": 0.5
+  },
+  {
+   "id": "CP-012",
+   "group": "Колёса",
+   "name": "Центр заднего левого колеса",
+   "mm": [
+    -2088.5,
+    349.45,
+    -865.0
+   ],
+   "model": [
+    -0.335502,
+    0.0561365,
+    -0.1389558
+   ],
+   "origin": "геометрия модели",
+   "factory": {
+    "what": "колея сзади",
+    "factory_mm": 1730,
+    "model_mm": 1730.0,
+    "diff_mm": 0.0,
+    "document": "Renault, брошюра Ny MASTER (Дания, 23.03.2020), стр. 34, фургон переднеприводный L3H2",
+    "url": "https://cdn.group.renault.com/ren/dk/pdf/brochures/renault-master-brochure.pdf#page=34"
+   },
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "shina_zad_lev"
+    ],
+    "side": [
+     "mid",
+     "mid",
+     "mid"
+    ],
+    "value": [
+     -2088.5,
+     349.45,
+     -865.0
+    ]
+   },
+   "tol": 0.5
+  },
+  {
+   "id": "CP-013",
+   "group": "Колёса",
+   "name": "Центр заднего правого колеса",
+   "mm": [
+    -2088.5,
+    349.45,
+    865.0
+   ],
+   "model": [
+    -0.335502,
+    0.0561365,
+    0.1389558
+   ],
+   "origin": "геометрия модели",
+   "factory": {
+    "what": "колея сзади",
+    "factory_mm": 1730,
+    "model_mm": 1730.0,
+    "diff_mm": 0.0,
+    "document": "Renault, брошюра Ny MASTER (Дания, 23.03.2020), стр. 34, фургон переднеприводный L3H2",
+    "url": "https://cdn.group.renault.com/ren/dk/pdf/brochures/renault-master-brochure.pdf#page=34"
+   },
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "shina_zad_prav"
+    ],
+    "side": [
+     "mid",
+     "mid",
+     "mid"
+    ],
+    "value": [
+     -2088.5,
+     349.45,
+     865.0
+    ]
+   },
+   "tol": 0.5
+  },
+  {
+   "id": "CP-014",
+   "group": "Колёса",
+   "name": "Центр запасного колеса",
+   "mm": [
+    -2478.0,
+    320.0,
+    0.0
+   ],
+   "model": [
+    -0.3980723,
+    0.0514056,
+    0.0
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "shina_zapas"
+    ],
+    "side": [
+     "mid",
+     "mid",
+     "mid"
+    ],
+    "value": [
+     -2478.0,
+     320.0,
+     0.0
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-020",
+   "group": "Оси",
+   "name": "Центр передней оси",
+   "mm": [
+    2243.5,
+    349.45,
+    0.0
+   ],
+   "model": [
+    0.3604016,
+    0.0561365,
+    0.0
+   ],
+   "origin": "геометрия модели",
+   "factory": {
+    "what": "передний свес",
+    "factory_mm": 869,
+    "model_mm": 869.0,
+    "diff_mm": -0.0,
+    "document": "Renault, брошюра Ny MASTER (Дания, 23.03.2020), стр. 34, фургон переднеприводный L3H2",
+    "url": "https://cdn.group.renault.com/ren/dk/pdf/brochures/renault-master-brochure.pdf#page=34"
+   },
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "shina_pered_lev",
+     "shina_pered_prav"
+    ],
+    "side": [
+     "mid",
+     "mid",
+     "mid"
+    ],
+    "value": [
+     2243.5,
+     349.45,
+     0.0
+    ]
+   },
+   "tol": 0.5
+  },
+  {
+   "id": "CP-021",
+   "group": "Оси",
+   "name": "Центр задней оси",
+   "mm": [
+    -2088.5,
+    349.45,
+    0.0
+   ],
+   "model": [
+    -0.335502,
+    0.0561365,
+    0.0
+   ],
+   "origin": "геометрия модели",
+   "factory": {
+    "what": "колёсная база",
+    "factory_mm": 4332,
+    "model_mm": 4332.0,
+    "diff_mm": 0.0,
+    "document": "Renault, брошюра Ny MASTER (Дания, 23.03.2020), стр. 34, фургон переднеприводный L3H2",
+    "url": "https://cdn.group.renault.com/ren/dk/pdf/brochures/renault-master-brochure.pdf#page=34"
+   },
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "shina_zad_lev",
+     "shina_zad_prav"
+    ],
+    "side": [
+     "mid",
+     "mid",
+     "mid"
+    ],
+    "value": [
+     -2088.5,
+     349.45,
+     0.0
+    ]
+   },
+   "tol": 0.5
+  },
+  {
+   "id": "CP-030",
+   "group": "Габарит машины",
+   "name": "Передняя точка машины",
+   "mm": [
+    3112.49,
+    null,
+    0.0
+   ],
+   "model": [
+    0.4999985,
+    null,
+    0.0
+   ],
+   "origin": "геометрия модели",
+   "factory": {
+    "what": "длина",
+    "factory_mm": 6225,
+    "model_mm": 6225.0,
+    "diff_mm": -0.0,
+    "document": "Renault, брошюра Ny MASTER (Дания, 23.03.2020), стр. 34, фургон переднеприводный L3H2",
+    "url": "https://cdn.group.renault.com/ren/dk/pdf/brochures/renault-master-brochure.pdf#page=34"
+   },
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "ramka_nomera_pered"
+    ],
+    "side": [
+     "max",
+     null,
+     null
+    ],
+    "value": [
+     3112.491,
+     null,
+     null
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-031",
+   "group": "Габарит машины",
+   "name": "Задняя точка машины",
+   "mm": [
+    -3112.49,
+    null,
+    0.0
+   ],
+   "model": [
+    -0.4999983,
+    null,
+    0.0
+   ],
+   "origin": "геометрия модели",
+   "factory": {
+    "what": "задний свес",
+    "factory_mm": 1024,
+    "model_mm": 1024.0,
+    "diff_mm": -0.0,
+    "document": "Renault, брошюра Ny MASTER (Дания, 23.03.2020), стр. 34, фургон переднеприводный L3H2",
+    "url": "https://cdn.group.renault.com/ren/dk/pdf/brochures/renault-master-brochure.pdf#page=34"
+   },
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "bamper_zad"
+    ],
+    "side": [
+     "min",
+     null,
+     null
+    ],
+    "value": [
+     -3112.489,
+     null,
+     null
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-032",
+   "group": "Габарит машины",
+   "name": "Крайняя точка правого зеркала",
+   "mm": [
+    null,
+    null,
+    1235.0
+   ],
+   "model": [
+    null,
+    null,
+    0.1983935
+   ],
+   "origin": "геометрия модели",
+   "factory": {
+    "what": "ширина с зеркалами",
+    "factory_mm": 2470,
+    "model_mm": 2470.0,
+    "diff_mm": 0.0,
+    "document": "Renault, брошюра Ny MASTER (Дания, 23.03.2020), стр. 34, фургон переднеприводный L3H2",
+    "url": "https://cdn.group.renault.com/ren/dk/pdf/brochures/renault-master-brochure.pdf#page=34"
+   },
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "povtoritel_linza_prav"
+    ],
+    "side": [
+     null,
+     null,
+     "max"
+    ],
+    "value": [
+     null,
+     null,
+     1234.999
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-033",
+   "group": "Габарит машины",
+   "name": "Крайняя точка левого зеркала",
+   "mm": [
+    null,
+    null,
+    -1235.0
+   ],
+   "model": [
+    null,
+    null,
+    -0.198394
+   ],
+   "origin": "геометрия модели",
+   "factory": {
+    "what": "ширина с зеркалами",
+    "factory_mm": 2470,
+    "model_mm": 2470.0,
+    "diff_mm": 0.0,
+    "document": "Renault, брошюра Ny MASTER (Дания, 23.03.2020), стр. 34, фургон переднеприводный L3H2",
+    "url": "https://cdn.group.renault.com/ren/dk/pdf/brochures/renault-master-brochure.pdf#page=34"
+   },
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "povtoritel_linza_lev"
+    ],
+    "side": [
+     null,
+     null,
+     "min"
+    ],
+    "value": [
+     null,
+     null,
+     -1235.003
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-040",
+   "group": "Кузов: крайние точки",
+   "name": "Кузов kuzov, передняя точка",
+   "mm": [
+    2927.48,
+    null,
+    null
+   ],
+   "model": [
+    0.4702779,
+    null,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "kuzov"
+    ],
+    "side": [
+     "max",
+     null,
+     null
+    ],
+    "value": [
+     2927.48,
+     null,
+     null
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-041",
+   "group": "Кузов: крайние точки",
+   "name": "Кузов kuzov, задняя точка",
+   "mm": [
+    -3014.03,
+    null,
+    null
+   ],
+   "model": [
+    -0.4841811,
+    null,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "kuzov"
+    ],
+    "side": [
+     "min",
+     null,
+     null
+    ],
+    "value": [
+     -3014.027,
+     null,
+     null
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-042",
+   "group": "Кузов: крайние точки",
+   "name": "Кузов kuzov, верхняя точка",
+   "mm": [
+    null,
+    2488.14,
+    null
+   ],
+   "model": [
+    null,
+    0.3997015,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": {
+    "what": "высота",
+    "factory_mm": 2488,
+    "model_mm": 2488.1,
+    "diff_mm": 0.1,
+    "document": "Renault, брошюра Ny MASTER (Дания, 23.03.2020), стр. 34, фургон переднеприводный L3H2",
+    "url": "https://cdn.group.renault.com/ren/dk/pdf/brochures/renault-master-brochure.pdf#page=34"
+   },
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "kuzov"
+    ],
+    "side": [
+     null,
+     "max",
+     null
+    ],
+    "value": [
+     null,
+     2488.142,
+     null
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-043",
+   "group": "Кузов: крайние точки",
+   "name": "Кузов kuzov, нижняя точка",
+   "mm": [
+    null,
+    309.87,
+    null
+   ],
+   "model": [
+    null,
+    0.0497789,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "kuzov"
+    ],
+    "side": [
+     null,
+     "min",
+     null
+    ],
+    "value": [
+     null,
+     309.873,
+     null
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-044",
+   "group": "Кузов: крайние точки",
+   "name": "Кузов kuzov, правая точка",
+   "mm": [
+    null,
+    null,
+    1002.1
+   ],
+   "model": [
+    null,
+    null,
+    0.1609796
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "kuzov"
+    ],
+    "side": [
+     null,
+     null,
+     "max"
+    ],
+    "value": [
+     null,
+     null,
+     1002.098
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-045",
+   "group": "Кузов: крайние точки",
+   "name": "Кузов kuzov, левая точка",
+   "mm": [
+    null,
+    null,
+    -1002.1
+   ],
+   "model": [
+    null,
+    null,
+    -0.1609796
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "kuzov"
+    ],
+    "side": [
+     null,
+     null,
+     "min"
+    ],
+    "value": [
+     null,
+     null,
+     -1002.098
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-046",
+   "group": "Габарит машины",
+   "name": "Правый борт без зеркал",
+   "mm": [
+    null,
+    null,
+    1035.0
+   ],
+   "model": [
+    null,
+    null,
+    0.1662656
+   ],
+   "origin": "геометрия модели",
+   "factory": {
+    "what": "ширина без зеркал",
+    "factory_mm": 2070,
+    "model_mm": 2070.0,
+    "diff_mm": 0.0,
+    "document": "Renault, брошюра Ny MASTER (Дания, 23.03.2020), стр. 34, фургон переднеприводный L3H2",
+    "url": "https://cdn.group.renault.com/ren/dk/pdf/brochures/renault-master-brochure.pdf#page=34"
+   },
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "ruchka_pered_prav"
+    ],
+    "side": [
+     null,
+     null,
+     "max"
+    ],
+    "value": [
+     null,
+     null,
+     1035.003
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-1L1A",
+   "group": "Проём двери водителя",
+   "name": "Край проёма задний на высоте 700",
+   "mm": [
+    1023.01,
+    700.0,
+    null
+   ],
+   "model": [
+    0.1643395,
+    0.1124498,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     -1010,
+     -690
+    ],
+    "at": 700,
+    "start": 1350,
+    "sign": -1,
+    "value": [
+     1023.013,
+     700.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1L1B",
+   "group": "Проём двери водителя",
+   "name": "Край проёма передний на высоте 700",
+   "mm": [
+    1740.97,
+    700.0,
+    null
+   ],
+   "model": [
+    0.2796744,
+    0.1124498,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     -1010,
+     -690
+    ],
+    "at": 700,
+    "start": 1350,
+    "sign": 1,
+    "value": [
+     1740.973,
+     700.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1L2A",
+   "group": "Проём двери водителя",
+   "name": "Край проёма задний на высоте 1100",
+   "mm": [
+    1017.45,
+    1100.0,
+    null
+   ],
+   "model": [
+    0.1634465,
+    0.1767068,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     -1010,
+     -690
+    ],
+    "at": 1100,
+    "start": 1350,
+    "sign": -1,
+    "value": [
+     1017.455,
+     1100.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1L2B",
+   "group": "Проём двери водителя",
+   "name": "Край проёма передний на высоте 1100",
+   "mm": [
+    1894.12,
+    1100.0,
+    null
+   ],
+   "model": [
+    0.3042761,
+    0.1767068,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     -1010,
+     -690
+    ],
+    "at": 1100,
+    "start": 1350,
+    "sign": 1,
+    "value": [
+     1894.119,
+     1100.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1L3A",
+   "group": "Проём двери водителя",
+   "name": "Край проёма задний на высоте 1500",
+   "mm": [
+    998.46,
+    1500.0,
+    null
+   ],
+   "model": [
+    0.1603951,
+    0.2409639,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     -1010,
+     -690
+    ],
+    "at": 1500,
+    "start": 1350,
+    "sign": -1,
+    "value": [
+     998.459,
+     1500.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1L3B",
+   "group": "Проём двери водителя",
+   "name": "Край проёма передний на высоте 1500",
+   "mm": [
+    1840.95,
+    1500.0,
+    null
+   ],
+   "model": [
+    0.2957347,
+    0.2409639,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     -1010,
+     -690
+    ],
+    "at": 1500,
+    "start": 1350,
+    "sign": 1,
+    "value": [
+     1840.949,
+     1500.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1L4A",
+   "group": "Проём двери водителя",
+   "name": "Край проёма задний на высоте 1900",
+   "mm": [
+    968.74,
+    1900.0,
+    null
+   ],
+   "model": [
+    0.1556208,
+    0.3052209,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     -1010,
+     -690
+    ],
+    "at": 1900,
+    "start": 1350,
+    "sign": -1,
+    "value": [
+     968.739,
+     1900.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1L4B",
+   "group": "Проём двери водителя",
+   "name": "Край проёма передний на высоте 1900",
+   "mm": [
+    1486.55,
+    1900.0,
+    null
+   ],
+   "model": [
+    0.2388025,
+    0.3052209,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     -1010,
+     -690
+    ],
+    "at": 1900,
+    "start": 1350,
+    "sign": 1,
+    "value": [
+     1486.546,
+     1900.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1L5N",
+   "group": "Проём двери водителя",
+   "name": "Край проёма нижний при X = 1200",
+   "mm": [
+    1200.0,
+    626.83,
+    null
+   ],
+   "model": [
+    0.1927711,
+    0.1006958,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     1,
+     0,
+     2
+    ],
+    "range": [
+     -1010,
+     -690
+    ],
+    "at": 1200,
+    "start": 1200,
+    "sign": -1,
+    "value": [
+     1200.0,
+     626.831,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1L5V",
+   "group": "Проём двери водителя",
+   "name": "Край проёма верхний при X = 1200",
+   "mm": [
+    1200.0,
+    2040.9,
+    null
+   ],
+   "model": [
+    0.1927711,
+    0.3278557,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     1,
+     0,
+     2
+    ],
+    "range": [
+     -1010,
+     -690
+    ],
+    "at": 1200,
+    "start": 1200,
+    "sign": 1,
+    "value": [
+     1200.0,
+     2040.902,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1R1A",
+   "group": "Проём двери пассажира",
+   "name": "Край проёма задний на высоте 700",
+   "mm": [
+    1023.01,
+    700.0,
+    null
+   ],
+   "model": [
+    0.1643395,
+    0.1124498,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 700,
+    "start": 1350,
+    "sign": -1,
+    "value": [
+     1023.013,
+     700.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1R1B",
+   "group": "Проём двери пассажира",
+   "name": "Край проёма передний на высоте 700",
+   "mm": [
+    1740.97,
+    700.0,
+    null
+   ],
+   "model": [
+    0.2796744,
+    0.1124498,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 700,
+    "start": 1350,
+    "sign": 1,
+    "value": [
+     1740.973,
+     700.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1R2A",
+   "group": "Проём двери пассажира",
+   "name": "Край проёма задний на высоте 1100",
+   "mm": [
+    1017.45,
+    1100.0,
+    null
+   ],
+   "model": [
+    0.1634465,
+    0.1767068,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 1100,
+    "start": 1350,
+    "sign": -1,
+    "value": [
+     1017.455,
+     1100.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1R2B",
+   "group": "Проём двери пассажира",
+   "name": "Край проёма передний на высоте 1100",
+   "mm": [
+    1894.12,
+    1100.0,
+    null
+   ],
+   "model": [
+    0.3042761,
+    0.1767068,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 1100,
+    "start": 1350,
+    "sign": 1,
+    "value": [
+     1894.119,
+     1100.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1R3A",
+   "group": "Проём двери пассажира",
+   "name": "Край проёма задний на высоте 1500",
+   "mm": [
+    998.46,
+    1500.0,
+    null
+   ],
+   "model": [
+    0.1603951,
+    0.2409639,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 1500,
+    "start": 1350,
+    "sign": -1,
+    "value": [
+     998.459,
+     1500.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1R3B",
+   "group": "Проём двери пассажира",
+   "name": "Край проёма передний на высоте 1500",
+   "mm": [
+    1840.95,
+    1500.0,
+    null
+   ],
+   "model": [
+    0.2957347,
+    0.2409639,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 1500,
+    "start": 1350,
+    "sign": 1,
+    "value": [
+     1840.949,
+     1500.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1R4A",
+   "group": "Проём двери пассажира",
+   "name": "Край проёма задний на высоте 1900",
+   "mm": [
+    968.74,
+    1900.0,
+    null
+   ],
+   "model": [
+    0.1556208,
+    0.3052209,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 1900,
+    "start": 1350,
+    "sign": -1,
+    "value": [
+     968.739,
+     1900.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1R4B",
+   "group": "Проём двери пассажира",
+   "name": "Край проёма передний на высоте 1900",
+   "mm": [
+    1486.55,
+    1900.0,
+    null
+   ],
+   "model": [
+    0.2388025,
+    0.3052209,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 1900,
+    "start": 1350,
+    "sign": 1,
+    "value": [
+     1486.546,
+     1900.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1R5N",
+   "group": "Проём двери пассажира",
+   "name": "Край проёма нижний при X = 1200",
+   "mm": [
+    1200.0,
+    626.83,
+    null
+   ],
+   "model": [
+    0.1927711,
+    0.1006958,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     1,
+     0,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 1200,
+    "start": 1200,
+    "sign": -1,
+    "value": [
+     1200.0,
+     626.831,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-1R5V",
+   "group": "Проём двери пассажира",
+   "name": "Край проёма верхний при X = 1200",
+   "mm": [
+    1200.0,
+    2040.9,
+    null
+   ],
+   "model": [
+    0.1927711,
+    0.3278557,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     1,
+     0,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 1200,
+    "start": 1200,
+    "sign": 1,
+    "value": [
+     1200.0,
+     2040.902,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-2S1A",
+   "group": "Проём сдвижной двери",
+   "name": "Край проёма задний на высоте 700",
+   "mm": [
+    -536.84,
+    700.0,
+    null
+   ],
+   "model": [
+    -0.0862398,
+    0.1124498,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 700,
+    "start": 100,
+    "sign": -1,
+    "value": [
+     -536.843,
+     700.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-2S1B",
+   "group": "Проём сдвижной двери",
+   "name": "Край проёма передний на высоте 700",
+   "mm": [
+    732.89,
+    700.0,
+    null
+   ],
+   "model": [
+    0.1177336,
+    0.1124498,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 700,
+    "start": 100,
+    "sign": 1,
+    "value": [
+     732.892,
+     700.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-2S2A",
+   "group": "Проём сдвижной двери",
+   "name": "Край проёма задний на высоте 1100",
+   "mm": [
+    -536.84,
+    1100.0,
+    null
+   ],
+   "model": [
+    -0.0862398,
+    0.1767068,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 1100,
+    "start": 100,
+    "sign": -1,
+    "value": [
+     -536.843,
+     1100.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-2S2B",
+   "group": "Проём сдвижной двери",
+   "name": "Край проёма передний на высоте 1100",
+   "mm": [
+    732.89,
+    1100.0,
+    null
+   ],
+   "model": [
+    0.1177336,
+    0.1767068,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 1100,
+    "start": 100,
+    "sign": 1,
+    "value": [
+     732.892,
+     1100.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-2S3A",
+   "group": "Проём сдвижной двери",
+   "name": "Край проёма задний на высоте 1500",
+   "mm": [
+    -536.84,
+    1500.0,
+    null
+   ],
+   "model": [
+    -0.0862398,
+    0.2409639,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 1500,
+    "start": 100,
+    "sign": -1,
+    "value": [
+     -536.843,
+     1500.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-2S3B",
+   "group": "Проём сдвижной двери",
+   "name": "Край проёма передний на высоте 1500",
+   "mm": [
+    732.89,
+    1500.0,
+    null
+   ],
+   "model": [
+    0.1177336,
+    0.2409639,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 1500,
+    "start": 100,
+    "sign": 1,
+    "value": [
+     732.892,
+     1500.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-2S4A",
+   "group": "Проём сдвижной двери",
+   "name": "Край проёма задний на высоте 1900",
+   "mm": [
+    -536.84,
+    1900.0,
+    null
+   ],
+   "model": [
+    -0.0862398,
+    0.3052209,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 1900,
+    "start": 100,
+    "sign": -1,
+    "value": [
+     -536.843,
+     1900.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-2S4B",
+   "group": "Проём сдвижной двери",
+   "name": "Край проёма передний на высоте 1900",
+   "mm": [
+    732.89,
+    1900.0,
+    null
+   ],
+   "model": [
+    0.1177336,
+    0.3052209,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     0,
+     1,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 1900,
+    "start": 100,
+    "sign": 1,
+    "value": [
+     732.892,
+     1900.0,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-2S5N",
+   "group": "Проём сдвижной двери",
+   "name": "Край проёма нижний при X = 100",
+   "mm": [
+    100.0,
+    549.95,
+    null
+   ],
+   "model": [
+    0.0160643,
+    0.0883452,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     1,
+     0,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 100,
+    "start": 1300,
+    "sign": -1,
+    "value": [
+     100.0,
+     549.949,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-2S5V",
+   "group": "Проём сдвижной двери",
+   "name": "Край проёма верхний при X = 100",
+   "mm": [
+    100.0,
+    2328.94,
+    null
+   ],
+   "model": [
+    0.0160643,
+    0.3741266,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     1,
+     0,
+     2
+    ],
+    "range": [
+     690,
+     1010
+    ],
+    "at": 100,
+    "start": 1300,
+    "sign": 1,
+    "value": [
+     100.0,
+     2328.938,
+     null
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-3R1A",
+   "group": "Проём задних дверей",
+   "name": "Край проёма левый на высоте 700",
+   "mm": [
+    null,
+    700.0,
+    -789.74
+   ],
+   "model": [
+    null,
+    0.1124498,
+    -0.1268655
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     2,
+     1,
+     0
+    ],
+    "range": [
+     -3100,
+     -2760
+    ],
+    "at": 700,
+    "start": 0,
+    "sign": -1,
+    "value": [
+     null,
+     700.0,
+     -789.737
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-3R1B",
+   "group": "Проём задних дверей",
+   "name": "Край проёма правый на высоте 700",
+   "mm": [
+    null,
+    700.0,
+    789.74
+   ],
+   "model": [
+    null,
+    0.1124498,
+    0.1268655
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     2,
+     1,
+     0
+    ],
+    "range": [
+     -3100,
+     -2760
+    ],
+    "at": 700,
+    "start": 0,
+    "sign": 1,
+    "value": [
+     null,
+     700.0,
+     789.737
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-3R2A",
+   "group": "Проём задних дверей",
+   "name": "Край проёма левый на высоте 1100",
+   "mm": [
+    null,
+    1100.0,
+    -792.49
+   ],
+   "model": [
+    null,
+    0.1767068,
+    -0.127307
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     2,
+     1,
+     0
+    ],
+    "range": [
+     -3100,
+     -2760
+    ],
+    "at": 1100,
+    "start": 0,
+    "sign": -1,
+    "value": [
+     null,
+     1100.0,
+     -792.486
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-3R2B",
+   "group": "Проём задних дверей",
+   "name": "Край проёма правый на высоте 1100",
+   "mm": [
+    null,
+    1100.0,
+    792.49
+   ],
+   "model": [
+    null,
+    0.1767068,
+    0.127307
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     2,
+     1,
+     0
+    ],
+    "range": [
+     -3100,
+     -2760
+    ],
+    "at": 1100,
+    "start": 0,
+    "sign": 1,
+    "value": [
+     null,
+     1100.0,
+     792.486
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-3R3A",
+   "group": "Проём задних дверей",
+   "name": "Край проёма левый на высоте 1500",
+   "mm": [
+    null,
+    1500.0,
+    -789.43
+   ],
+   "model": [
+    null,
+    0.2409639,
+    -0.1268155
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     2,
+     1,
+     0
+    ],
+    "range": [
+     -3100,
+     -2760
+    ],
+    "at": 1500,
+    "start": 0,
+    "sign": -1,
+    "value": [
+     null,
+     1500.0,
+     -789.427
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-3R3B",
+   "group": "Проём задних дверей",
+   "name": "Край проёма правый на высоте 1500",
+   "mm": [
+    null,
+    1500.0,
+    789.43
+   ],
+   "model": [
+    null,
+    0.2409639,
+    0.1268155
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     2,
+     1,
+     0
+    ],
+    "range": [
+     -3100,
+     -2760
+    ],
+    "at": 1500,
+    "start": 0,
+    "sign": 1,
+    "value": [
+     null,
+     1500.0,
+     789.427
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-3R4A",
+   "group": "Проём задних дверей",
+   "name": "Край проёма левый на высоте 1900",
+   "mm": [
+    null,
+    1900.0,
+    -755.33
+   ],
+   "model": [
+    null,
+    0.3052209,
+    -0.1213387
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     2,
+     1,
+     0
+    ],
+    "range": [
+     -3100,
+     -2760
+    ],
+    "at": 1900,
+    "start": 0,
+    "sign": -1,
+    "value": [
+     null,
+     1900.0,
+     -755.333
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-3R4B",
+   "group": "Проём задних дверей",
+   "name": "Край проёма правый на высоте 1900",
+   "mm": [
+    null,
+    1900.0,
+    755.33
+   ],
+   "model": [
+    null,
+    0.3052209,
+    0.1213387
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     2,
+     1,
+     0
+    ],
+    "range": [
+     -3100,
+     -2760
+    ],
+    "at": 1900,
+    "start": 0,
+    "sign": 1,
+    "value": [
+     null,
+     1900.0,
+     755.333
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-3R5N",
+   "group": "Проём задних дверей",
+   "name": "Край проёма нижний при Z = 0",
+   "mm": [
+    null,
+    549.95,
+    0.0
+   ],
+   "model": [
+    null,
+    0.0883452,
+    0.0
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     1,
+     2,
+     0
+    ],
+    "range": [
+     -3100,
+     -2760
+    ],
+    "at": 0,
+    "start": 1300,
+    "sign": -1,
+    "value": [
+     null,
+     549.949,
+     0.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-3R5V",
+   "group": "Проём задних дверей",
+   "name": "Край проёма верхний при Z = 0",
+   "mm": [
+    null,
+    2369.92,
+    0.0
+   ],
+   "model": [
+    null,
+    0.3807096,
+    0.0
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     1,
+     2,
+     0
+    ],
+    "range": [
+     -3100,
+     -2760
+    ],
+    "at": 0,
+    "start": 1300,
+    "sign": 1,
+    "value": [
+     null,
+     2369.918,
+     0.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-3R6N",
+   "group": "Проём задних дверей",
+   "name": "Край проёма нижний при Z = 300",
+   "mm": [
+    null,
+    549.59,
+    300.0
+   ],
+   "model": [
+    null,
+    0.088287,
+    0.0481928
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     1,
+     2,
+     0
+    ],
+    "range": [
+     -3100,
+     -2760
+    ],
+    "at": 300,
+    "start": 1300,
+    "sign": -1,
+    "value": [
+     null,
+     549.586,
+     300.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-3R6V",
+   "group": "Проём задних дверей",
+   "name": "Край проёма верхний при Z = 300",
+   "mm": [
+    null,
+    2367.21,
+    300.0
+   ],
+   "model": [
+    null,
+    0.3802741,
+    0.0481928
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "clear",
+    "parts": [
+     "kuzov"
+    ],
+    "axes": [
+     1,
+     2,
+     0
+    ],
+    "range": [
+     -3100,
+     -2760
+    ],
+    "at": 300,
+    "start": 1300,
+    "sign": 1,
+    "value": [
+     null,
+     2367.206,
+     300.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-401",
+   "group": "Пол грузового отсека",
+   "name": "Верх стального пола, X = 300",
+   "mm": [
+    300.0,
+    549.95,
+    3.0
+   ],
+   "model": [
+    0.0481928,
+    0.0883452,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     300,
+     1500,
+     3
+    ],
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     300.0,
+     549.949,
+     3.0
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-402",
+   "group": "Пол грузового отсека",
+   "name": "Верх стального пола, X = -1000",
+   "mm": [
+    -1000.0,
+    549.95,
+    3.0
+   ],
+   "model": [
+    -0.1606426,
+    0.0883452,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     -1000,
+     1500,
+     3
+    ],
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     -1000.0,
+     549.949,
+     3.0
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-403",
+   "group": "Пол грузового отсека",
+   "name": "Верх стального пола, X = -2500",
+   "mm": [
+    -2500.0,
+    549.95,
+    3.0
+   ],
+   "model": [
+    -0.4016064,
+    0.0883452,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": {
+    "what": "погрузочная высота",
+    "factory_mm": "543–557",
+    "model_mm": 542.7,
+    "diff_mm": -0.3,
+    "document": "Renault, брошюра Ny MASTER (Дания, 23.03.2020), стр. 34, фургон переднеприводный L3H2",
+    "url": "https://cdn.group.renault.com/ren/dk/pdf/brochures/renault-master-brochure.pdf#page=34"
+   },
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     -2500,
+     1500,
+     3
+    ],
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     -2500.0,
+     549.949,
+     3.0
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-411",
+   "group": "Пол грузового отсека",
+   "name": "Верх настила, X = 300",
+   "mm": [
+    300.0,
+    560.92,
+    3.0
+   ],
+   "model": [
+    0.0481928,
+    0.0901078,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "nastil_gruza"
+    ],
+    "from": [
+     300,
+     1500,
+     3
+    ],
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     300.0,
+     560.921,
+     3.0
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-412",
+   "group": "Пол грузового отсека",
+   "name": "Верх настила, X = -1000",
+   "mm": [
+    -1000.0,
+    560.92,
+    3.0
+   ],
+   "model": [
+    -0.1606426,
+    0.0901078,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "nastil_gruza"
+    ],
+    "from": [
+     -1000,
+     1500,
+     3
+    ],
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     -1000.0,
+     560.921,
+     3.0
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-413",
+   "group": "Пол грузового отсека",
+   "name": "Верх настила, X = -2500",
+   "mm": [
+    -2500.0,
+    560.92,
+    3.0
+   ],
+   "model": [
+    -0.4016064,
+    0.0901078,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "nastil_gruza"
+    ],
+    "from": [
+     -2500,
+     1500,
+     3
+    ],
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     -2500.0,
+     560.921,
+     3.0
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-421",
+   "group": "Пол кабины",
+   "name": "Верх стального пола кабины",
+   "mm": [
+    1400.0,
+    634.63,
+    50.0
+   ],
+   "model": [
+    0.2248996,
+    0.1019484,
+    0.0080321
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     1400,
+     1500,
+     50
+    ],
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     1400.0,
+     634.629,
+     50.0
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-501",
+   "group": "Крыша",
+   "name": "Крыша снаружи по оси машины, X = 1500",
+   "mm": [
+    1500.0,
+    2268.83,
+    3.0
+   ],
+   "model": [
+    0.2409639,
+    0.3644703,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     1500,
+     3000,
+     3
+    ],
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     1500.0,
+     2268.827,
+     3.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-502",
+   "group": "Крыша",
+   "name": "Крыша снаружи по оси машины, X = 1000",
+   "mm": [
+    1000.0,
+    2472.23,
+    3.0
+   ],
+   "model": [
+    0.1606426,
+    0.3971451,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     1000,
+     3000,
+     3
+    ],
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     1000.0,
+     2472.228,
+     3.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-503",
+   "group": "Крыша",
+   "name": "Крыша снаружи по оси машины, X = 0",
+   "mm": [
+    0.0,
+    2481.94,
+    3.0
+   ],
+   "model": [
+    0.0,
+    0.3987055,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     0,
+     3000,
+     3
+    ],
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     0.0,
+     2481.942,
+     3.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-504",
+   "group": "Крыша",
+   "name": "Крыша снаружи по оси машины, X = -1000",
+   "mm": [
+    -1000.0,
+    2476.88,
+    3.0
+   ],
+   "model": [
+    -0.1606426,
+    0.3978927,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     -1000,
+     3000,
+     3
+    ],
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     -1000.0,
+     2476.882,
+     3.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-505",
+   "group": "Крыша",
+   "name": "Крыша снаружи по оси машины, X = -2000",
+   "mm": [
+    -2000.0,
+    2481.94,
+    3.0
+   ],
+   "model": [
+    -0.3212851,
+    0.3987055,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     -2000,
+     3000,
+     3
+    ],
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     -2000.0,
+     2481.942,
+     3.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-506",
+   "group": "Крыша",
+   "name": "Крыша снаружи по оси машины, X = -2800",
+   "mm": [
+    -2800.0,
+    2477.6,
+    3.0
+   ],
+   "model": [
+    -0.4497992,
+    0.3980077,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     -2800,
+     3000,
+     3
+    ],
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     -2800.0,
+     2477.598,
+     3.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-511",
+   "group": "Крыша",
+   "name": "Крыша изнутри по оси машины, X = 0",
+   "mm": [
+    0.0,
+    2480.13,
+    3.0
+   ],
+   "model": [
+    0.0,
+    0.3984142,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     0,
+     1500,
+     3
+    ],
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     0.0,
+     2480.129,
+     3.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-512",
+   "group": "Крыша",
+   "name": "Крыша изнутри по оси машины, X = -2500",
+   "mm": [
+    -2500.0,
+    2480.13,
+    3.0
+   ],
+   "model": [
+    -0.4016064,
+    0.3984142,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     -2500,
+     1500,
+     3
+    ],
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     -2500.0,
+     2480.129,
+     3.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-601",
+   "group": "Перегородка",
+   "name": "Перегородка: передняя точка",
+   "mm": [
+    859.98,
+    null,
+    null
+   ],
+   "model": [
+    0.1381502,
+    null,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "peregorodka_gruz"
+    ],
+    "side": [
+     "max",
+     null,
+     null
+    ],
+    "value": [
+     859.985,
+     null,
+     null
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-602",
+   "group": "Перегородка",
+   "name": "Перегородка: задняя точка",
+   "mm": [
+    576.86,
+    null,
+    null
+   ],
+   "model": [
+    0.0926688,
+    null,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "peregorodka_gruz"
+    ],
+    "side": [
+     "min",
+     null,
+     null
+    ],
+    "value": [
+     576.863,
+     null,
+     null
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-603",
+   "group": "Перегородка",
+   "name": "Перегородка: верх",
+   "mm": [
+    null,
+    2080.01,
+    null
+   ],
+   "model": [
+    null,
+    0.3341388,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "peregorodka_gruz"
+    ],
+    "side": [
+     null,
+     "max",
+     null
+    ],
+    "value": [
+     null,
+     2080.014,
+     null
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-604",
+   "group": "Перегородка",
+   "name": "Перегородка: низ",
+   "mm": [
+    null,
+    559.92,
+    null
+   ],
+   "model": [
+    null,
+    0.0899476,
+    null
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "bbox",
+    "parts": [
+     "peregorodka_gruz"
+    ],
+    "side": [
+     null,
+     "min",
+     null
+    ],
+    "value": [
+     null,
+     559.924,
+     null
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-611",
+   "group": "Перегородка",
+   "name": "Перегородка со стороны груза по оси машины, высота 700",
+   "mm": [
+    666.83,
+    700.0,
+    3.0
+   ],
+   "model": [
+    0.1071207,
+    0.1124498,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "peregorodka_gruz"
+    ],
+    "from": [
+     0,
+     700,
+     3
+    ],
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     666.827,
+     700.0,
+     3.0
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-612",
+   "group": "Перегородка",
+   "name": "Перегородка со стороны груза по оси машины, высота 1100",
+   "mm": [
+    660.01,
+    1100.0,
+    3.0
+   ],
+   "model": [
+    0.1060252,
+    0.1767068,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "peregorodka_gruz"
+    ],
+    "from": [
+     0,
+     1100,
+     3
+    ],
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     660.007,
+     1100.0,
+     3.0
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-613",
+   "group": "Перегородка",
+   "name": "Перегородка со стороны груза по оси машины, высота 1650",
+   "mm": [
+    589.98,
+    1650.0,
+    3.0
+   ],
+   "model": [
+    0.0947754,
+    0.2650602,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "peregorodka_gruz"
+    ],
+    "from": [
+     0,
+     1650,
+     3
+    ],
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     589.977,
+     1650.0,
+     3.0
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-614",
+   "group": "Перегородка",
+   "name": "Перегородка со стороны груза по оси машины, высота 2000",
+   "mm": [
+    618.55,
+    2000.0,
+    3.0
+   ],
+   "model": [
+    0.0993658,
+    0.3212851,
+    0.0004819
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "peregorodka_gruz"
+    ],
+    "from": [
+     0,
+     2000,
+     3
+    ],
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     618.552,
+     2000.0,
+     3.0
+    ]
+   },
+   "tol": 1
+  },
+  {
+   "id": "CP-70L1",
+   "group": "Пороги",
+   "name": "Порог кабины слева снаружи",
+   "mm": [
+    1300.0,
+    360.0,
+    -974.17
+   ],
+   "model": [
+    0.2088353,
+    0.0578313,
+    -0.1564938
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     1300,
+     360,
+     -1500
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "hit": 0,
+    "value": [
+     1300.0,
+     360.0,
+     -974.174
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-70L2",
+   "group": "Пороги",
+   "name": "Порог средний слева снаружи",
+   "mm": [
+    100.0,
+    400.0,
+    -962.18
+   ],
+   "model": [
+    0.0160643,
+    0.064257,
+    -0.1545678
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     100,
+     400,
+     -1500
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "hit": 0,
+    "value": [
+     100.0,
+     400.0,
+     -962.184
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-70L3",
+   "group": "Пороги",
+   "name": "Порог за проёмом слева снаружи",
+   "mm": [
+    -1200.0,
+    400.0,
+    -962.18
+   ],
+   "model": [
+    -0.1927711,
+    0.064257,
+    -0.1545678
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     -1200,
+     400,
+     -1500
+    ],
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "hit": 0,
+    "value": [
+     -1200.0,
+     400.0,
+     -962.184
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-71L1",
+   "group": "Пороги",
+   "name": "Низ порога у передней арки слева",
+   "mm": [
+    1600.0,
+    326.85,
+    -950.0
+   ],
+   "model": [
+    0.2570281,
+    0.0525064,
+    -0.1526104
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     1600,
+     0,
+     -950
+    ],
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     1600.0,
+     326.852,
+     -950.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-71L2",
+   "group": "Пороги",
+   "name": "Низ порога под дверью кабины слева",
+   "mm": [
+    1300.0,
+    331.46,
+    -950.0
+   ],
+   "model": [
+    0.2088353,
+    0.0532462,
+    -0.1526104
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     1300,
+     0,
+     -950
+    ],
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     1300.0,
+     331.458,
+     -950.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-71L3",
+   "group": "Пороги",
+   "name": "Низ порога средний слева",
+   "mm": [
+    100.0,
+    338.67,
+    -950.0
+   ],
+   "model": [
+    0.0160643,
+    0.0544053,
+    -0.1526104
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     100,
+     0,
+     -950
+    ],
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     100.0,
+     338.673,
+     -950.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-70R1",
+   "group": "Пороги",
+   "name": "Порог кабины справа снаружи",
+   "mm": [
+    1300.0,
+    360.0,
+    974.17
+   ],
+   "model": [
+    0.2088353,
+    0.0578313,
+    0.1564938
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     1300,
+     360,
+     1500
+    ],
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "hit": 0,
+    "value": [
+     1300.0,
+     360.0,
+     974.174
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-70R2",
+   "group": "Пороги",
+   "name": "Порог средний справа снаружи",
+   "mm": [
+    100.0,
+    400.0,
+    973.46
+   ],
+   "model": [
+    0.0160643,
+    0.064257,
+    0.1563793
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     100,
+     400,
+     1500
+    ],
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "hit": 0,
+    "value": [
+     100.0,
+     400.0,
+     973.461
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-70R3",
+   "group": "Пороги",
+   "name": "Порог за проёмом справа снаружи",
+   "mm": [
+    -1200.0,
+    400.0,
+    964.02
+   ],
+   "model": [
+    -0.1927711,
+    0.064257,
+    0.1548626
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     -1200,
+     400,
+     1500
+    ],
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "hit": 0,
+    "value": [
+     -1200.0,
+     400.0,
+     964.019
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-71R1",
+   "group": "Пороги",
+   "name": "Низ порога у передней арки справа",
+   "mm": [
+    1600.0,
+    326.85,
+    950.0
+   ],
+   "model": [
+    0.2570281,
+    0.0525064,
+    0.1526104
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     1600,
+     0,
+     950
+    ],
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     1600.0,
+     326.852,
+     950.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-71R2",
+   "group": "Пороги",
+   "name": "Низ порога под дверью кабины справа",
+   "mm": [
+    1300.0,
+    331.46,
+    950.0
+   ],
+   "model": [
+    0.2088353,
+    0.0532462,
+    0.1526104
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     1300,
+     0,
+     950
+    ],
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     1300.0,
+     331.458,
+     950.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-71R3",
+   "group": "Пороги",
+   "name": "Низ порога средний справа",
+   "mm": [
+    100.0,
+    336.79,
+    950.0
+   ],
+   "model": [
+    0.0160643,
+    0.0541029,
+    0.1526104
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "check": {
+    "type": "ray",
+    "parts": [
+     "kuzov"
+    ],
+    "from": [
+     100,
+     0,
+     950
+    ],
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "hit": 0,
+    "value": [
+     100.0,
+     336.79,
+     950.0
+    ]
+   },
+   "tol": 1.5
+  },
+  {
+   "id": "CP-8AL2",
+   "group": "Стойки",
+   "name": "Стойка A левая, центр сечения на высоте 1200",
+   "mm": [
+    2003.04,
+    1200.0,
+    -915.33
+   ],
+   "model": [
+    0.3217731,
+    0.1927711,
+    -0.1470412
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X 1930.8…2075.3, Z -979.0…-851.6; позиция каталога 2"
+  },
+  {
+   "id": "CP-8AL3",
+   "group": "Стойки",
+   "name": "Стойка A левая, центр сечения на высоте 1700",
+   "mm": [
+    1820.16,
+    1700.0,
+    -866.89
+   ],
+   "model": [
+    0.2923949,
+    0.2730924,
+    -0.1392595
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X 1705.4…1934.9, Z -927.0…-806.8; позиция каталога 2"
+  },
+  {
+   "id": "CP-8AL4",
+   "group": "Стойки",
+   "name": "Стойка A левая, центр сечения на высоте 2100",
+   "mm": [
+    1469.16,
+    2100.0,
+    -772.91
+   ],
+   "model": [
+    0.2360093,
+    0.3373494,
+    -0.1241625
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X 1391.4…1547.0, Z -842.0…-703.9; позиция каталога 2"
+  },
+  {
+   "id": "CP-8AR2",
+   "group": "Стойки",
+   "name": "Стойка A правая, центр сечения на высоте 1200",
+   "mm": [
+    2003.04,
+    1200.0,
+    915.33
+   ],
+   "model": [
+    0.3217731,
+    0.1927711,
+    0.1470412
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X 1930.8…2075.3, Z 851.6…979.0; позиция каталога 5"
+  },
+  {
+   "id": "CP-8AR3",
+   "group": "Стойки",
+   "name": "Стойка A правая, центр сечения на высоте 1700",
+   "mm": [
+    1820.16,
+    1700.0,
+    866.89
+   ],
+   "model": [
+    0.2923949,
+    0.2730924,
+    0.1392595
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X 1705.4…1934.9, Z 806.8…927.0; позиция каталога 5"
+  },
+  {
+   "id": "CP-8AR4",
+   "group": "Стойки",
+   "name": "Стойка A правая, центр сечения на высоте 2100",
+   "mm": [
+    1469.16,
+    2100.0,
+    772.91
+   ],
+   "model": [
+    0.2360093,
+    0.3373494,
+    0.1241625
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X 1391.4…1547.0, Z 703.9…842.0; позиция каталога 5"
+  },
+  {
+   "id": "CP-8BL1",
+   "group": "Стойки",
+   "name": "Стойка B левая, центр сечения на высоте 700",
+   "mm": [
+    862.92,
+    700.0,
+    -919.67
+   ],
+   "model": [
+    0.1386219,
+    0.1124498,
+    -0.1477383
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X 738.7…987.1, Z -980.8…-858.6; позиция каталога 3"
+  },
+  {
+   "id": "CP-8BL2",
+   "group": "Стойки",
+   "name": "Стойка B левая, центр сечения на высоте 1200",
+   "mm": [
+    862.66,
+    1200.0,
+    -924.71
+   ],
+   "model": [
+    0.1385802,
+    0.1927711,
+    -0.1485485
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X 738.7…986.6, Z -990.3…-859.2; позиция каталога 3"
+  },
+  {
+   "id": "CP-8BL3",
+   "group": "Стойки",
+   "name": "Стойка B левая, центр сечения на высоте 1700",
+   "mm": [
+    848.75,
+    1700.0,
+    -870.1
+   ],
+   "model": [
+    0.1363453,
+    0.2730924,
+    -0.139775
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X 738.7…958.8, Z -931.2…-809.0; позиция каталога 3"
+  },
+  {
+   "id": "CP-8BL4",
+   "group": "Стойки",
+   "name": "Стойка B левая, центр сечения на высоте 2100",
+   "mm": [
+    820.68,
+    2100.0,
+    -806.48
+   ],
+   "model": [
+    0.1318359,
+    0.3373494,
+    -0.1295558
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X 748.4…893.0, Z -855.1…-757.9; позиция каталога 3"
+  },
+  {
+   "id": "CP-8BR1",
+   "group": "Стойки",
+   "name": "Стойка B правая, центр сечения на высоте 700",
+   "mm": [
+    865.46,
+    700.0,
+    919.63
+   ],
+   "model": [
+    0.1390297,
+    0.1124498,
+    0.1477322
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X 743.8…987.1, Z 858.5…980.8; позиция каталога 6"
+  },
+  {
+   "id": "CP-8BR2",
+   "group": "Стойки",
+   "name": "Стойка B правая, центр сечения на высоте 1200",
+   "mm": [
+    865.22,
+    1200.0,
+    924.07
+   ],
+   "model": [
+    0.1389913,
+    0.1927711,
+    0.1484443
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X 743.8…986.6, Z 858.9…989.2; позиция каталога 6"
+  },
+  {
+   "id": "CP-8BR3",
+   "group": "Стойки",
+   "name": "Стойка B правая, центр сечения на высоте 1700",
+   "mm": [
+    850.9,
+    1700.0,
+    870.1
+   ],
+   "model": [
+    0.1366901,
+    0.2730924,
+    0.139775
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X 743.0…958.8, Z 809.0…931.2; позиция каталога 6"
+  },
+  {
+   "id": "CP-8BR4",
+   "group": "Стойки",
+   "name": "Стойка B правая, центр сечения на высоте 2100",
+   "mm": [
+    823.75,
+    2100.0,
+    806.48
+   ],
+   "model": [
+    0.1323294,
+    0.3373494,
+    0.1295552
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X 754.5…893.0, Z 757.9…855.1; позиция каталога 6"
+  },
+  {
+   "id": "CP-8CL1",
+   "group": "Стойки",
+   "name": "Стойка C левая, центр сечения на высоте 700",
+   "mm": [
+    -585.8,
+    700.0,
+    -920.69
+   ],
+   "model": [
+    -0.0941046,
+    0.1124498,
+    -0.1479018
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X -686.3…-485.3, Z -962.2…-879.1; позиция каталога 14"
+  },
+  {
+   "id": "CP-8CL3",
+   "group": "Стойки",
+   "name": "Стойка C левая, центр сечения на высоте 1700",
+   "mm": [
+    -585.8,
+    1700.0,
+    -874.78
+   ],
+   "model": [
+    -0.0941046,
+    0.2730924,
+    -0.1405276
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X -686.3…-485.3, Z -913.0…-836.6; позиция каталога 14"
+  },
+  {
+   "id": "CP-8CL4",
+   "group": "Стойки",
+   "name": "Стойка C левая, центр сечения на высоте 2100",
+   "mm": [
+    -585.8,
+    2100.0,
+    -801.94
+   ],
+   "model": [
+    -0.0941046,
+    0.3373494,
+    -0.1288259
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X -686.3…-485.3, Z -836.4…-767.5; позиция каталога 14"
+  },
+  {
+   "id": "CP-8CR1",
+   "group": "Стойки",
+   "name": "Стойка C правая, центр сечения на высоте 700",
+   "mm": [
+    -589.25,
+    700.0,
+    926.94
+   ],
+   "model": [
+    -0.094658,
+    0.1124498,
+    0.1489065
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X -637.3…-541.2, Z 873.3…980.6; позиция каталога 7"
+  },
+  {
+   "id": "CP-8CR2",
+   "group": "Стойки",
+   "name": "Стойка C правая, центр сечения на высоте 1200",
+   "mm": [
+    -589.25,
+    1200.0,
+    928.7
+   ],
+   "model": [
+    -0.094658,
+    0.1927711,
+    0.1491892
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X -637.3…-541.2, Z 875.0…982.4; позиция каталога 7"
+  },
+  {
+   "id": "CP-8CR3",
+   "group": "Стойки",
+   "name": "Стойка C правая, центр сечения на высоте 1700",
+   "mm": [
+    -589.25,
+    1700.0,
+    877.92
+   ],
+   "model": [
+    -0.094658,
+    0.2730924,
+    0.141032
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X -637.3…-541.2, Z 824.3…931.6; позиция каталога 7"
+  },
+  {
+   "id": "CP-8CR4",
+   "group": "Стойки",
+   "name": "Стойка C правая, центр сечения на высоте 2100",
+   "mm": [
+    -589.25,
+    2100.0,
+    801.38
+   ],
+   "model": [
+    -0.094658,
+    0.3373494,
+    0.1287354
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X -637.3…-541.2, Z 747.7…855.1; позиция каталога 7"
+  },
+  {
+   "id": "CP-8DL1",
+   "group": "Стойки",
+   "name": "Стойка D левая, центр сечения на высоте 700",
+   "mm": [
+    -2915.93,
+    700.0,
+    -879.35
+   ],
+   "model": [
+    -0.4684225,
+    0.1124498,
+    -0.1412618
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X -3009.0…-2822.9, Z -969.0…-789.7; позиция каталога 10"
+  },
+  {
+   "id": "CP-8DL2",
+   "group": "Стойки",
+   "name": "Стойка D левая, центр сечения на высоте 1200",
+   "mm": [
+    -2918.47,
+    1200.0,
+    -880.9
+   ],
+   "model": [
+    -0.4688303,
+    0.1927711,
+    -0.1415106
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X -3014.0…-2822.9, Z -970.3…-791.5; позиция каталога 10"
+  },
+  {
+   "id": "CP-8DL3",
+   "group": "Стойки",
+   "name": "Стойка D левая, центр сечения на высоте 1700",
+   "mm": [
+    -2893.96,
+    1700.0,
+    -846.67
+   ],
+   "model": [
+    -0.4648927,
+    0.2730924,
+    -0.1360119
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X -2982.7…-2805.2, Z -919.7…-773.7; позиция каталога 10"
+  },
+  {
+   "id": "CP-8DL4",
+   "group": "Стойки",
+   "name": "Стойка D левая, центр сечения на высоте 2100",
+   "mm": [
+    -2859.94,
+    2100.0,
+    -781.15
+   ],
+   "model": [
+    -0.4594283,
+    0.3373494,
+    -0.1254852
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X -2925.9…-2793.9, Z -843.3…-719.0; позиция каталога 10"
+  },
+  {
+   "id": "CP-8DR1",
+   "group": "Стойки",
+   "name": "Стойка D правая, центр сечения на высоте 700",
+   "mm": [
+    -2915.93,
+    700.0,
+    879.35
+   ],
+   "model": [
+    -0.4684225,
+    0.1124498,
+    0.1412618
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X -3009.0…-2822.9, Z 789.7…969.0; позиция каталога 11"
+  },
+  {
+   "id": "CP-8DR2",
+   "group": "Стойки",
+   "name": "Стойка D правая, центр сечения на высоте 1200",
+   "mm": [
+    -2918.47,
+    1200.0,
+    880.9
+   ],
+   "model": [
+    -0.4688303,
+    0.1927711,
+    0.1415106
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X -3014.0…-2822.9, Z 791.5…970.3; позиция каталога 11"
+  },
+  {
+   "id": "CP-8DR3",
+   "group": "Стойки",
+   "name": "Стойка D правая, центр сечения на высоте 1700",
+   "mm": [
+    -2893.96,
+    1700.0,
+    846.67
+   ],
+   "model": [
+    -0.4648927,
+    0.2730924,
+    0.1360119
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X -2982.7…-2805.2, Z 773.7…919.7; позиция каталога 11"
+  },
+  {
+   "id": "CP-8DR4",
+   "group": "Стойки",
+   "name": "Стойка D правая, центр сечения на высоте 2100",
+   "mm": [
+    -2859.94,
+    2100.0,
+    781.15
+   ],
+   "model": [
+    -0.4594283,
+    0.3373494,
+    0.1254852
+   ],
+   "origin": "геометрия модели",
+   "factory": null,
+   "note": "сечение X -2925.9…-2793.9, Z 719.0…843.3; позиция каталога 11"
+  }
+ ]
+}
