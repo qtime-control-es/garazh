@@ -5,8 +5,6 @@
    4) карточка детали внизу: название, заводские номера, «Магазин», «В заказ», «Подробнее». */
 (function(){
 var C=window.QCAR||{};
-var CAT=null;
-fetch(C.catalog||"cars/master/catalog.json?v=57",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(j){CAT=j}).catch(function(){});
 function phone(){return matchMedia("(max-width:640px),(max-height:500px)").matches}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 var G='button:not(.hd):not(.lnk):not(.x)';
@@ -59,6 +57,7 @@ G+".on::after{opacity:1;left:4%;right:4%;background:linear-gradient(90deg,transp
 "#info .qtop{margin-top:4px}#info .qtop .oe{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}"+
 "#info .qtop .num{min-height:34px;padding:0 9px;font:13px ui-monospace,SFMono-Regular,Menlo,monospace;border-radius:10px}#info .qtop .num.ok{background:var(--acc);color:#04201d}"+
 "#info .qtop .qr{display:flex;gap:8px;margin-top:8px}#info .qtop .qr button{flex:1 1 0;min-height:40px;margin:0;font-size:14px;border-radius:999px}"+
+"#info .qtop .nr{display:flex;align-items:center;gap:10px;margin-top:6px}#info .qtop .nr b{flex:1;font-size:20px;letter-spacing:.5px;color:#fff;padding:0;-webkit-user-select:all;user-select:all}#info .qtop .cpb{min-height:38px;min-width:124px;margin:0;font-size:14px;border-radius:12px}#info .qtop .cpb.ok{background:var(--acc);color:#04201d}"+
 "#info .qtop .cm{color:var(--mut);font-size:12px;margin-top:3px}#info:not(.min) .qtop .more{display:none}"+
 "@media (max-width:640px),(max-height:500px){#modelb{min-height:52px;padding:0 22px}#modelb .tt{font-size:20px;letter-spacing:2px}.side{padding:0 14px;min-height:40px}#ls.side{left:10px}#rem.side,#ordfab,#stop{right:10px!important}#bar{gap:7px;padding:8px!important}#bar>button{font-size:13px;padding:0 4px;letter-spacing:-.1px}"+
 "#info{width:calc(100% - 24px)!important;max-height:min(60%,calc(100% - 200px))!important}}";
@@ -103,20 +102,23 @@ function place(){var hd=document.querySelector("header"),bar=document.getElement
 addEventListener("resize",function(){setTimeout(place,50)});
 /* ---------- верх карточки ---------- */
 function partKey(){var m=/[#&]d=([^&]+)/.exec(location.hash);return m?decodeURIComponent(m[1]):null}
-function items(P){if(!CAT||!P)return[];return CAT.items.filter(function(s){return !s.info&&s.fit!=="no"&&s.oe&&s.oe.length&&(s.parts||[]).some(function(p){return s.ex?P===p:P.startsWith(p)})})}
-function copyBtn(n){var b=el("button","num",n);b.title="Скопировать номер";b.onclick=async function(){try{await navigator.clipboard.writeText(n);b.classList.add("ok");setTimeout(function(){b.classList.remove("ok")},1200)}catch(e){}};return b}
 function top(){var info=document.getElementById("info");if(!info||info.style.display==="none")return;var P=partKey();if(!P)return;
  var old=info.querySelector(".qtop");if(old&&old.dataset.p===P)return;if(old)old.remove();
  var b=info.querySelector(":scope>b");if(!b)return;
- var L=items(P),box=el("div","qtop");box.dataset.p=P;
- if(L.length){var oe=el("div","oe"),seen={};(L[0].kind?L.filter(function(s){return s.kind===L[0].kind}):L).slice(0,3).forEach(function(s){s.oe.forEach(function(n){if(!seen[n]&&Object.keys(seen).length<4){seen[n]=1;oe.append(copyBtn(n))}})});
-  var kd=({"узел":"Узел в сборе","комплект":"Комплект","секция":"Секция"})[L[0].kind];box.append(el("div","cm",kd?kd+": "+L[0].name:"Заводские номера"),oe)}
- else box.append(el("div","cm","Заводской номер пока не найден"));
- var row=el("div","qr"),first=L[0];
- var shop=el("button",null,"Магазин");shop.onclick=function(){var n=first?first.oe[0]:"";var q=n?n+" "+(C.shop||""):(b.textContent+" "+(C.shopName||""));window.open("https://www.google.com/search?tbm=shop&q="+encodeURIComponent(q),"_blank","noopener")};row.append(shop);
- if(window.QO){if(first)row.append(QO.btn(first,P));else{var o=el("button",null,QO.hasPart(P)?"✓ В заказе":"+ В заказ");o.onclick=function(){QO.addPart(P,b.textContent);o.textContent="✓ В заказе"};row.append(o)}}
+ if(!window.QNAV||!QNAV.find)return;
+ var box=el("div","qtop");box.dataset.p=P;b.after(box);
+ QNAV.find(P,function(f){if(!box.isConnected)return;fill(box,P,b,info,f)})}
+/* номера — из таблицы cars/<машина>/nomera.json, как в меню «Детали» */
+function fill(box,P,b,info,f){
+ var own=f&&f.r.nomer.length,r=own?f.r:f&&f.u.nomer&&f.u.nomer.length?f.u:null,L=r?r.nomer:[],ok=own?f.ok:!!(r&&f.uok);
+ if(r&&!own)box.append(el("div","cm",(f.vid==="комплект"?"Комплект: ":"Узел в сборе: ")+f.uz));
+ L.slice(0,3).forEach(function(n){var d=el("div","nr"),c=el("button","cpb","Скопировать");c.onclick=function(){QNAV.copy(n,c)};d.append(el("b",null,n),c);box.append(d)});
+ box.append(el("div","cm",ok?"номер подтверждён":"номер уточняется"));
+ var row=el("div","qr");
+ var shop=el("button",null,"Магазин");shop.onclick=function(){var n=L[0]||"";var q=n?n+" "+(C.shop||""):(b.textContent+" "+(C.shopName||""));window.open("https://www.google.com/search?tbm=shop&q="+encodeURIComponent(q),"_blank","noopener")};row.append(shop);
+ if(window.QO){var k="m:"+P,o=el("button",null,"");function st(){var h=QO.has(k);o.textContent=h?"✓ В заказе":"+ В заказ";o.classList.toggle("on",h)}st();o.onclick=function(){QO.add({n:k,name:b.textContent+(r&&!own?" ("+(f.vid||"узел")+": "+f.uz+")":""),code:P,oe:L.slice(),alt:"",q:1});st()};row.append(o)}
  var mo=el("button","more","Подробнее");mo.onclick=function(){info.classList.remove("min")};row.append(mo);
- box.append(row);b.after(box)}
+ box.append(row)}
 addEventListener("DOMContentLoaded",function(){setTimeout(setupBar,0);setTimeout(place,300);if(window.ResizeObserver){var ro=new ResizeObserver(place);setTimeout(function(){var b=document.getElementById("bar"),h=document.querySelector("header");if(b)ro.observe(b);if(h)ro.observe(h)},0)}
  var info=document.getElementById("info");if(info)new MutationObserver(function(){top()}).observe(info,{childList:true,attributes:true,attributeFilter:["style"]});
  addEventListener("hashchange",function(){setTimeout(top,50)})});

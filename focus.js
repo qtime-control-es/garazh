@@ -66,9 +66,11 @@ function nearest(set){var q=Q(),cam=q.cam(),L=[];set.forEach(function(n){var B=b
  var G={};L.forEach(function(o,i){var r=f(i);(G[r]=G[r]||[]).push(o)});var gs=Object.keys(G).map(function(k){return G[k]});if(gs.length<2)return set;
  var best=null,bd=1e9;gs.forEach(function(g){var B=g[0].B.clone();g.forEach(function(o){B.union(o.B)});var d=B.getCenter(new V()).distanceTo(cam.position);if(d<bd){bd=d;best=g}});
  return new Set(best.map(function(o){return o.n}))}
-function go(set){var q=Q();if(!q||!q.ct||!q.ju)return false;if(window.QNDET)set=nearest(set);var my=++job,t0=performance.now(),prev=null,still=0,fitted=null,fits=0,checked=false;
+/* мелкая деталь из меню: рядом видно, где она стоит на машине (mn — наименьший размер кадра, мм) */
+function grow(B,mn){var k=Q().fr.matrixWorld.getMaxScaleOnAxis()/6225*mn,d=B.max.distanceTo(B.min);if(d<k)B.expandByScalar((k-d)/3.46)}
+function go(set){var q=Q();if(!q||!q.ct||!q.ju)return false;if(window.QNDET)set=nearest(set);var mn=window.QNMIN||0,my=++job,t0=performance.now(),prev=null,still=0,fitted=null,fits=0,checked=false;
  q.sj&&q.sj();q.np&&q.np();
- (function wait(){if(my!==job)return;var B=box(partMeshes(set));if(!B){return}
+ (function wait(){if(my!==job)return;var B=box(partMeshes(set));if(!B){return}if(mn)grow(B,mn);
   var k=B.min.x+B.min.y*3+B.min.z*7+B.max.x*11+B.max.y*13+B.max.z*17;still=(prev!==null&&Math.abs(k-prev)<1e-6)?still+1:0;prev=k;
   var sub=entries().some(function(e){return e.sub&&e.sk>0.001&&e.sk<0.999}),el=performance.now()-t0,calm=still>=3&&!sub;
   if(fitted===null){if(calm||el>6000){fitted=k;fits++;fit(B,set)}}
