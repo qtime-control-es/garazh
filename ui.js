@@ -109,8 +109,8 @@ function top(){var info=document.getElementById("info");if(!info||info.style.dis
  var old=info.querySelector(".qtop");if(old&&old.dataset.p===P)return;if(old)old.remove();
  var b=info.querySelector(":scope>b");if(!b)return;
  var L=items(P),box=el("div","qtop");box.dataset.p=P;
- if(L.length){var oe=el("div","oe"),seen={};L.slice(0,3).forEach(function(s){s.oe.forEach(function(n){if(!seen[n]&&Object.keys(seen).length<4){seen[n]=1;oe.append(copyBtn(n))}})});
-  box.append(el("div","cm","Заводские номера"),oe)}
+ if(L.length){var oe=el("div","oe"),seen={};(L[0].kind?L.filter(function(s){return s.kind===L[0].kind}):L).slice(0,3).forEach(function(s){s.oe.forEach(function(n){if(!seen[n]&&Object.keys(seen).length<4){seen[n]=1;oe.append(copyBtn(n))}})});
+  var kd=({"узел":"Узел в сборе","комплект":"Комплект","секция":"Секция"})[L[0].kind];box.append(el("div","cm",kd?kd+": "+L[0].name:"Заводские номера"),oe)}
  else box.append(el("div","cm","Заводской номер пока не найден"));
  var row=el("div","qr"),first=L[0];
  var shop=el("button",null,"Магазин");shop.onclick=function(){var n=first?first.oe[0]:"";var q=n?n+" "+(C.shop||""):(b.textContent+" "+(C.shopName||""));window.open("https://www.google.com/search?tbm=shop&q="+encodeURIComponent(q),"_blank","noopener")};row.append(shop);

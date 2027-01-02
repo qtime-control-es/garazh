@@ -1,13 +1,13 @@
 /* Renault Trafic III X82 L2H1 (2018), фургон: настройки машины для общего гаража. Готовы кузов, навесное, салон, ходовая, двигатель, коробка передач, охлаждение, выпуск, топливная система, климат, электрика, впуск, омыватель, защита двигателя и запаска. */
-window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=01072667",
+window.QCAR={id:"trafic",menu:"cars/trafic/menu.json?v=31d35154",
  name:"Renault Trafic III",short:"Renault Trafic",years:"2018",config:"L2H1 · 1.6 dCi",title:"Разлёт Trafic",h1:"Trafic: разлёт на детали",
  sub:"Кузов, двери, капот, стёкла, оптика, бамперы, подвеска, тормоза, рулевое, приводы, двигатель, коробка передач, охлаждение, выхлоп, топливный бак, печка и кондиционер, аккумулятор и проводка, воздушный фильтр, запаска, сиденья и панель. Крутите пальцем, нажмите на деталь.",
  root:"QTime_Trafic",
  /* длина модели с бамперами, мм (масштаб) */
  length:5399,
  phoneLite:true, /* телефону — lite.glb (loader.js) */
- models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"c5ecb6d7"},
- parts:"cars/trafic/parts.json?v=01072667",catalog:"cars/trafic/catalog.json?v=01072667",
+ models:{lite:"cars/trafic/lite.glb",full:"cars/trafic/full.glb",v:"4ffaeee6"},
+ parts:"cars/trafic/parts.json?v=31d35154",catalog:"cars/trafic/catalog.json?v=31d35154",
  order:{head:"Renault Trafic III X82 (2018), 1.6 dCi 125 (92 кВт, 1598 см³), L2H1, фургон",share:"Запчасти Trafic"},
  unitX:{},alias:{},shop:"Renault Trafic",shopName:"Renault Trafic 2018 1.6 dCi",vehicle:"Trafic",
  /* поднимается вместе с кузовом: всё, что на нём закреплено; на земле остаются колёса, подвеска, тормоза колёс, приводы, рулевая рейка, двигатель с насосом ГУР и коробка; от тросов и трубки сцепления — часть в салоне и щите; радиаторы с вентиляторами и бачок висят на кузове; выхлоп остаётся с двигателем, его кронштейны и экраны — на днище; баки остаются внизу, как у Master, верх горловин — на кузове; блок климата и трубки кондиционера на кузове, шланги двигателя внизу; аккумулятор, блоки и проводка кузова на кузове, жгут двигателя, разъёмы баков, выпуска и датчиков колёс внизу; корпус воздушного фильтра, бачок омывателя, запаска и антенна на кузове, защита двигателя и патрубок к турбине внизу */
@@ -49,4 +49,4 @@ return {W:W,G:G,AX:AX,entry:entry,mm:6225,min:500,show:"pg_input",focusSkip:/^cv
   G.slice(0,7).forEach(function(i){r[i]=W[i];r['needle'+i]=(o+W[i])/2});return r}}})(),
  names:{},hints:{}
 };
-document.write('<script src="cars/trafic/chassis.js?v=01072667"><\/script><script src="cars/trafic/systems.js?v=01072667"><\/script>');
+document.write('<script src="cars/trafic/chassis.js?v=31d35154"><\/script><script src="cars/trafic/systems.js?v=31d35154"><\/script>');
